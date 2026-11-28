@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1363,
-    "sealed": 2,
+    "opened": 1364,
+    "sealed": 1,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1087,
+    "proven": 1088,
     "proven_record": {
       "wins": 573,
-      "losses": 505,
-      "decided": 1078,
+      "losses": 506,
+      "decided": 1079,
       "withdrawn": 2,
-      "hit_rate": "53.2",
-      "profit_usd": "-24286.61",
-      "staked": "1078000",
+      "hit_rate": "53.1",
+      "profit_usd": "-25286.61",
+      "staked": "1079000",
       "roi": "-2.3"
     },
     "wins": 757,
-    "losses": 595,
+    "losses": 596,
     "voids": 7,
-    "decided": 1352,
+    "decided": 1353,
     "withdrawn": 4,
-    "hit_rate": "56.0",
+    "hit_rate": "55.9",
     "stake_usd": "1000",
-    "profit_usd": "-2598.93",
-    "staked": "1352000",
-    "roi": "-0.2",
+    "profit_usd": "-3598.93",
+    "staked": "1353000",
+    "roi": "-0.3",
     "through": "2026-11-28"
   },
   "picks": [
@@ -54458,16 +54458,41 @@
       "publication_order": 7,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "e304fa9db6da1503ea32781145930d50c8469d81c911cfba2368f136c1fb9f67",
+      "commitment_nonce": "bfe4688727ae31a0005ae0113510b56373eaa3c84540157e01a9c7a95429f952",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-28T14:30:08.094698Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2515",
       "first_observation": {
         "observed_at": "2026-11-28T14:30:20.548743Z",
         "parent_commit": "a8e12ae137a20fbdf1767a8720c6efec1f44d24a",
         "run": "https://github.com/0xinsider/picks/actions/runs/46154971169"
-      }
+      },
+      "kickoff": "2026-11-28T17:30:00Z",
+      "resolved_at": "2026-11-28T19:42:17.590987Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.345000",
+        "condition_id": "0x0e1bbc0333d102bd7f4343de4a39dfa9d4507f2f299999de2c6f5f6920968d8e",
+        "kickoff": "2026-11-28T17:30:00Z",
+        "pick_date": "2026-11-28",
+        "pick_id": "2515",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Elche CF vs. Club Atlético de Madrid",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2515",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-11-28T19:42:17.590987Z",
+          "parent_commit": "e6617b7c5485c2d14ca7d1e9e5c0392d12f67607",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46182556373"
+        }
+      ]
     },
     {
       "pick_date": "2026-11-28",
