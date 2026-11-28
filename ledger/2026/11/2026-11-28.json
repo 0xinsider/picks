@@ -311,6 +311,23 @@
         "parent_commit": "92d58f4ecb867ad76a259c3e2d928c4a4242723b",
         "run": "https://github.com/0xinsider/picks/actions/runs/46162794920"
       }
+    },
+    {
+      "pick_rank": 9,
+      "pick_id": "2517",
+      "publication_order": 9,
+      "is_free_selection": false,
+      "commitment_version": 2,
+      "state": "sealed",
+      "commitment_hash": "f68b062e129acaba6c7495eefbc324310443460701e52cef999d5bb8da56f870",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-11-28T19:52:43.928771Z",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2517",
+      "first_observation": {
+        "observed_at": "2026-11-28T19:52:56.413758Z",
+        "parent_commit": "7af11e18d6d49103eab728c7d37b139078b8725c",
+        "run": "https://github.com/0xinsider/picks/actions/runs/46183443219"
+      }
     }
   ]
 }
