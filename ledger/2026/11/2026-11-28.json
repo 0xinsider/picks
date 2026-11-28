@@ -301,16 +301,41 @@
       "publication_order": 8,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "ae16e52185e4805528d2e85b0ced8b59f60770d79d03aa70b2df6d961be46b23",
+      "commitment_nonce": "65a62b52756fc3a69811298c38417fba10707a7d7bf3abe61e207756015777da",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-28T16:00:15.133172Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2516",
       "first_observation": {
         "observed_at": "2026-11-28T16:00:27.566450Z",
         "parent_commit": "92d58f4ecb867ad76a259c3e2d928c4a4242723b",
         "run": "https://github.com/0xinsider/picks/actions/runs/46162794920"
-      }
+      },
+      "kickoff": "2026-11-28T19:00:00Z",
+      "resolved_at": "2026-11-28T22:28:08.181039Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.345000",
+        "condition_id": "0x20f001eb970f595362c22d95c99da6c50ac10c3dcbd7b95e76978972e73c2654",
+        "kickoff": "2026-11-28T19:00:00Z",
+        "pick_date": "2026-11-28",
+        "pick_id": "2516",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Kansas State",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Kansas State vs. Iowa State",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2516",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-11-28T22:28:08.181039Z",
+          "parent_commit": "e9e0617d82ea9cdd0a130de20fbca38370d454d8",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46196795223"
+        }
+      ]
     },
     {
       "pick_rank": 9,
