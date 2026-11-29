@@ -2,33 +2,33 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1371,
-    "sealed": 2,
+    "opened": 1372,
+    "sealed": 1,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1095,
+    "proven": 1096,
     "proven_record": {
       "wins": 577,
-      "losses": 509,
-      "decided": 1086,
+      "losses": 510,
+      "decided": 1087,
       "withdrawn": 2,
       "hit_rate": "53.1",
-      "profit_usd": "-23637.42",
-      "staked": "1086000",
-      "roi": "-2.2"
+      "profit_usd": "-24637.42",
+      "staked": "1087000",
+      "roi": "-2.3"
     },
     "wins": 761,
-    "losses": 599,
+    "losses": 600,
     "voids": 7,
-    "decided": 1360,
+    "decided": 1361,
     "withdrawn": 4,
-    "hit_rate": "56.0",
+    "hit_rate": "55.9",
     "stake_usd": "1000",
-    "profit_usd": "-1949.73",
-    "staked": "1360000",
-    "roi": "-0.1",
-    "through": "2026-11-28"
+    "profit_usd": "-2949.73",
+    "staked": "1361000",
+    "roi": "-0.2",
+    "through": "2026-11-29"
   },
   "picks": [
     {
@@ -54802,16 +54802,41 @@
       "publication_order": 1,
       "is_free_selection": true,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "5b7f3916556b86dbf7eb0064e8a8db051b29d266c034bf1fc0933b319f7f250e",
+      "commitment_nonce": "c92f7afd5891206bb3ca0a19155ed69252f3802613ce114e533ae8fae00830e2",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-29T08:45:30.146191Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2523",
       "first_observation": {
         "observed_at": "2026-11-29T08:45:42.702653Z",
         "parent_commit": "4937223cc1f90097585037eaf4d655fbd12e8c0a",
         "run": "https://github.com/0xinsider/picks/actions/runs/46244111747"
-      }
+      },
+      "kickoff": "2026-11-29T10:30:00Z",
+      "resolved_at": "2026-11-29T11:15:20.605834Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.625000",
+        "condition_id": "0x005823d2e2b513bee5b2699d5e52c878303d1dbfd83cffbafd6136ac60a5f9be",
+        "kickoff": "2026-11-29T10:30:00Z",
+        "pick_date": "2026-11-29",
+        "pick_id": "2523",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "PVISION",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2523",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-11-29T11:15:20.605834Z",
+          "parent_commit": "d84cda03353c823ad3dc3e3e2aea8941a159583e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46256328538"
+        }
+      ]
     },
     {
       "pick_date": "2026-11-29",
