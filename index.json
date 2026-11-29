@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1366,
-    "sealed": 5,
+    "opened": 1367,
+    "sealed": 4,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1090,
+    "proven": 1091,
     "proven_record": {
       "wins": 574,
-      "losses": 507,
-      "decided": 1081,
+      "losses": 508,
+      "decided": 1082,
       "withdrawn": 2,
-      "hit_rate": "53.1",
-      "profit_usd": "-25484.81",
-      "staked": "1081000",
+      "hit_rate": "53.0",
+      "profit_usd": "-26484.81",
+      "staked": "1082000",
       "roi": "-2.4"
     },
     "wins": 758,
-    "losses": 597,
+    "losses": 598,
     "voids": 7,
-    "decided": 1355,
+    "decided": 1356,
     "withdrawn": 4,
     "hit_rate": "55.9",
     "stake_usd": "1000",
-    "profit_usd": "-3797.13",
-    "staked": "1355000",
-    "roi": "-0.3",
+    "profit_usd": "-4797.13",
+    "staked": "1356000",
+    "roi": "-0.4",
     "through": "2026-11-28"
   },
   "picks": [
@@ -54605,16 +54605,41 @@
       "publication_order": 11,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "1db8740132a6b693441b2cebe118752c6a2d2845661f7e5c9e88dd796a71effe",
+      "commitment_nonce": "280d4945f98a471eca69b7c67e4b8068e2fe8e79eae1ce3ecf792a4321c3f48b",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-28T21:30:10.762746Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2519",
       "first_observation": {
         "observed_at": "2026-11-28T21:30:23.008764Z",
         "parent_commit": "0389a14b8c0d370c8ad58475d6a6baf2c160aa97",
         "run": "https://github.com/0xinsider/picks/actions/runs/46191900325"
-      }
+      },
+      "kickoff": "2026-11-29T00:00:00Z",
+      "resolved_at": "2026-11-29T02:58:14.085929Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.405000",
+        "condition_id": "0x2c8967d77c0c1a2866d88d441a41d215ea4fe8895e9c070d590b4e944f6ab052",
+        "kickoff": "2026-11-29T00:00:00Z",
+        "pick_date": "2026-11-28",
+        "pick_id": "2519",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Flames",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Flames vs. Rangers",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2519",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-11-29T02:58:14.085929Z",
+          "parent_commit": "b9a102df8a1ffd4b78a910a0fb2acaf7ff48254f",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46218200009"
+        }
+      ]
     },
     {
       "pick_date": "2026-11-28",

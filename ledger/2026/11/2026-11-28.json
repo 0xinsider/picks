@@ -402,16 +402,41 @@
       "publication_order": 11,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "1db8740132a6b693441b2cebe118752c6a2d2845661f7e5c9e88dd796a71effe",
+      "commitment_nonce": "280d4945f98a471eca69b7c67e4b8068e2fe8e79eae1ce3ecf792a4321c3f48b",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-28T21:30:10.762746Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2519",
       "first_observation": {
         "observed_at": "2026-11-28T21:30:23.008764Z",
         "parent_commit": "0389a14b8c0d370c8ad58475d6a6baf2c160aa97",
         "run": "https://github.com/0xinsider/picks/actions/runs/46191900325"
-      }
+      },
+      "kickoff": "2026-11-29T00:00:00Z",
+      "resolved_at": "2026-11-29T02:58:14.085929Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.405000",
+        "condition_id": "0x2c8967d77c0c1a2866d88d441a41d215ea4fe8895e9c070d590b4e944f6ab052",
+        "kickoff": "2026-11-29T00:00:00Z",
+        "pick_date": "2026-11-28",
+        "pick_id": "2519",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Flames",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Flames vs. Rangers",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2519",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-11-29T02:58:14.085929Z",
+          "parent_commit": "b9a102df8a1ffd4b78a910a0fb2acaf7ff48254f",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46218200009"
+        }
+      ]
     },
     {
       "pick_rank": 12,
