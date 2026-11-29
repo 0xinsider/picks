@@ -469,16 +469,41 @@
       "publication_order": 12,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "df473ef5154e418545d768d87b0f395e069b293613c635fe8c48be144cd104d4",
+      "commitment_nonce": "5eaf563855712568fa5811841a7d632291e5e8bd4efb14278b593378ae1e2d86",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-28T22:06:51.839498Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2520",
       "first_observation": {
         "observed_at": "2026-11-28T22:07:01.735472Z",
         "parent_commit": "e6e9ea77bd8bf634fbc17ad224793202910bfd06",
         "run": "https://github.com/0xinsider/picks/actions/runs/46194989188"
-      }
+      },
+      "kickoff": "2026-11-29T00:30:00Z",
+      "resolved_at": "2026-11-29T04:34:39.504145Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.465000",
+        "condition_id": "0x422fbfd3b39d8667401e56c15dd18f13fe928a4cd231254312a3f5ad32992f17",
+        "kickoff": "2026-11-29T00:30:00Z",
+        "pick_date": "2026-11-28",
+        "pick_id": "2520",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Auburn vs. Alabama",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2520",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-11-29T04:34:39.504145Z",
+          "parent_commit": "0b4e6f80573e6e4adf0c9d2877cdfc7ba642a3d0",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46225416460"
+        }
+      ]
     },
     {
       "pick_rank": 13,
