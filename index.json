@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1373,
-    "sealed": 1,
+    "opened": 1374,
+    "sealed": 0,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1097,
+    "proven": 1098,
     "proven_record": {
       "wins": 577,
-      "losses": 511,
-      "decided": 1088,
+      "losses": 512,
+      "decided": 1089,
       "withdrawn": 2,
       "hit_rate": "53.0",
-      "profit_usd": "-25637.42",
-      "staked": "1088000",
+      "profit_usd": "-26637.42",
+      "staked": "1089000",
       "roi": "-2.4"
     },
     "wins": 761,
-    "losses": 601,
+    "losses": 602,
     "voids": 7,
-    "decided": 1362,
+    "decided": 1363,
     "withdrawn": 4,
-    "hit_rate": "55.9",
+    "hit_rate": "55.8",
     "stake_usd": "1000",
-    "profit_usd": "-3949.73",
-    "staked": "1362000",
-    "roi": "-0.3",
+    "profit_usd": "-4949.73",
+    "staked": "1363000",
+    "roi": "-0.4",
     "through": "2026-11-29"
   },
   "picks": [
@@ -54888,16 +54888,41 @@
       "publication_order": 3,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "fd124b953ddbe0e714e5f572ad23c63c7ad06316830a2857ef540b2146703560",
+      "commitment_nonce": "0d7e346ba833ec62a9ada66536177c913d12b784df5521112f6c14a79b8a9ddf",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-29T16:25:47.992126Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2525",
       "first_observation": {
         "observed_at": "2026-11-29T16:25:59.588109Z",
         "parent_commit": "28480e8820165fb1e3babaf3cd1518a91ef6a033",
         "run": "https://github.com/0xinsider/picks/actions/runs/46283962246"
-      }
+      },
+      "kickoff": "2026-11-29T18:15:00Z",
+      "resolved_at": "2026-11-29T22:14:34.469627Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.565000",
+        "condition_id": "0x0144c458c23d00a2c969db356cd4a95f2976cf97ee0d7d1f15062acf8ae995a7",
+        "kickoff": "2026-11-29T18:15:00Z",
+        "pick_date": "2026-11-29",
+        "pick_id": "2525",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Viking FK vs. Vålerenga Fotball",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2525",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-11-29T22:14:34.469627Z",
+          "parent_commit": "43b1715bffa2681ec62ea9a7054acb80fc07158e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46316677680"
+        }
+      ]
     }
   ]
 }
