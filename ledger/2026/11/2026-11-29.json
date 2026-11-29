@@ -49,16 +49,41 @@
       "publication_order": 2,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "54c1f1ef03b2969eef0a78e961c587095b0c3fa7d98790764f8bbc0dd89cde2a",
+      "commitment_nonce": "3ded1a8f073fa1efef92329dd4cea6c374040008f78e3f5be00830ebbd7c7139",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-29T11:10:09.411429Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2524",
       "first_observation": {
         "observed_at": "2026-11-29T11:10:21.257533Z",
         "parent_commit": "cb6451fe931add53a17f83ae97d7cd73c1b975f6",
         "run": "https://github.com/0xinsider/picks/actions/runs/46255889391"
-      }
+      },
+      "kickoff": "2026-11-29T14:00:00Z",
+      "resolved_at": "2026-11-29T16:09:14.112227Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.555000",
+        "condition_id": "0x34fdbc0049e8f6405f8d876b86844631536b224fab628ef4e41049f54709b0b8",
+        "kickoff": "2026-11-29T14:00:00Z",
+        "pick_date": "2026-11-29",
+        "pick_id": "2524",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "US Sassuolo Calcio vs. SSC Napoli",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2524",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-11-29T16:09:14.112227Z",
+          "parent_commit": "a6b079b84dc7ef9b3ac01d1de4ef35d157b24ea1",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46282382623"
+        }
+      ]
     }
   ]
 }
