@@ -385,16 +385,41 @@
       "publication_order": 10,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "96ff8f7e3e130dd3e4ecbe14289418dfaba96bdf0038c6e6efc635981919a116",
+      "commitment_nonce": "998c961be07fe2af8237a2d940779dcfb372cc00d70529fed3f6bd06531a1a06",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-28T21:00:08.607185Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2518",
       "first_observation": {
         "observed_at": "2026-11-28T21:00:21.621435Z",
         "parent_commit": "5e81b3d52f81254a7f2ac89e586455276c80da98",
         "run": "https://github.com/0xinsider/picks/actions/runs/46189284035"
-      }
+      },
+      "kickoff": "2026-11-29T00:00:00Z",
+      "resolved_at": "2026-11-29T03:03:11.154871Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.545000",
+        "condition_id": "0x12cab4c288450328820ba8f2845e68ec8755d078067dc53bb12973f8d0d47b82",
+        "kickoff": "2026-11-29T00:00:00Z",
+        "pick_date": "2026-11-28",
+        "pick_id": "2518",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Penguins",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Maple Leafs vs. Penguins",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2518",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-11-29T03:03:11.154871Z",
+          "parent_commit": "1ac8aa177735819beb1c8655d63d793a35917ad7",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46218582976"
+        }
+      ]
     },
     {
       "pick_rank": 11,
