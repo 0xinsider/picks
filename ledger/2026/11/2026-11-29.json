@@ -1,0 +1,22 @@
+{
+  "pick_date": "2026-11-29",
+  "picks": [
+    {
+      "pick_rank": 1,
+      "pick_id": "2523",
+      "publication_order": 1,
+      "is_free_selection": true,
+      "commitment_version": 2,
+      "state": "sealed",
+      "commitment_hash": "5b7f3916556b86dbf7eb0064e8a8db051b29d266c034bf1fc0933b319f7f250e",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-11-29T08:45:30.146191Z",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2523",
+      "first_observation": {
+        "observed_at": "2026-11-29T08:45:42.702653Z",
+        "parent_commit": "4937223cc1f90097585037eaf4d655fbd12e8c0a",
+        "run": "https://github.com/0xinsider/picks/actions/runs/46244111747"
+      }
+    }
+  ]
+}
