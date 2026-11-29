@@ -343,16 +343,41 @@
       "publication_order": 9,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "f68b062e129acaba6c7495eefbc324310443460701e52cef999d5bb8da56f870",
+      "commitment_nonce": "a0b4fb8cf5a6817536c097ea05d84853f1ff8cf02b773dae1a8d1130ea595ad4",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-28T19:52:43.928771Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2517",
       "first_observation": {
         "observed_at": "2026-11-28T19:52:56.413758Z",
         "parent_commit": "7af11e18d6d49103eab728c7d37b139078b8725c",
         "run": "https://github.com/0xinsider/picks/actions/runs/46183443219"
-      }
+      },
+      "kickoff": "2026-11-28T21:15:00Z",
+      "resolved_at": "2026-11-29T00:54:03.777648Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.555000",
+        "condition_id": "0x610e169e95066014b4085557e36490839726bf596e3e48768b0cc8c16dd75af1",
+        "kickoff": "2026-11-28T21:15:00Z",
+        "pick_date": "2026-11-28",
+        "pick_id": "2517",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Michigan State",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Michigan State vs. Rutgers",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2517",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-11-29T00:54:03.777648Z",
+          "parent_commit": "825932a79aa13d18fc2b2163c5856163b9c2bc1a",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46208606734"
+        }
+      ]
     },
     {
       "pick_rank": 10,
