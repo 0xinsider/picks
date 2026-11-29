@@ -553,16 +553,41 @@
       "publication_order": 14,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "5c81b9c1e595d0483f227a1d00eb624b51e83610569bafd355fb1683f8b6a5a0",
+      "commitment_nonce": "c5e75d5b1a9ca7b514e4748c7444e367e01108c4f4e75a7ab9fc6d52cafe89e3",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-29T00:30:07.961564Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2522",
       "first_observation": {
         "observed_at": "2026-11-29T00:30:19.049275Z",
         "parent_commit": "37575bb211c4ec447a16cc2b83f02914fd11cd7a",
         "run": "https://github.com/0xinsider/picks/actions/runs/46206678958"
-      }
+      },
+      "kickoff": "2026-11-29T02:30:00Z",
+      "resolved_at": "2026-11-29T06:47:29.390482Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.285000",
+        "condition_id": "0x1d48b66497eedfc15ebdb8d6cff9b52bbcc753221761c8ba05600b4853d1ffb0",
+        "kickoff": "2026-11-29T02:30:00Z",
+        "pick_date": "2026-11-28",
+        "pick_id": "2522",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Utah State",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Texas State vs. Utah State",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2522",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-11-29T06:47:29.390482Z",
+          "parent_commit": "430866156e9f506ced17847bb3457f65eaa958c4",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46235069955"
+        }
+      ]
     }
   ]
 }

@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1370,
-    "sealed": 1,
+    "opened": 1371,
+    "sealed": 0,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1094,
+    "proven": 1095,
     "proven_record": {
-      "wins": 576,
+      "wins": 577,
       "losses": 509,
-      "decided": 1085,
+      "decided": 1086,
       "withdrawn": 2,
       "hit_rate": "53.1",
-      "profit_usd": "-26146.19",
-      "staked": "1085000",
-      "roi": "-2.4"
+      "profit_usd": "-23637.42",
+      "staked": "1086000",
+      "roi": "-2.2"
     },
-    "wins": 760,
+    "wins": 761,
     "losses": 599,
     "voids": 7,
-    "decided": 1359,
+    "decided": 1360,
     "withdrawn": 4,
-    "hit_rate": "55.9",
+    "hit_rate": "56.0",
     "stake_usd": "1000",
-    "profit_usd": "-4458.51",
-    "staked": "1359000",
-    "roi": "-0.3",
+    "profit_usd": "-1949.73",
+    "staked": "1360000",
+    "roi": "-0.1",
     "through": "2026-11-28"
   },
   "picks": [
@@ -54759,16 +54759,41 @@
       "publication_order": 14,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "5c81b9c1e595d0483f227a1d00eb624b51e83610569bafd355fb1683f8b6a5a0",
+      "commitment_nonce": "c5e75d5b1a9ca7b514e4748c7444e367e01108c4f4e75a7ab9fc6d52cafe89e3",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-29T00:30:07.961564Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2522",
       "first_observation": {
         "observed_at": "2026-11-29T00:30:19.049275Z",
         "parent_commit": "37575bb211c4ec447a16cc2b83f02914fd11cd7a",
         "run": "https://github.com/0xinsider/picks/actions/runs/46206678958"
-      }
+      },
+      "kickoff": "2026-11-29T02:30:00Z",
+      "resolved_at": "2026-11-29T06:47:29.390482Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.285000",
+        "condition_id": "0x1d48b66497eedfc15ebdb8d6cff9b52bbcc753221761c8ba05600b4853d1ffb0",
+        "kickoff": "2026-11-29T02:30:00Z",
+        "pick_date": "2026-11-28",
+        "pick_id": "2522",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Utah State",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Texas State vs. Utah State",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2522",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-11-29T06:47:29.390482Z",
+          "parent_commit": "430866156e9f506ced17847bb3457f65eaa958c4",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46235069955"
+        }
+      ]
     }
   ]
 }
