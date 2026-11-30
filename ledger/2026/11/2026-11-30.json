@@ -7,16 +7,41 @@
       "publication_order": 1,
       "is_free_selection": true,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "2865a87c371d71e26a832cfc8a44e4cac21c99d1da8690dfd5933e61902a8df2",
+      "commitment_nonce": "be676a1de9988a3313147c78392ab6c05e19a14c3f73cae6eb3577ca4336e475",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-30T08:00:12.417729Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2526",
       "first_observation": {
         "observed_at": "2026-11-30T08:00:25.632184Z",
         "parent_commit": "67291f0e10b65b9e300191b0a4607dc4d1196375",
         "run": "https://github.com/0xinsider/picks/actions/runs/46378043693"
-      }
+      },
+      "kickoff": "2026-11-30T11:00:00Z",
+      "resolved_at": "2026-11-30T14:46:05.163035Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x00add585f851bb1758d0b8dc73e1e5cd34255af90e1574852468c9d7d46b1a59",
+        "kickoff": "2026-11-30T11:00:00Z",
+        "pick_date": "2026-11-30",
+        "pick_id": "2526",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "PVISION",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Stage 2",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2526",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-11-30T14:46:05.163035Z",
+          "parent_commit": "af01dd491e7fc45e20aed0705d77b3ea3175f214",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46442631709"
+        }
+      ]
     },
     {
       "pick_rank": 2,
