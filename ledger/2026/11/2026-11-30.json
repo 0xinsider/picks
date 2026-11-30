@@ -91,16 +91,41 @@
       "publication_order": 3,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "9b9d1e0882c4d433e0a3033ead5e29d0d4c84d842f49723e3f9f54c5517d52e0",
+      "commitment_nonce": "033005d9e50962523f471a33dd705ce013c0c3ff4990e06d61d5d35952038e4b",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-30T15:01:08.562205Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2528",
       "first_observation": {
         "observed_at": "2026-11-30T15:01:22.384663Z",
         "parent_commit": "9f9c83291d0c2540535eeba5ea46445c72c734a8",
         "run": "https://github.com/0xinsider/picks/actions/runs/46445422515"
-      }
+      },
+      "kickoff": "2026-11-30T18:00:00Z",
+      "resolved_at": "2026-11-30T20:58:08.749599Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.425000",
+        "condition_id": "0xff559d07a335e14ed2d2487f34df8ba027c51e2574fbbdc581cbb08f7eceadfb",
+        "kickoff": "2026-11-30T18:00:00Z",
+        "pick_date": "2026-11-30",
+        "pick_id": "2528",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Predators",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Senators vs. Predators",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2528",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-11-30T20:58:08.749599Z",
+          "parent_commit": "bb371b0c7b949ddbe50563cc8f3541f07c58c531",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46511691855"
+        }
+      ]
     },
     {
       "pick_rank": 4,
