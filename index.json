@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1382,
-    "sealed": 11,
+    "opened": 1385,
+    "sealed": 8,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1106,
+    "proven": 1109,
     "proven_record": {
-      "wins": 580,
+      "wins": 583,
       "losses": 517,
-      "decided": 1097,
+      "decided": 1100,
       "withdrawn": 2,
-      "hit_rate": "52.9",
-      "profit_usd": "-29853.85",
-      "staked": "1097000",
-      "roi": "-2.7"
+      "hit_rate": "53.0",
+      "profit_usd": "-28110.49",
+      "staked": "1100000",
+      "roi": "-2.6"
     },
-    "wins": 764,
+    "wins": 767,
     "losses": 607,
     "voids": 7,
-    "decided": 1371,
+    "decided": 1374,
     "withdrawn": 4,
-    "hit_rate": "55.7",
+    "hit_rate": "55.8",
     "stake_usd": "1000",
-    "profit_usd": "-8166.17",
-    "staked": "1371000",
-    "roi": "-0.6",
+    "profit_usd": "-6422.81",
+    "staked": "1374000",
+    "roi": "-0.5",
     "through": "2026-12-01"
   },
   "picks": [
@@ -55293,16 +55293,41 @@
       "publication_order": 5,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "20c6c4468c03e1597f6a62a77498475d50dd508bdf4cb4d3cededa87ee200cae",
+      "commitment_nonce": "56998873f6aea14483f08bd67df5483488318a1bb3a3fe9dbd315bdb8f8ddb34",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T16:25:09.975666Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2535",
       "first_observation": {
         "observed_at": "2026-12-01T16:25:25.114446Z",
         "parent_commit": "a295299bd5936739abf43dbdc45bbc15cd485b0e",
         "run": "https://github.com/0xinsider/picks/actions/runs/46690922875"
-      }
+      },
+      "kickoff": "2026-12-01T18:00:00Z",
+      "resolved_at": "2026-12-01T21:58:36.355308Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.620000",
+        "condition_id": "0xa3f3e92b039fef5fa6be11e0c3202a6abae14c4b35c4093a90e2285e1bd230c7",
+        "kickoff": "2026-12-01T18:00:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2535",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Reus FC Reddis vs. Real Racing Club",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2535",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-01T21:58:36.355308Z",
+          "parent_commit": "4646937717836f0ae24e9fd06f0362e516f5f7b0",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46754762460"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-01",
@@ -55311,16 +55336,41 @@
       "publication_order": 6,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "4d2718c16c3c6f431a3c2ec97bb470b7a536d7636fe167bac5b91ac515c8957c",
+      "commitment_nonce": "3427cfd4c9c42c7aa10867194e1017192a01f62998c11dfc86028f9f0a14143c",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T16:45:15.992387Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2536",
       "first_observation": {
         "observed_at": "2026-12-01T16:45:31.421711Z",
         "parent_commit": "1a687fd08a147eb9177699bb148f768bc0f5e6fa",
         "run": "https://github.com/0xinsider/picks/actions/runs/46694997207"
-      }
+      },
+      "kickoff": "2026-12-01T19:45:00Z",
+      "resolved_at": "2026-12-01T21:58:40.299286Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.735000",
+        "condition_id": "0xf0f70246052e57db20d9bf1cefb60f2425a7665b2196bc47dacd17d84810445d",
+        "kickoff": "2026-12-01T19:45:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2536",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Oxford United FC vs. Sheffield Wednesday FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2536",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-01T21:58:40.299286Z",
+          "parent_commit": "4646937717836f0ae24e9fd06f0362e516f5f7b0",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46754762460"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-01",
@@ -55329,16 +55379,41 @@
       "publication_order": 7,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "b5a83e863eb5b69544687d138943f4e38eff18694e71c2996ab8790250ea27ed",
+      "commitment_nonce": "748c9b99888e0c376f712bf4eb63cc3a252fe6cb76a102f99252127a17e1e868",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T16:55:09.636871Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2537",
       "first_observation": {
         "observed_at": "2026-12-01T16:55:25.405184Z",
         "parent_commit": "8d7cd94c780c55a1eb093569d6311c962edc874f",
         "run": "https://github.com/0xinsider/picks/actions/runs/46696968943"
-      }
+      },
+      "kickoff": "2026-12-01T19:45:00Z",
+      "resolved_at": "2026-12-01T21:58:36.371228Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.565000",
+        "condition_id": "0x2ac0e02c2d62d9e8ce3d4f40edfbb46b06b8c5df3116744dcdf88c7bd0792cd6",
+        "kickoff": "2026-12-01T19:45:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2537",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Oxford United FC vs. Sheffield Wednesday FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2537",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-01T21:58:36.371228Z",
+          "parent_commit": "4646937717836f0ae24e9fd06f0362e516f5f7b0",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46754762460"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-01",
