@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1381,
-    "sealed": 11,
+    "opened": 1382,
+    "sealed": 10,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1105,
+    "proven": 1106,
     "proven_record": {
       "wins": 580,
-      "losses": 516,
-      "decided": 1096,
+      "losses": 517,
+      "decided": 1097,
       "withdrawn": 2,
       "hit_rate": "52.9",
-      "profit_usd": "-28853.85",
-      "staked": "1096000",
-      "roi": "-2.6"
+      "profit_usd": "-29853.85",
+      "staked": "1097000",
+      "roi": "-2.7"
     },
     "wins": 764,
-    "losses": 606,
+    "losses": 607,
     "voids": 7,
-    "decided": 1370,
+    "decided": 1371,
     "withdrawn": 4,
-    "hit_rate": "55.8",
+    "hit_rate": "55.7",
     "stake_usd": "1000",
-    "profit_usd": "-7166.17",
-    "staked": "1370000",
-    "roi": "-0.5",
+    "profit_usd": "-8166.17",
+    "staked": "1371000",
+    "roi": "-0.6",
     "through": "2026-12-01"
   },
   "picks": [
@@ -55232,16 +55232,41 @@
       "publication_order": 3,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "c3e7af9d3069a2d0855ab16173af44f951e16b3476ffe9e0e6ebc9708c6c92ca",
+      "commitment_nonce": "40dad9255c9f4c4785de0c2de49a1a85626b05bcf1448688879bbe301dd303e9",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T16:10:06.716472Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2533",
       "first_observation": {
         "observed_at": "2026-12-01T16:10:22.853041Z",
         "parent_commit": "0810eaf70d6d1f15ccfde6e681f123e4ad6584fd",
         "run": "https://github.com/0xinsider/picks/actions/runs/46687885554"
-      }
+      },
+      "kickoff": "2026-12-01T17:00:00Z",
+      "resolved_at": "2026-12-01T21:02:33.410923Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.515000",
+        "condition_id": "0xcf2f12316223b5a3bbb6a2da0a2b96b49a5dec67558efe73cd120bf16af7c5ad",
+        "kickoff": "2026-12-01T17:00:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2533",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Holstein Kiel vs. 1. FC Köln",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2533",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-01T21:02:33.410923Z",
+          "parent_commit": "97c88f8c7f589bdf49d8177df7cb71863111edd9",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46744445069"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-01",
