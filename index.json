@@ -2,31 +2,31 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1385,
-    "sealed": 10,
+    "opened": 1386,
+    "sealed": 9,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1109,
+    "proven": 1110,
     "proven_record": {
       "wins": 583,
-      "losses": 517,
-      "decided": 1100,
+      "losses": 518,
+      "decided": 1101,
       "withdrawn": 2,
       "hit_rate": "53.0",
-      "profit_usd": "-28110.49",
-      "staked": "1100000",
+      "profit_usd": "-29110.49",
+      "staked": "1101000",
       "roi": "-2.6"
     },
     "wins": 767,
-    "losses": 607,
+    "losses": 608,
     "voids": 7,
-    "decided": 1374,
+    "decided": 1375,
     "withdrawn": 4,
     "hit_rate": "55.8",
     "stake_usd": "1000",
-    "profit_usd": "-6422.81",
-    "staked": "1374000",
+    "profit_usd": "-7422.81",
+    "staked": "1375000",
     "roi": "-0.5",
     "through": "2026-12-01"
   },
@@ -55476,16 +55476,41 @@
       "publication_order": 11,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "6610373c63b510e7bf2606be3cf6f51e3d929b6f089188b346efcf8e5df6a02f",
+      "commitment_nonce": "470e4a41188cfe5732ef37cb38d32fa1129d805f2ed594d8d24cd6fcb3b84683",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T19:10:35.285331Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2541",
       "first_observation": {
         "observed_at": "2026-12-01T19:10:50.467146Z",
         "parent_commit": "16c39e1acf77aabd890144832a2e0fb9a2f1d41d",
         "run": "https://github.com/0xinsider/picks/actions/runs/46723290309"
-      }
+      },
+      "kickoff": "2026-12-01T20:00:00Z",
+      "resolved_at": "2026-12-01T22:10:31.385579Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.595000",
+        "condition_id": "0xa052a95f9a394a967a773464b0f6727871a83897b4f83c1fc741c78d17b52513",
+        "kickoff": "2026-12-01T20:00:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2541",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Coventry City FC vs. Ipswich Town FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2541",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-01T22:10:31.385579Z",
+          "parent_commit": "301cc12ac2e882abb6d360d73d7af9d61151022c",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46756906741"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-01",

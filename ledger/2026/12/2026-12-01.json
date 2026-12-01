@@ -327,16 +327,41 @@
       "publication_order": 11,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "6610373c63b510e7bf2606be3cf6f51e3d929b6f089188b346efcf8e5df6a02f",
+      "commitment_nonce": "470e4a41188cfe5732ef37cb38d32fa1129d805f2ed594d8d24cd6fcb3b84683",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T19:10:35.285331Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2541",
       "first_observation": {
         "observed_at": "2026-12-01T19:10:50.467146Z",
         "parent_commit": "16c39e1acf77aabd890144832a2e0fb9a2f1d41d",
         "run": "https://github.com/0xinsider/picks/actions/runs/46723290309"
-      }
+      },
+      "kickoff": "2026-12-01T20:00:00Z",
+      "resolved_at": "2026-12-01T22:10:31.385579Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.595000",
+        "condition_id": "0xa052a95f9a394a967a773464b0f6727871a83897b4f83c1fc741c78d17b52513",
+        "kickoff": "2026-12-01T20:00:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2541",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Coventry City FC vs. Ipswich Town FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2541",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-01T22:10:31.385579Z",
+          "parent_commit": "301cc12ac2e882abb6d360d73d7af9d61151022c",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46756906741"
+        }
+      ]
     },
     {
       "pick_rank": 12,
