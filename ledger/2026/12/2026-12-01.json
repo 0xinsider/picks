@@ -101,6 +101,40 @@
         "parent_commit": "0810eaf70d6d1f15ccfde6e681f123e4ad6584fd",
         "run": "https://github.com/0xinsider/picks/actions/runs/46687885554"
       }
+    },
+    {
+      "pick_rank": 4,
+      "pick_id": "2534",
+      "publication_order": 4,
+      "is_free_selection": false,
+      "commitment_version": 2,
+      "state": "sealed",
+      "commitment_hash": "45fcb9ec6b2e2a860d83fadeee7f29c9dc122924951fcecc87eecbe99ebe2cb3",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-01T16:25:09.986456Z",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2534",
+      "first_observation": {
+        "observed_at": "2026-12-01T16:25:25.114446Z",
+        "parent_commit": "a295299bd5936739abf43dbdc45bbc15cd485b0e",
+        "run": "https://github.com/0xinsider/picks/actions/runs/46690922875"
+      }
+    },
+    {
+      "pick_rank": 5,
+      "pick_id": "2535",
+      "publication_order": 5,
+      "is_free_selection": false,
+      "commitment_version": 2,
+      "state": "sealed",
+      "commitment_hash": "20c6c4468c03e1597f6a62a77498475d50dd508bdf4cb4d3cededa87ee200cae",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-01T16:25:09.975666Z",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2535",
+      "first_observation": {
+        "observed_at": "2026-12-01T16:25:25.114446Z",
+        "parent_commit": "a295299bd5936739abf43dbdc45bbc15cd485b0e",
+        "run": "https://github.com/0xinsider/picks/actions/runs/46690922875"
+      }
     }
   ]
 }
