@@ -2,31 +2,31 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1378,
-    "sealed": 1,
+    "opened": 1379,
+    "sealed": 0,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1102,
+    "proven": 1103,
     "proven_record": {
-      "wins": 578,
+      "wins": 579,
       "losses": 515,
-      "decided": 1093,
+      "decided": 1094,
       "withdrawn": 2,
       "hit_rate": "52.9",
-      "profit_usd": "-28867.50",
-      "staked": "1093000",
+      "profit_usd": "-28292.70",
+      "staked": "1094000",
       "roi": "-2.6"
     },
-    "wins": 762,
+    "wins": 763,
     "losses": 605,
     "voids": 7,
-    "decided": 1367,
+    "decided": 1368,
     "withdrawn": 4,
-    "hit_rate": "55.7",
+    "hit_rate": "55.8",
     "stake_usd": "1000",
-    "profit_usd": "-7179.82",
-    "staked": "1367000",
+    "profit_usd": "-6605.02",
+    "staked": "1368000",
     "roi": "-0.5",
     "through": "2026-11-30"
   },
@@ -55103,16 +55103,41 @@
       "publication_order": 5,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "f2c98e2307f1f37b0eac13d35f0f388f102628bd367c260693039e14a43b1472",
+      "commitment_nonce": "a0e56e93b3644ad7de2867a1c07e69648977d9bb069c4d9904f451f7fa547a7e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-11-30T23:25:07.952329Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2530",
       "first_observation": {
         "observed_at": "2026-11-30T23:25:20.430632Z",
         "parent_commit": "25b8947bae91068d5398142d84502f0f38fd41bd",
         "run": "https://github.com/0xinsider/picks/actions/runs/46536434654"
-      }
+      },
+      "kickoff": "2026-12-01T00:00:00Z",
+      "resolved_at": "2026-12-01T02:43:19.591450Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.635000",
+        "condition_id": "0xd4cbab4c70d4db22b9b0e79341110cb0c0facc117d4730405d6b020419b62cda",
+        "kickoff": "2026-12-01T00:00:00Z",
+        "pick_date": "2026-11-30",
+        "pick_id": "2530",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Pistons",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Nuggets vs. Pistons",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2530",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-01T02:43:19.591450Z",
+          "parent_commit": "72c33c5d6cbee58010ef26714d856727862d1caa",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46563207596"
+        }
+      ]
     }
   ]
 }
