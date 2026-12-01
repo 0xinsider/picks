@@ -7,16 +7,41 @@
       "publication_order": 1,
       "is_free_selection": true,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "69cad266c91cc2c1cdf9d65b76df01872a802f6eeb71776117822eec99e17957",
+      "commitment_nonce": "6cf3c7fc8365ad3964969b9586354ea7509ae63fdc93a2ff5ea95a63db4cd55b",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T08:00:30.554029Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2531",
       "first_observation": {
         "observed_at": "2026-12-01T08:00:45.424514Z",
         "parent_commit": "39db6ca47e22102a8da9744a1892aa5137dc39e9",
         "run": "https://github.com/0xinsider/picks/actions/runs/46603107525"
-      }
+      },
+      "kickoff": "2026-12-01T11:00:00Z",
+      "resolved_at": "2026-12-01T15:20:00.611223Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.695000",
+        "condition_id": "0x14c4ed446663861915e8e83c0df729ef4ad38fff8c44f89f9f36233941573302",
+        "kickoff": "2026-12-01T11:00:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2531",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Natus Vincere",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: TheMongolz vs Natus Vincere (BO3) - PGL Major Singapore Stage 2",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2531",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-01T15:20:00.611223Z",
+          "parent_commit": "b5f672c8da5cf81a66d18883702ab92ffd945912",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46677810486"
+        }
+      ]
     },
     {
       "pick_rank": 2,
