@@ -24,16 +24,41 @@
       "publication_order": 2,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "2971e1d0cb4fff2bb62d2e75cdbada2ab27d5bd5cf752ec5fc70d627597148f1",
+      "commitment_nonce": "4dfcd4b6193fa218472286591a55983879717531d70b8db106fb0878c0ff3ba9",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T08:00:30.564886Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2532",
       "first_observation": {
         "observed_at": "2026-12-01T08:00:45.424514Z",
         "parent_commit": "39db6ca47e22102a8da9744a1892aa5137dc39e9",
         "run": "https://github.com/0xinsider/picks/actions/runs/46603107525"
-      }
+      },
+      "kickoff": "2026-12-01T11:00:00Z",
+      "resolved_at": "2026-12-01T13:13:31.559054Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.615000",
+        "condition_id": "0x7340887f982ddaa2da2d1343bf0999190b115cc06338dad404a25ba956c83c75",
+        "kickoff": "2026-12-01T11:00:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2532",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Sangal",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: Sangal vs Iberian Soul (BO3) - ROG Journey Group B",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2532",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-01T13:13:31.559054Z",
+          "parent_commit": "d895043b805edbaa592d1d3354d02ed28c2a1e61",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46654088516"
+        }
+      ]
     }
   ]
 }
