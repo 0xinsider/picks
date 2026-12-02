@@ -654,16 +654,41 @@
       "publication_order": 17,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "1b82ed5c7295e1dc8cac59894c98d8b2d5fa2da4ff2a0dbd7307bc6d7600d0bc",
+      "commitment_nonce": "44c82ca91084f2a5fe7e95612bdc7937abdc3402f9187dfc0280c83265d7f41b",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T23:40:28.408411Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2547",
       "first_observation": {
         "observed_at": "2026-12-01T23:40:42.335241Z",
         "parent_commit": "eecf27f1d645c5571c4ea7525555d6b1d38ad49f",
         "run": "https://github.com/0xinsider/picks/actions/runs/46772000776"
-      }
+      },
+      "kickoff": "2026-12-02T02:40:00Z",
+      "resolved_at": "2026-12-02T05:35:52.973576Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.635000",
+        "condition_id": "0xfc72ecf493deb85ca64728661c8ce139f04a3ae2c91a32d4b46b3fbd9880ab51",
+        "kickoff": "2026-12-02T02:40:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2547",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Stars",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Stars vs. Kraken",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2547",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-02T05:35:52.973576Z",
+          "parent_commit": "353ef713ed481e07c67e2c385df3cfe9135510af",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46818271898"
+        }
+      ]
     },
     {
       "pick_rank": 18,
