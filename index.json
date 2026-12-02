@@ -2,31 +2,31 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1392,
-    "sealed": 8,
+    "opened": 1393,
+    "sealed": 7,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1116,
+    "proven": 1117,
     "proven_record": {
-      "wins": 588,
+      "wins": 589,
       "losses": 519,
-      "decided": 1107,
+      "decided": 1108,
       "withdrawn": 2,
-      "hit_rate": "53.1",
-      "profit_usd": "-25065.59",
-      "staked": "1107000",
-      "roi": "-2.3"
+      "hit_rate": "53.2",
+      "profit_usd": "-24412.70",
+      "staked": "1108000",
+      "roi": "-2.2"
     },
-    "wins": 772,
+    "wins": 773,
     "losses": 609,
     "voids": 7,
-    "decided": 1381,
+    "decided": 1382,
     "withdrawn": 4,
     "hit_rate": "55.9",
     "stake_usd": "1000",
-    "profit_usd": "-3377.91",
-    "staked": "1381000",
+    "profit_usd": "-2725.01",
+    "staked": "1382000",
     "roi": "-0.2",
     "through": "2026-12-01"
   },
@@ -55680,16 +55680,41 @@
       "publication_order": 14,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "06ac9c53cd8f7615a2531222c75df2e8cb68ece6c2259a28848befa5b0e111af",
+      "commitment_nonce": "fafa24ee88d6285f73e7a1c9e372ffa7e0c573214c039de3a2adb46e52ec23be",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T21:31:06.767265Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2544",
       "first_observation": {
         "observed_at": "2026-12-01T21:31:20.041745Z",
         "parent_commit": "a16f60012bfc6908909855a3999e5dd387eaf9fb",
         "run": "https://github.com/0xinsider/picks/actions/runs/46749739288"
-      }
+      },
+      "kickoff": "2026-12-02T00:30:00Z",
+      "resolved_at": "2026-12-02T03:23:42.289217Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.605000",
+        "condition_id": "0xb669f4f4b98d8f25ce4b3a5cb91cc5ace465a92eaa89eaab6881b0473f949b1c",
+        "kickoff": "2026-12-02T00:30:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2544",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Heat",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Hawks vs. Heat",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2544",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-02T03:23:42.289217Z",
+          "parent_commit": "accb944378aa1999d6a469be01490e8798f1b621",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46802242974"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-01",
