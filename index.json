@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1390,
-    "sealed": 9,
+    "opened": 1391,
+    "sealed": 8,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1114,
+    "proven": 1115,
     "proven_record": {
-      "wins": 586,
+      "wins": 587,
       "losses": 519,
-      "decided": 1105,
+      "decided": 1106,
       "withdrawn": 2,
-      "hit_rate": "53.0",
-      "profit_usd": "-27253.39",
-      "staked": "1105000",
-      "roi": "-2.5"
+      "hit_rate": "53.1",
+      "profit_usd": "-25900.45",
+      "staked": "1106000",
+      "roi": "-2.3"
     },
-    "wins": 770,
+    "wins": 771,
     "losses": 609,
     "voids": 7,
-    "decided": 1379,
+    "decided": 1380,
     "withdrawn": 4,
-    "hit_rate": "55.8",
+    "hit_rate": "55.9",
     "stake_usd": "1000",
-    "profit_usd": "-5565.71",
-    "staked": "1379000",
-    "roi": "-0.4",
+    "profit_usd": "-4212.77",
+    "staked": "1380000",
+    "roi": "-0.3",
     "through": "2026-12-01"
   },
   "picks": [
@@ -55594,16 +55594,41 @@
       "publication_order": 12,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "33a2bd00a5e15a23efc428852b560f69aea1dde522d4bcb39a1d4a7c5bb9617c",
+      "commitment_nonce": "690f9fba9d3a4334850e35f0d68264592b64302253891045e3c4e8590e1faeb7",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T21:00:33.166766Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2542",
       "first_observation": {
         "observed_at": "2026-12-01T21:00:48.312911Z",
         "parent_commit": "7abb39a40d2375fa223c05efb4f81e7466ef7662",
         "run": "https://github.com/0xinsider/picks/actions/runs/46744071027"
-      }
+      },
+      "kickoff": "2026-12-02T00:00:00Z",
+      "resolved_at": "2026-12-02T02:51:54.477365Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.425000",
+        "condition_id": "0x0e6ceb1c0e46e9eb932df0f2c6a194409b076684a185219abbc78ed081e30eac",
+        "kickoff": "2026-12-02T00:00:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2542",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Canucks vs. Capitals",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2542",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-02T02:51:54.477365Z",
+          "parent_commit": "07eeffb6b5754555d3b2453ec08742654f71c8c5",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46798255215"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-01",
