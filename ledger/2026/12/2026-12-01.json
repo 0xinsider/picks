@@ -696,16 +696,41 @@
       "publication_order": 18,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "0d06760d0f30cabda3a51285276cf3bb8e87bde1e71e7e5e8d94ad404682de32",
+      "commitment_nonce": "55710e34bd9df0e5190f63fd6de26486e1aef3708a8af16039b511f7620703d2",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T00:25:09.689385Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2548",
       "first_observation": {
         "observed_at": "2026-12-02T00:25:22.411770Z",
         "parent_commit": "82194772c5dec0621b71d9aa1c2098916cf02d26",
         "run": "https://github.com/0xinsider/picks/actions/runs/46778715950"
-      }
+      },
+      "kickoff": "2026-12-02T03:00:00Z",
+      "resolved_at": "2026-12-02T05:59:24.043583Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.425000",
+        "condition_id": "0x6ff07b3071e4e4b1cc0f942679a8c89a5babe7c51a65db444988b0a67be0c7dd",
+        "kickoff": "2026-12-02T03:00:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2548",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Ducks",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Wild vs. Ducks",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2548",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-02T05:59:24.043583Z",
+          "parent_commit": "ac3a0d2769fc2a6e385990f738885d3c31818d71",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46821154588"
+        }
+      ]
     },
     {
       "pick_rank": 19,
