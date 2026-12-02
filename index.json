@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1408,
-    "sealed": 6,
+    "opened": 1409,
+    "sealed": 5,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1132,
+    "proven": 1133,
     "proven_record": {
       "wins": 599,
-      "losses": 524,
-      "decided": 1123,
+      "losses": 525,
+      "decided": 1124,
       "withdrawn": 2,
       "hit_rate": "53.3",
-      "profit_usd": "-21114.04",
-      "staked": "1123000",
-      "roi": "-1.9"
+      "profit_usd": "-22114.04",
+      "staked": "1124000",
+      "roi": "-2.0"
     },
     "wins": 783,
-    "losses": 614,
+    "losses": 615,
     "voids": 7,
-    "decided": 1397,
+    "decided": 1398,
     "withdrawn": 4,
     "hit_rate": "56.0",
     "stake_usd": "1000",
-    "profit_usd": "573.64",
-    "staked": "1397000",
-    "roi": "0.0",
+    "profit_usd": "-426.36",
+    "staked": "1398000",
+    "roi": "-0.0",
     "through": "2026-12-02"
   },
   "picks": [
@@ -56153,16 +56153,41 @@
       "publication_order": 4,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "3cd774c51958c5c48159569d2b862c2043b4aa9b671352d9ca425bed30d6d42d",
+      "commitment_nonce": "d06d110f55e3cbbf15c9389a2961fbf2ade68de6db6a6741f42962547431bc9c",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T16:45:03.767205Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2555",
       "first_observation": {
         "observed_at": "2026-12-02T16:45:17.230417Z",
         "parent_commit": "898148387c65265047092d93374ba21511a9ba12",
         "run": "https://github.com/0xinsider/picks/actions/runs/46928352976"
-      }
+      },
+      "kickoff": "2026-12-02T19:45:00Z",
+      "resolved_at": "2026-12-02T23:40:19.067188Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.575000",
+        "condition_id": "0x618bd2e5a361967979eb9f03381d6ca9b3e62f6520295d01a57788b60bd8ec99",
+        "kickoff": "2026-12-02T19:45:00Z",
+        "pick_date": "2026-12-02",
+        "pick_id": "2555",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Heart of Midlothian FC vs. Aberdeen FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2555",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-02T23:40:19.067188Z",
+          "parent_commit": "a8ccffd35a98625b4e564719026346b8fc2ca8a1",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46996721016"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-02",
