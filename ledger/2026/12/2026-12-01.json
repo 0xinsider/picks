@@ -822,16 +822,41 @@
       "publication_order": 21,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "d2172e28ff095ebb27210c335eab03ff0010d240efb40fb0a682d3d740050323",
+      "commitment_nonce": "1531ef0452e451869641a0b7fbd0f76631c22e1a536ac720930208b7952e0c18",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T03:22:13.720034Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2551",
       "first_observation": {
         "observed_at": "2026-12-02T03:22:29.469239Z",
         "parent_commit": "38717aed91ddba6e807fac78d3b79da5f8191c93",
         "run": "https://github.com/0xinsider/picks/actions/runs/46802057474"
-      }
+      },
+      "kickoff": "2026-12-02T04:00:00Z",
+      "resolved_at": "2026-12-02T09:29:33.331137Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.565000",
+        "condition_id": "0xe2f688465049f45709dd137570255deba11f22b5b0b2207ca16c46d4f26b734f",
+        "kickoff": "2026-12-02T04:00:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2551",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "BetBoom Team",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: BetBoom Team vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2551",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-02T09:29:33.331137Z",
+          "parent_commit": "6f39e9bf8d49369fb3726b9cd06a68ed2fb3694f",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46851519960"
+        }
+      ]
     }
   ]
 }
