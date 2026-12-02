@@ -738,16 +738,41 @@
       "publication_order": 19,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "5a63c0556b9f2d2de8a58483702dbc659fa82889e0ddc8c3e027e69a4228e456",
+      "commitment_nonce": "69af7f60995e79f044b2f3e8d3a4961f547acf4441146887c5c1e1dd73fe249c",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T01:40:14.294633Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2549",
       "first_observation": {
         "observed_at": "2026-12-02T01:40:25.235085Z",
         "parent_commit": "9bf47f7d16ae5b36ee2fc11b8dc60db975e3a894",
         "run": "https://github.com/0xinsider/picks/actions/runs/46789060619"
-      }
+      },
+      "kickoff": "2026-12-02T03:00:00Z",
+      "resolved_at": "2026-12-02T06:17:27.537356Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.455000",
+        "condition_id": "0xc71393e861b75aa9f84025fcf27ad351d4c7b8adb493c76530647d21a388bf9e",
+        "kickoff": "2026-12-02T03:00:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2549",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Kings",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Golden Knights vs. Kings",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2549",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-02T06:17:27.537356Z",
+          "parent_commit": "0241571df448a6582621a1aee1ae08d9f17d62fb",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46823490027"
+        }
+      ]
     },
     {
       "pick_rank": 20,
