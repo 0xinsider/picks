@@ -234,16 +234,41 @@
       "publication_order": 8,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "3310f7411f22ff1ee980d95ea5ade0205c6787046d4369d7ee1be7359858a106",
+      "commitment_nonce": "4f36adc6b124b2379f2075a8d235ed1713409d6b8bb31c3ab52c7adeae1f73a1",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T19:01:00.196956Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2559",
       "first_observation": {
         "observed_at": "2026-12-02T19:01:13.847656Z",
         "parent_commit": "3c0b9192e733d20fed34fb50267cf32f60fe1090",
         "run": "https://github.com/0xinsider/picks/actions/runs/46946327031"
-      }
+      },
+      "kickoff": "2026-12-02T19:45:00Z",
+      "resolved_at": "2026-12-02T23:37:40.522220Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x43500cd8ab8a4bb0e4e0556f10709fe08cc3f4c7e9b5967451d0a1d71ead1081",
+        "kickoff": "2026-12-02T19:45:00Z",
+        "pick_date": "2026-12-02",
+        "pick_id": "2559",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "St Johnstone FC vs. St Mirren FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2559",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-02T23:37:40.522220Z",
+          "parent_commit": "fe8ee63cc823a899d93533a0c26d673036ed77d2",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46996330489"
+        }
+      ]
     },
     {
       "pick_rank": 9,
@@ -251,16 +276,41 @@
       "publication_order": 9,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "1542a5f27b8a16a55f5a3df280759b8b20a2265768947473d95f089c867d7a9c",
+      "commitment_nonce": "649cbabaecd0017b7eaf111fea037e5903f84459145b154fe06e45db6a08788a",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T19:01:00.268299Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2560",
       "first_observation": {
         "observed_at": "2026-12-02T19:01:13.847656Z",
         "parent_commit": "3c0b9192e733d20fed34fb50267cf32f60fe1090",
         "run": "https://github.com/0xinsider/picks/actions/runs/46946327031"
-      }
+      },
+      "kickoff": "2026-12-02T19:45:00Z",
+      "resolved_at": "2026-12-02T23:37:38.919335Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x3238b75d955da1723be91f3caaaf95074be05933c75b41a8eb002b3bda921e77",
+        "kickoff": "2026-12-02T19:45:00Z",
+        "pick_date": "2026-12-02",
+        "pick_id": "2560",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "St Johnstone FC vs. St Mirren FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2560",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-02T23:37:38.919335Z",
+          "parent_commit": "fe8ee63cc823a899d93533a0c26d673036ed77d2",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46996330489"
+        }
+      ]
     },
     {
       "pick_rank": 10,
