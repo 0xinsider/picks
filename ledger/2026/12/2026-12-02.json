@@ -66,16 +66,41 @@
       "publication_order": 3,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "009a702279187eb9366425332c28824fc003c1b4766b09a8d5632f749efa20ce",
+      "commitment_nonce": "80051818de5829d0cbc9ebfef19a490d986cec298f4666e11afdea8836c4b78a",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T10:28:11.775229Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2554",
       "first_observation": {
         "observed_at": "2026-12-02T10:28:25.004737Z",
         "parent_commit": "82bf8c0fe07639a2758211b340fbdf60cefa1f18",
         "run": "https://github.com/0xinsider/picks/actions/runs/46861475980"
-      }
+      },
+      "kickoff": "2026-12-02T11:30:00Z",
+      "resolved_at": "2026-12-02T15:13:07.115034Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.645000",
+        "condition_id": "0xec1441fe8c58a66cb165b7905691f65f8a3a3bab2da12f37d3c5c13e46041629",
+        "kickoff": "2026-12-02T11:30:00Z",
+        "pick_date": "2026-12-02",
+        "pick_id": "2554",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Aurora Gaming",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: Aurora Gaming vs 1WIN (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2554",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-02T15:13:07.115034Z",
+          "parent_commit": "00fac97be76c80fa0facbacdc029c4c8fa2f4277",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46911881851"
+        }
+      ]
     }
   ]
 }
