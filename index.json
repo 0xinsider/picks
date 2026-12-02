@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1402,
-    "sealed": 11,
+    "opened": 1403,
+    "sealed": 10,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1126,
+    "proven": 1127,
     "proven_record": {
       "wins": 594,
-      "losses": 523,
-      "decided": 1117,
+      "losses": 524,
+      "decided": 1118,
       "withdrawn": 2,
-      "hit_rate": "53.2",
-      "profit_usd": "-24776.14",
-      "staked": "1117000",
-      "roi": "-2.2"
+      "hit_rate": "53.1",
+      "profit_usd": "-25776.14",
+      "staked": "1118000",
+      "roi": "-2.3"
     },
     "wins": 778,
-    "losses": 613,
+    "losses": 614,
     "voids": 7,
-    "decided": 1391,
+    "decided": 1392,
     "withdrawn": 4,
     "hit_rate": "55.9",
     "stake_usd": "1000",
-    "profit_usd": "-3088.46",
-    "staked": "1391000",
-    "roi": "-0.2",
+    "profit_usd": "-4088.46",
+    "staked": "1392000",
+    "roi": "-0.3",
     "through": "2026-12-02"
   },
   "picks": [
@@ -56243,16 +56243,41 @@
       "publication_order": 10,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "4dcbc289f443dd6aa957215a2e08ad2fa2b351733fc26a1c981e362273e438ad",
+      "commitment_nonce": "8688bf1737a0b28ad92031f95e438337df1384c70bba26fe2661274b837fc821",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T19:10:07.876450Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2561",
       "first_observation": {
         "observed_at": "2026-12-02T19:10:50.485904Z",
         "parent_commit": "d2adc76505baa4a9faeb0c4a475c5f61248242af",
         "run": "https://github.com/0xinsider/picks/actions/runs/46948249740"
-      }
+      },
+      "kickoff": "2026-12-02T20:15:00Z",
+      "resolved_at": "2026-12-02T22:24:16.907115Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.555000",
+        "condition_id": "0x7c5e3b1bce1bd95941f8b73082a8afb08bf9280b01ffbf1bec7226605651f561",
+        "kickoff": "2026-12-02T20:15:00Z",
+        "pick_date": "2026-12-02",
+        "pick_id": "2561",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Brentford FC vs. Arsenal FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2561",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-02T22:24:16.907115Z",
+          "parent_commit": "f411e16ae21e665e67a35e2930f5bab2bc3e7334",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46984606900"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-02",
