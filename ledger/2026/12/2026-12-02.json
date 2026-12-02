@@ -49,16 +49,41 @@
       "publication_order": 2,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "9d35eef34a7255fad87cf98f9f7087d9f65c756a80028f964a164d40798a92ef",
+      "commitment_nonce": "e31d22f1915781233c48206d3dac71e01bb856d9a004c2f26208c6fb91924404",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T09:00:02.585856Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2553",
       "first_observation": {
         "observed_at": "2026-12-02T09:00:19.757969Z",
         "parent_commit": "c48cc58722f9979d20e8bffa85350f9f3ce577f3",
         "run": "https://github.com/0xinsider/picks/actions/runs/46846598026"
-      }
+      },
+      "kickoff": "2026-12-02T12:00:00Z",
+      "resolved_at": "2026-12-02T15:40:49.441488Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.665000",
+        "condition_id": "0x5b8af1616de7cf53ca9ddca3f99afea9598eb3ebe9ae955dcf7fbb88826654f9",
+        "kickoff": "2026-12-02T12:00:00Z",
+        "pick_date": "2026-12-02",
+        "pick_id": "2553",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "FURIA",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: FURIA vs NIP (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2553",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-02T15:40:49.441488Z",
+          "parent_commit": "7338e313b7914789a8f835b9155e8da104a454ca",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46917544337"
+        }
+      ]
     },
     {
       "pick_rank": 3,
