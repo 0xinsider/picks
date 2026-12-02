@@ -7,16 +7,41 @@
       "publication_order": 1,
       "is_free_selection": true,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "5d4644f2db911d07be89e6ccb71c7023218ab6d49d9eae9771dc7256f56bc68d",
+      "commitment_nonce": "4b75a71edafe13de3a6c535fa56e57dab6b7bc594613a006703c69dc7a136cf0",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T06:57:52.071015Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2552",
       "first_observation": {
         "observed_at": "2026-12-02T06:58:05.584743Z",
         "parent_commit": "f53c6d5d13b5a6311eb06760c020662c8978be0b",
         "run": "https://github.com/0xinsider/picks/actions/runs/46828780374"
-      }
+      },
+      "kickoff": "2026-12-02T09:00:00Z",
+      "resolved_at": "2026-12-02T11:44:34.598271Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.705000",
+        "condition_id": "0x32f6972587af79913b175403abc5a96956bf6ced9394c21235fcde35d6202393",
+        "kickoff": "2026-12-02T09:00:00Z",
+        "pick_date": "2026-12-02",
+        "pick_id": "2552",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Natus Vincere",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: Legacy vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2552",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-02T11:44:34.598271Z",
+          "parent_commit": "602c34b798bfab8e917235b0debf535f217e1428",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46874192820"
+        }
+      ]
     },
     {
       "pick_rank": 2,
