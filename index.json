@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1389,
-    "sealed": 10,
+    "opened": 1390,
+    "sealed": 9,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1113,
+    "proven": 1114,
     "proven_record": {
-      "wins": 585,
+      "wins": 586,
       "losses": 519,
-      "decided": 1104,
+      "decided": 1105,
       "withdrawn": 2,
       "hit_rate": "53.0",
-      "profit_usd": "-28403.93",
-      "staked": "1104000",
-      "roi": "-2.6"
+      "profit_usd": "-27253.39",
+      "staked": "1105000",
+      "roi": "-2.5"
     },
-    "wins": 769,
+    "wins": 770,
     "losses": 609,
     "voids": 7,
-    "decided": 1378,
+    "decided": 1379,
     "withdrawn": 4,
     "hit_rate": "55.8",
     "stake_usd": "1000",
-    "profit_usd": "-6716.25",
-    "staked": "1378000",
-    "roi": "-0.5",
+    "profit_usd": "-5565.71",
+    "staked": "1379000",
+    "roi": "-0.4",
     "through": "2026-12-01"
   },
   "picks": [
@@ -55666,16 +55666,41 @@
       "publication_order": 16,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "9531446b86a65f5679726ea821229650c7e0208eefbdf57bb7d234d144453e52",
+      "commitment_nonce": "40d7aed50a335da2a5206f4d9c6a4d36644d10c8ddf9bb1d9a494fe564f5c14e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T22:10:20.652447Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2546",
       "first_observation": {
         "observed_at": "2026-12-01T22:10:34.131988Z",
         "parent_commit": "544b0204086003005af3bd4d95a416916a8b7f24",
         "run": "https://github.com/0xinsider/picks/actions/runs/46756872172"
-      }
+      },
+      "kickoff": "2026-12-02T00:00:00Z",
+      "resolved_at": "2026-12-02T02:39:53.111695Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.465000",
+        "condition_id": "0xf01d6e0f5405a63c2d36c84fa7605e0e480dcd4fb6fd23a110c42ab7317bbc8c",
+        "kickoff": "2026-12-02T00:00:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2546",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Pacers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Pacers vs. Cavaliers",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2546",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-02T02:39:53.111695Z",
+          "parent_commit": "fe264e8a86d48cb51034bf00dbf5df53dcc8fbb7",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46796753235"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-01",
