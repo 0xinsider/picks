@@ -167,16 +167,41 @@
       "publication_order": 6,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "dbceb49f47e1f402aa5a4c32fd2ffdedcd33aa9fca4023b4b04d2eb997e3a92a",
+      "commitment_nonce": "3153806629f5ed834ededb90e24fb87d7bb91e65dfecd218645c92e75ae6cf7e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T18:20:04.293738Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2557",
       "first_observation": {
         "observed_at": "2026-12-02T18:20:22.230222Z",
         "parent_commit": "5948bbe38fcad4b86ab4ab29040161d2dc7e93bc",
         "run": "https://github.com/0xinsider/picks/actions/runs/46938670336"
-      }
+      },
+      "kickoff": "2026-12-02T20:15:00Z",
+      "resolved_at": "2026-12-02T22:27:17.592899Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.405000",
+        "condition_id": "0x192323245948fd7cdfd699146e704224e9e5b2707fba3a03f24eca571a16675f",
+        "kickoff": "2026-12-02T20:15:00Z",
+        "pick_date": "2026-12-02",
+        "pick_id": "2557",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Newcastle United FC vs. Manchester United FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2557",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-02T22:27:17.592899Z",
+          "parent_commit": "04f592ed4e68ff1a1ee8f9ff06e66acdeb6f6c43",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46985117550"
+        }
+      ]
     },
     {
       "pick_rank": 8,
@@ -260,16 +285,41 @@
       "publication_order": 11,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "8166a21f76bfb88c55d8c273d6682466f6cc5ba0814f32e902c752f6f3cd7d7d",
+      "commitment_nonce": "b9dc639a3ef5eb169bc7b0bd20f11a52bf75391e497152122d10c4ebc23bf76c",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T19:15:03.151133Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2562",
       "first_observation": {
         "observed_at": "2026-12-02T19:15:38.550462Z",
         "parent_commit": "e8e6c11281099d85036a96f010c13446afea5028",
         "run": "https://github.com/0xinsider/picks/actions/runs/46949399612"
-      }
+      },
+      "kickoff": "2026-12-02T20:15:00Z",
+      "resolved_at": "2026-12-02T22:27:15.580931Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.535000",
+        "condition_id": "0x1822769caa5e20d481e5cb998a9fd56ee8939f9d0e8176c58889be939657f6a3",
+        "kickoff": "2026-12-02T20:15:00Z",
+        "pick_date": "2026-12-02",
+        "pick_id": "2562",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Aston Villa FC vs. Everton FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2562",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-02T22:27:15.580931Z",
+          "parent_commit": "04f592ed4e68ff1a1ee8f9ff06e66acdeb6f6c43",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46985117550"
+        }
+      ]
     },
     {
       "pick_rank": 12,
