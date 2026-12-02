@@ -2,31 +2,31 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1405,
-    "sealed": 8,
+    "opened": 1406,
+    "sealed": 7,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1129,
+    "proven": 1130,
     "proven_record": {
-      "wins": 596,
+      "wins": 597,
       "losses": 524,
-      "decided": 1120,
+      "decided": 1121,
       "withdrawn": 2,
-      "hit_rate": "53.2",
-      "profit_usd": "-23437.85",
-      "staked": "1120000",
+      "hit_rate": "53.3",
+      "profit_usd": "-22999.00",
+      "staked": "1121000",
       "roi": "-2.1"
     },
-    "wins": 780,
+    "wins": 781,
     "losses": 614,
     "voids": 7,
-    "decided": 1394,
+    "decided": 1395,
     "withdrawn": 4,
     "hit_rate": "56.0",
     "stake_usd": "1000",
-    "profit_usd": "-1750.17",
-    "staked": "1394000",
+    "profit_usd": "-1311.32",
+    "staked": "1395000",
     "roi": "-0.1",
     "through": "2026-12-02"
   },
@@ -56171,16 +56171,41 @@
       "publication_order": 5,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "3cdfe0640113eaee94616fed1f435477c6ac8352f72a4bb0c635c4d306b5df37",
+      "commitment_nonce": "6959390906d3c0175c402dfe03fb3e47926e1167ae4c31425e5794e7efb2a6eb",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T17:30:02.913734Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2556",
       "first_observation": {
         "observed_at": "2026-12-02T17:30:16.101147Z",
         "parent_commit": "6781b63718904bb14380b9cf6d16446a85b81dc0",
         "run": "https://github.com/0xinsider/picks/actions/runs/46933516528"
-      }
+      },
+      "kickoff": "2026-12-02T20:30:00Z",
+      "resolved_at": "2026-12-02T22:45:25.766691Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.695000",
+        "condition_id": "0x1a07b8c7bd025a908791484b5cee1d154cbd09e58fd1ffef23aaf20893c42760",
+        "kickoff": "2026-12-02T20:30:00Z",
+        "pick_date": "2026-12-02",
+        "pick_id": "2556",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "FC Barcelona vs. Club Atlético de Madrid",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2556",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-02T22:45:25.766691Z",
+          "parent_commit": "65cb05cd88ece6a8467d05c0e9e71661d2aeb4ea",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46988146321"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-02",
