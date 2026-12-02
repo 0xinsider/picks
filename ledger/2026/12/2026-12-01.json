@@ -486,16 +486,41 @@
       "publication_order": 13,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "6409c80a778b2f9d5316fc8ed198cbeda8d4729df33675c2002c98b8c371f274",
+      "commitment_nonce": "10bb9dc65968f86f3cc5e51c58e95574af63a20aef35da12fa51fdaac0032452",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T21:00:33.181858Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2543",
       "first_observation": {
         "observed_at": "2026-12-01T21:00:48.312911Z",
         "parent_commit": "7abb39a40d2375fa223c05efb4f81e7466ef7662",
         "run": "https://github.com/0xinsider/picks/actions/runs/46744071027"
-      }
+      },
+      "kickoff": "2026-12-02T00:00:00Z",
+      "resolved_at": "2026-12-02T02:54:26.366526Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.545000",
+        "condition_id": "0x6ce410e098410ba4feb50cce6239e0e4c51993c1e278226d3e4efae9f453228a",
+        "kickoff": "2026-12-02T00:00:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2543",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Panthers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Panthers vs. Islanders",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2543",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-02T02:54:26.366526Z",
+          "parent_commit": "5b978bd7730703081349803233ef14c835d50d1c",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46798573937"
+        }
+      ]
     },
     {
       "pick_rank": 14,
