@@ -133,16 +133,41 @@
       "publication_order": 4,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "45fcb9ec6b2e2a860d83fadeee7f29c9dc122924951fcecc87eecbe99ebe2cb3",
+      "commitment_nonce": "d928bed8995cdfde149538e9723fe59b2b878d26e0322101ea23540ea45b2a3d",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T16:25:09.986456Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2534",
       "first_observation": {
         "observed_at": "2026-12-01T16:25:25.114446Z",
         "parent_commit": "a295299bd5936739abf43dbdc45bbc15cd485b0e",
         "run": "https://github.com/0xinsider/picks/actions/runs/46690922875"
-      }
+      },
+      "kickoff": "2026-12-01T19:00:00Z",
+      "resolved_at": "2026-12-02T00:08:30.895769Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0xc678fb754e75804ad3761038d86d9e909411f0b210b29a762718310ab43a9552",
+        "kickoff": "2026-12-01T19:00:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2534",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Willem II Tilburg vs. SBV Excelsior",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2534",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-02T00:08:30.895769Z",
+          "parent_commit": "7c2ef7a3e6ddb441894e28dfdabfb03c45cc4b0a",
+          "run": "https://github.com/0xinsider/picks/actions/runs/46776242854"
+        }
+      ]
     },
     {
       "pick_rank": 5,
