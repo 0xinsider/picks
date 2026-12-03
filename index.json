@@ -2,31 +2,31 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1417,
-    "sealed": 6,
+    "opened": 1418,
+    "sealed": 5,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1141,
+    "proven": 1142,
     "proven_record": {
-      "wins": 605,
+      "wins": 606,
       "losses": 527,
-      "decided": 1132,
+      "decided": 1133,
       "withdrawn": 2,
-      "hit_rate": "53.4",
-      "profit_usd": "-20270.40",
-      "staked": "1132000",
+      "hit_rate": "53.5",
+      "profit_usd": "-19928.12",
+      "staked": "1133000",
       "roi": "-1.8"
     },
-    "wins": 789,
+    "wins": 790,
     "losses": 617,
     "voids": 7,
-    "decided": 1406,
+    "decided": 1407,
     "withdrawn": 4,
     "hit_rate": "56.1",
     "stake_usd": "1000",
-    "profit_usd": "1417.28",
-    "staked": "1406000",
+    "profit_usd": "1759.57",
+    "staked": "1407000",
     "roi": "0.1",
     "through": "2026-12-03"
   },
@@ -56834,16 +56834,41 @@
       "publication_order": 5,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "dbb039bfd7e4ac887bc3b5ff394fc5adf1d9933ebb93cc08cef75a5bafa40bb4",
+      "commitment_nonce": "685d9a35a2c4c8ce6e451062d02add5de5bf6bfb36c8cfe9df364775c68728e1",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-03T08:00:36.053093Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2573",
       "first_observation": {
         "observed_at": "2026-12-03T08:00:53.025682Z",
         "parent_commit": "1e4a4ee27d9e54e078624b95860daf50c834a6f2",
         "run": "https://github.com/0xinsider/picks/actions/runs/47062701053"
-      }
+      },
+      "kickoff": "2026-12-03T11:00:00Z",
+      "resolved_at": "2026-12-03T13:43:46.516049Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.745000",
+        "condition_id": "0x683e67a7a9f1f8727b478a09515012dec464a76e257e85d659bc1ad1e8ddc289",
+        "kickoff": "2026-12-03T11:00:00Z",
+        "pick_date": "2026-12-03",
+        "pick_id": "2573",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "BIG",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: BIG vs EYEBALLERS (BO3) - ROG Journey Group D",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2573",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-03T13:43:46.516049Z",
+          "parent_commit": "9c53df631ea2b6f070756a1112ff884ba9ea2552",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47118759913"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-03",
