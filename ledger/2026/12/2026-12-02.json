@@ -612,16 +612,41 @@
       "publication_order": 17,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "de2a4c711e89169cf5b97fe1454cfd13cc3198290a354a5c6d115e915a958b7a",
+      "commitment_nonce": "cb16773f5d5bd3727096441ce9b0d220ec4d5d81e90e5ebc86768126f6206495",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-03T01:00:23.226319Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2568",
       "first_observation": {
         "observed_at": "2026-12-03T01:00:35.148807Z",
         "parent_commit": "81450d1565cfab7026b19db081adf37df5c218ea",
         "run": "https://github.com/0xinsider/picks/actions/runs/47007899971"
-      }
+      },
+      "kickoff": "2026-12-03T04:00:00Z",
+      "resolved_at": "2026-12-03T05:36:57.729136Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.685000",
+        "condition_id": "0x71d658b4f7293bc623900602b86f59738dc3469d4bc38f19084ec18052dfa19a",
+        "kickoff": "2026-12-03T04:00:00Z",
+        "pick_date": "2026-12-02",
+        "pick_id": "2568",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "MOUZ",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: MOUZ vs 100 Thieves (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2568",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-03T05:36:57.729136Z",
+          "parent_commit": "e8762bb93c48e5477d0b8754da05d134eac78922",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47043876787"
+        }
+      ]
     }
   ]
 }
