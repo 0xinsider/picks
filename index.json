@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1422,
-    "sealed": 5,
+    "opened": 1423,
+    "sealed": 4,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1146,
+    "proven": 1147,
     "proven_record": {
-      "wins": 607,
+      "wins": 608,
       "losses": 529,
-      "decided": 1136,
+      "decided": 1137,
       "withdrawn": 2,
-      "hit_rate": "53.4",
-      "profit_usd": "-20986.37",
-      "staked": "1136000",
+      "hit_rate": "53.5",
+      "profit_usd": "-20117.21",
+      "staked": "1137000",
       "roi": "-1.8"
     },
-    "wins": 791,
+    "wins": 792,
     "losses": 619,
     "voids": 8,
-    "decided": 1410,
+    "decided": 1411,
     "withdrawn": 4,
     "hit_rate": "56.1",
     "stake_usd": "1000",
-    "profit_usd": "701.31",
-    "staked": "1410000",
-    "roi": "0.0",
+    "profit_usd": "1570.47",
+    "staked": "1411000",
+    "roi": "0.1",
     "through": "2026-12-03"
   },
   "picks": [
@@ -57031,16 +57031,41 @@
       "publication_order": 9,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "c237cecebad0e694a2ff1479e7339a4db042dbda000e3c37ad2c75173938ea16",
+      "commitment_nonce": "4c5c6ff0b17c9bdd56633bd82fd1fd531fc6db33e18f900802a7c90463fb88e4",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-03T19:20:21.097209Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2577",
       "first_observation": {
         "observed_at": "2026-12-03T19:20:35.356964Z",
         "parent_commit": "024e1017f0f7dab4f555d72ef8b3bf8b76fb82e8",
         "run": "https://github.com/0xinsider/picks/actions/runs/47183886866"
-      }
+      },
+      "kickoff": "2026-12-03T20:00:00Z",
+      "resolved_at": "2026-12-03T22:09:37.874848Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.535000",
+        "condition_id": "0x3a2eed3f8cffa6cdb7b5605086320696bba78de687c9696c1410567c8fc116d1",
+        "kickoff": "2026-12-03T20:00:00Z",
+        "pick_date": "2026-12-03",
+        "pick_id": "2577",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Tottenham Hotspur FC vs. Fulham FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2577",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-03T22:09:37.874848Z",
+          "parent_commit": "21b186ee6b95474556ff479e35f7e883ccaab31e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47214398635"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-03",

@@ -318,16 +318,41 @@
       "publication_order": 9,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "c237cecebad0e694a2ff1479e7339a4db042dbda000e3c37ad2c75173938ea16",
+      "commitment_nonce": "4c5c6ff0b17c9bdd56633bd82fd1fd531fc6db33e18f900802a7c90463fb88e4",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-03T19:20:21.097209Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2577",
       "first_observation": {
         "observed_at": "2026-12-03T19:20:35.356964Z",
         "parent_commit": "024e1017f0f7dab4f555d72ef8b3bf8b76fb82e8",
         "run": "https://github.com/0xinsider/picks/actions/runs/47183886866"
-      }
+      },
+      "kickoff": "2026-12-03T20:00:00Z",
+      "resolved_at": "2026-12-03T22:09:37.874848Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.535000",
+        "condition_id": "0x3a2eed3f8cffa6cdb7b5605086320696bba78de687c9696c1410567c8fc116d1",
+        "kickoff": "2026-12-03T20:00:00Z",
+        "pick_date": "2026-12-03",
+        "pick_id": "2577",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Tottenham Hotspur FC vs. Fulham FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2577",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-03T22:09:37.874848Z",
+          "parent_commit": "21b186ee6b95474556ff479e35f7e883ccaab31e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47214398635"
+        }
+      ]
     },
     {
       "pick_rank": 10,
