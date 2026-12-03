@@ -2,31 +2,31 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1414,
-    "sealed": 5,
+    "opened": 1415,
+    "sealed": 4,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1138,
+    "proven": 1139,
     "proven_record": {
-      "wins": 604,
+      "wins": 605,
       "losses": 525,
-      "decided": 1129,
+      "decided": 1130,
       "withdrawn": 2,
       "hit_rate": "53.5",
-      "profit_usd": "-19290.60",
-      "staked": "1129000",
-      "roi": "-1.7"
+      "profit_usd": "-18270.40",
+      "staked": "1130000",
+      "roi": "-1.6"
     },
-    "wins": 788,
+    "wins": 789,
     "losses": 615,
     "voids": 7,
-    "decided": 1403,
+    "decided": 1404,
     "withdrawn": 4,
     "hit_rate": "56.2",
     "stake_usd": "1000",
-    "profit_usd": "2397.08",
-    "staked": "1403000",
+    "profit_usd": "3417.28",
+    "staked": "1404000",
     "roi": "0.2",
     "through": "2026-12-02"
   },
@@ -56583,16 +56583,41 @@
       "publication_order": 15,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "1018060a2b787dfbd906e24ba984b8eb2416b418da96a3b169bc19c98385f3aa",
+      "commitment_nonce": "1bc11709059f9286702f0a645ccdbc66038d93f10f970ed5471756cd2053e3ba",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T23:30:26.114654Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2566",
       "first_observation": {
         "observed_at": "2026-12-02T23:30:37.357513Z",
         "parent_commit": "157927cfb6d06078b189cfd524b83a1e588a3011",
         "run": "https://github.com/0xinsider/picks/actions/runs/46995236487"
-      }
+      },
+      "kickoff": "2026-12-03T02:15:00Z",
+      "resolved_at": "2026-12-03T06:28:36.965744Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.495000",
+        "condition_id": "0xe9ca7a06ebb2d2eb53f595ffa61265a1bb010309ae245b820f6c75cfb196c78c",
+        "kickoff": "2026-12-03T02:15:00Z",
+        "pick_date": "2026-12-02",
+        "pick_id": "2566",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Alabama Crimson Tide vs. Miami Hurricanes",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2566",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-03T06:28:36.965744Z",
+          "parent_commit": "bbad87d2225575b6cdb6ad98868677700a29acfc",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47050307522"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-02",
