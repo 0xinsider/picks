@@ -167,16 +167,41 @@
       "publication_order": 6,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "d26280feb5b2a4f6a73e0993ff812fa88b56aa08d6ff5f18c8398eec750aa9ed",
+      "commitment_nonce": "dfdee9f22217dd938d1335c0a27af3c8580a896d3b30083c3c83985a5ce230c4",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-03T08:30:10.661838Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2574",
       "first_observation": {
         "observed_at": "2026-12-03T08:30:26.021004Z",
         "parent_commit": "b1b1160027a7048b153685419e96733071c5c7b1",
         "run": "https://github.com/0xinsider/picks/actions/runs/47067078656"
-      }
+      },
+      "kickoff": "2026-12-03T11:30:00Z",
+      "resolved_at": "2026-12-03T14:42:34.010236Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.445000",
+        "condition_id": "0xc74717656aca4981f39935b32428802bf8269e983cf5c1f411b604927ed012ff",
+        "kickoff": "2026-12-03T11:30:00Z",
+        "pick_date": "2026-12-03",
+        "pick_id": "2574",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Natus Vincere",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2574",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-03T14:42:34.010236Z",
+          "parent_commit": "9313cd0bc13f0f20a500f300e739492ca595c457",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47129784630"
+        }
+      ]
     },
     {
       "pick_rank": 7,
