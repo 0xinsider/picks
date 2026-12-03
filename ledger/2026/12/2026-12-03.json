@@ -259,16 +259,41 @@
       "publication_order": 7,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "eb33d42ebcfd6bc9a766c16ce70071bc8117e1dc413fedfa3099f0ff0edc9401",
+      "commitment_nonce": "ac3c3b1c055738aa9ea532c55456e21623f479a075fea7ba1e344eaf05082898",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-03T08:30:10.683989Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2575",
       "first_observation": {
         "observed_at": "2026-12-03T08:30:26.021004Z",
         "parent_commit": "b1b1160027a7048b153685419e96733071c5c7b1",
         "run": "https://github.com/0xinsider/picks/actions/runs/47067078656"
-      }
+      },
+      "kickoff": "2026-12-03T11:30:00Z",
+      "resolved_at": "2026-12-03T17:02:36.561962Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.575000",
+        "condition_id": "0x979b1bcdf7bb9cf58a64799aa42424293d7e3acecb4a2e6f55fe80713f3e1a85",
+        "kickoff": "2026-12-03T11:30:00Z",
+        "pick_date": "2026-12-03",
+        "pick_id": "2575",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Aurora Gaming",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: Aurora Gaming vs NIP (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2575",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-03T17:02:36.561962Z",
+          "parent_commit": "42df52cf3ba945efded57d01fe9ca1b269497352",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47157786446"
+        }
+      ]
     }
   ]
 }
