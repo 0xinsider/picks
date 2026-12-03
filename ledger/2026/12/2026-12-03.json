@@ -41,16 +41,41 @@
       "publication_order": 3,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "fd1d92e1461a4b09df8faa9dd14e1105299f7bb1236a0181c0854835bd855ada",
+      "commitment_nonce": "eada108e854a9492a2a6d071674431ce4212bf3f2dcaf62b94d13507d62b3046",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-03T05:00:17.408239Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2571",
       "first_observation": {
         "observed_at": "2026-12-03T05:00:26.454103Z",
         "parent_commit": "c3b467daab283570d4c05b6d35a485b84deb3b14",
         "run": "https://github.com/0xinsider/picks/actions/runs/47039357761"
-      }
+      },
+      "kickoff": "2026-12-03T06:30:00Z",
+      "resolved_at": "2026-12-03T08:27:19.603449Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.395000",
+        "condition_id": "0x9026170c14635e16c214ab84613170c5c6df092e059e60dd6b88aa5c257d7db6",
+        "kickoff": "2026-12-03T06:30:00Z",
+        "pick_date": "2026-12-03",
+        "pick_id": "2571",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "G2",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: FUT Esports vs G2 (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2571",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-03T08:27:19.603449Z",
+          "parent_commit": "4ac2e714e1581e553a3f38253898f9d6f09bec6d",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47066661612"
+        }
+      ]
     },
     {
       "pick_rank": 4,
