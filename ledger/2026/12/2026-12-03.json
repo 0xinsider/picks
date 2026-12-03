@@ -108,16 +108,41 @@
       "publication_order": 4,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "08a9ee0369716c623c17d8a1f46490933a5b802048a2c8737e17278332e5b9dd",
+      "commitment_nonce": "4ff96f73409e2097ec6f64137daf9c40d8ec3470318bb126836063c0e6247959",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-03T08:00:17.457478Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2572",
       "first_observation": {
         "observed_at": "2026-12-03T08:00:31.775934Z",
         "parent_commit": "4b6872fb591da9e67c4f61c8a5f2e476fa91f861",
         "run": "https://github.com/0xinsider/picks/actions/runs/47062650307"
-      }
+      },
+      "kickoff": "2026-12-03T11:00:00Z",
+      "resolved_at": "2026-12-03T15:30:47.520511Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.515000",
+        "condition_id": "0xff20de94a747b9ca8e0475ac17fb8d02eb0f1a73022edb9171339461f0df383b",
+        "kickoff": "2026-12-03T11:00:00Z",
+        "pick_date": "2026-12-03",
+        "pick_id": "2572",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "GamerLegion",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: GamerLegion vs SAW (BO3) - ROG Journey Group D",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2572",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-03T15:30:47.520511Z",
+          "parent_commit": "bc6b02d22f14f365ee7afcd5513d8e9ee7bfcf84",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47139440545"
+        }
+      ]
     },
     {
       "pick_rank": 5,
