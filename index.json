@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1410,
-    "sealed": 6,
+    "opened": 1412,
+    "sealed": 4,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1134,
+    "proven": 1136,
     "proven_record": {
-      "wins": 600,
+      "wins": 602,
       "losses": 525,
-      "decided": 1125,
+      "decided": 1127,
       "withdrawn": 2,
-      "hit_rate": "53.3",
-      "profit_usd": "-21344.13",
-      "staked": "1125000",
-      "roi": "-1.9"
+      "hit_rate": "53.4",
+      "profit_usd": "-20231.94",
+      "staked": "1127000",
+      "roi": "-1.8"
     },
-    "wins": 784,
+    "wins": 786,
     "losses": 615,
     "voids": 7,
-    "decided": 1399,
+    "decided": 1401,
     "withdrawn": 4,
-    "hit_rate": "56.0",
+    "hit_rate": "56.1",
     "stake_usd": "1000",
-    "profit_usd": "343.55",
-    "staked": "1399000",
-    "roi": "0.0",
+    "profit_usd": "1455.75",
+    "staked": "1401000",
+    "roi": "0.1",
     "through": "2026-12-02"
   },
   "picks": [
@@ -56497,16 +56497,41 @@
       "publication_order": 13,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "51f348a46929cb94a4658be2701b30f16548637eeea40e6d8af18682f167c490",
+      "commitment_nonce": "1a93c23f548486bf825860b591b350040bcc1b6f3f504e0c3a5eaa87a62ef1e9",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T21:30:16.649069Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2564",
       "first_observation": {
         "observed_at": "2026-12-02T21:30:30.832015Z",
         "parent_commit": "d7246a57f82fdd7faa100f6b6513de12411fec55",
         "run": "https://github.com/0xinsider/picks/actions/runs/46975030430"
-      }
+      },
+      "kickoff": "2026-12-03T00:30:00Z",
+      "resolved_at": "2026-12-03T04:45:46.104413Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.565000",
+        "condition_id": "0x3c2431384ba3a6dfc880b8106a4f5856ddda71ed3573fbd520cd73501bdbc7a9",
+        "kickoff": "2026-12-03T00:30:00Z",
+        "pick_date": "2026-12-02",
+        "pick_id": "2564",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Santos FC vs. Botafogo FR",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2564",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-03T04:45:46.104413Z",
+          "parent_commit": "799f7132940ee7fad4382e815de3df277a70df03",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47037622277"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-02",
@@ -56515,16 +56540,41 @@
       "publication_order": 14,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "86fbc98cc6d6ab7d6b97f210249a4777521e0b5953a04e74ee52586639b6dcdb",
+      "commitment_nonce": "95150728adfa956c5c5df5236318fd8c967b428e54a74ca8d7617a4bda1993c9",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-02T21:30:16.671807Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2565",
       "first_observation": {
         "observed_at": "2026-12-02T21:30:30.832015Z",
         "parent_commit": "d7246a57f82fdd7faa100f6b6513de12411fec55",
         "run": "https://github.com/0xinsider/picks/actions/runs/46975030430"
-      }
+      },
+      "kickoff": "2026-12-03T00:30:00Z",
+      "resolved_at": "2026-12-03T04:45:43.074043Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.745000",
+        "condition_id": "0x5d365cfefe30f3534c00606f525bf089b2bbb423ca1a0c27478fd0ebbf0f5c89",
+        "kickoff": "2026-12-03T00:30:00Z",
+        "pick_date": "2026-12-02",
+        "pick_id": "2565",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Grêmio FBPA vs. Mirassol FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2565",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-03T04:45:43.074043Z",
+          "parent_commit": "799f7132940ee7fad4382e815de3df277a70df03",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47037622277"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-02",
