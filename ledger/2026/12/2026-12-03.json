@@ -7,16 +7,41 @@
       "publication_order": 1,
       "is_free_selection": true,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "931ac8bf2ddc43d339220d9bd6aaeff737fff184a8dd8cced1c35ee485a930e9",
+      "commitment_nonce": "d9cc4aabd96a5b1950da6a1d4c77eec058c4f7986cabf7ce97b153981e81adb8",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-03T05:00:10.260940Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2569",
       "first_observation": {
         "observed_at": "2026-12-03T05:00:26.454103Z",
         "parent_commit": "c3b467daab283570d4c05b6d35a485b84deb3b14",
         "run": "https://github.com/0xinsider/picks/actions/runs/47039357761"
-      }
+      },
+      "kickoff": "2026-12-03T06:30:00Z",
+      "resolved_at": "2026-12-03T08:42:16.069897Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.545000",
+        "condition_id": "0x064dfc46acb46fe5b4975a17a44c9349d005e28ea218e4c8a101c6fba506342a",
+        "kickoff": "2026-12-03T06:30:00Z",
+        "pick_date": "2026-12-03",
+        "pick_id": "2569",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "BetBoom Team",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: BetBoom Team vs Legacy (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2569",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-03T08:42:16.069897Z",
+          "parent_commit": "45d25cf72c461fac0a79de2dc04cb185441d705f",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47068929618"
+        }
+      ]
     },
     {
       "pick_rank": 2,
