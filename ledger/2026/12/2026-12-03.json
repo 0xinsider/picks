@@ -595,16 +595,41 @@
       "publication_order": 15,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "23b2b840d4a7e3408058e0b67efc30c79c6f965944c64e385a9f5a48685a02f3",
+      "commitment_nonce": "51f45307ceafd8f9fd04afc0c61946d5df1137114e93ed8d06a7307d320558bf",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T00:01:05.458095Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2583",
       "first_observation": {
         "observed_at": "2026-12-04T00:01:23.888253Z",
         "parent_commit": "d024069941fcd3df3445d4369d126d73c6111439",
         "run": "https://github.com/0xinsider/picks/actions/runs/47232570232"
-      }
+      },
+      "kickoff": "2026-12-04T03:00:00Z",
+      "resolved_at": "2026-12-04T05:47:10.247303Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.495000",
+        "condition_id": "0x5bd1443996c66b858ace4cd1dab8af8ff89919396dfb61ed0b93f46e530a51eb",
+        "kickoff": "2026-12-04T03:00:00Z",
+        "pick_date": "2026-12-03",
+        "pick_id": "2583",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Jazz",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Jazz vs. Trail Blazers",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2583",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-04T05:47:10.247303Z",
+          "parent_commit": "5ce35f31cdfaa8f9a638232bb98ddaa5de7f3209",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47276417748"
+        }
+      ]
     },
     {
       "pick_rank": 16,
