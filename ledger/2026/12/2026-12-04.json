@@ -41,16 +41,41 @@
       "publication_order": 3,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "44fcc6200902990999fff00cb33dbb9d3baf30f1690ccf96f1cc0be1e21d6b22",
+      "commitment_nonce": "f0b6cbc33826f1e32669c4f831862bc0c23c2a719686925d1d82448f2e42f539",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T07:56:43.281275Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2587",
       "first_observation": {
         "observed_at": "2026-12-04T07:56:54.786191Z",
         "parent_commit": "09e474fc08a2fe440b59fcfcb45945b0ace3876f",
         "run": "https://github.com/0xinsider/picks/actions/runs/47293304382"
-      }
+      },
+      "kickoff": "2026-12-04T09:30:00Z",
+      "resolved_at": "2026-12-04T11:40:53.824849Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.585000",
+        "condition_id": "0x00e26b5262721bb7af9cac2fd7753d04dc8a07f4240ce1cb9626e7d6746a1747",
+        "kickoff": "2026-12-04T09:30:00Z",
+        "pick_date": "2026-12-04",
+        "pick_id": "2587",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "FC Tōkyō vs. Kawasaki Frontale",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2587",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-04T11:40:53.824849Z",
+          "parent_commit": "07c60be1d7046f3b29a47cf23c4b99d5fe44056c",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47327384560"
+        }
+      ]
     },
     {
       "pick_rank": 4,
