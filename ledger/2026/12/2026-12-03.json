@@ -637,16 +637,41 @@
       "publication_order": 16,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "8606ea4c3bbdd76d84edbcee300ead617297b2fc3414495830171806492b117a",
+      "commitment_nonce": "c6175f39cb951c50a5e23dd7f490431b0811c8e40dfbbb5da7121199ea95c1c8",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T01:00:21.042391Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2584",
       "first_observation": {
         "observed_at": "2026-12-04T01:01:04.996812Z",
         "parent_commit": "c3c57e37c25eb86dc47d4319fa02b4323c87fd87",
         "run": "https://github.com/0xinsider/picks/actions/runs/47239983023"
-      }
+      },
+      "kickoff": "2026-12-04T04:00:00Z",
+      "resolved_at": "2026-12-04T10:45:36.097114Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.415000",
+        "condition_id": "0x0114ecdb447c1f33bfec13e88ec99e785d000000000000000000000000000000",
+        "kickoff": "2026-12-04T04:00:00Z",
+        "pick_date": "2026-12-03",
+        "pick_id": "2584",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Legacy",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2584",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-04T10:45:36.097114Z",
+          "parent_commit": "1b83bf5586ba22a418b97d9e0b29bf79ec5a7c59",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47318915182"
+        }
+      ]
     }
   ]
 }
