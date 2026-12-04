@@ -2,12 +2,12 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1430,
-    "sealed": 4,
+    "opened": 1431,
+    "sealed": 3,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1154,
+    "proven": 1155,
     "proven_record": {
       "wins": 610,
       "losses": 534,
@@ -20,7 +20,7 @@
     },
     "wins": 794,
     "losses": 624,
-    "voids": 8,
+    "voids": 9,
     "decided": 1418,
     "withdrawn": 4,
     "hit_rate": "56.0",
@@ -55490,16 +55490,41 @@
       "publication_order": 9,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "80f5756a971cb7f70d72e2be0962ff048886e7cb480c90209111308cba6f6396",
+      "commitment_nonce": "844953f45fd469fa3089ce8a3dc8d9a3adb4db796ccbcfc61e1d19033951b04e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-01T18:53:28.820149Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2539",
       "first_observation": {
         "observed_at": "2026-12-01T18:53:44.028097Z",
         "parent_commit": "917213eb44ea5cb89126d2c462f84ff5fe994fd8",
         "run": "https://github.com/0xinsider/picks/actions/runs/46719996984"
-      }
+      },
+      "kickoff": "2026-12-01T19:45:00Z",
+      "resolved_at": "2026-12-04T07:05:38.945117Z",
+      "outcome": "void",
+      "payload": {
+        "backed_price": "0.485000",
+        "condition_id": "0x4eabfdcbfdf8b17a992a45b7dce3494e8b17d1b9a63ed7d003ee455276ad99ca",
+        "kickoff": "2026-12-01T19:45:00Z",
+        "pick_date": "2026-12-01",
+        "pick_id": "2539",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Ballymena United vs. Larne FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2539",
+      "revisions": [
+        {
+          "outcome": "void",
+          "resolved_at": "2026-12-04T07:05:38.945117Z",
+          "parent_commit": "be0373354ce7046c0a00277c75230faf77e2215f",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47286439878"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-01",
