@@ -175,16 +175,41 @@
       "publication_order": 5,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "5f0b8a8df44c77ff35b71b8f7a4766e72dd793090e927a270bd9629649f72925",
+      "commitment_nonce": "eefb0c6efd75b146e29879c85650078edd3d1faa3451ba592ff087aca928d4ab",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T09:50:11.098074Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2589",
       "first_observation": {
         "observed_at": "2026-12-04T09:50:29.060994Z",
         "parent_commit": "8f8a8e019852616dd424663f9f74c37dcda455cd",
         "run": "https://github.com/0xinsider/picks/actions/runs/47310236329"
-      }
+      },
+      "kickoff": "2026-12-04T12:00:00Z",
+      "resolved_at": "2026-12-04T17:23:58.244844Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.745000",
+        "condition_id": "0x0159e869120a210e4b04a83d67b032fb49000000000000000000000000000000",
+        "kickoff": "2026-12-04T12:00:00Z",
+        "pick_date": "2026-12-04",
+        "pick_id": "2589",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "BIG",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: BIG vs Nexus (BO3) - ROG Journey Playoffs",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2589",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-04T17:23:58.244844Z",
+          "parent_commit": "924d80740fde59db7e8fd4afd833681d10f54f47",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47386576953"
+        }
+      ]
     },
     {
       "pick_rank": 6,
