@@ -167,16 +167,41 @@
       "publication_order": 6,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "4b67aa977343741faf7722b062cdd9d1188296835ebf08d77ed90cb2c4c3e8ba",
+      "commitment_nonce": "5f9f43bbd6d67547a23ecf8b756f784e2a3ad4de91d0ee97a19dea74a3951453",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T11:55:13.968625Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2590",
       "first_observation": {
         "observed_at": "2026-12-04T11:55:23.583743Z",
         "parent_commit": "b58ebe0bb6c0658454fa2feec21dfef7bd445146",
         "run": "https://github.com/0xinsider/picks/actions/runs/47329497088"
-      }
+      },
+      "kickoff": "2026-12-04T12:30:00Z",
+      "resolved_at": "2026-12-04T16:08:19.180305Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.580000",
+        "condition_id": "0x019332640de4452a07fa9613fccc9f8bfb000000000000000000000000000000",
+        "kickoff": "2026-12-04T12:30:00Z",
+        "pick_date": "2026-12-04",
+        "pick_id": "2590",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Aurora Gaming",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: Aurora Gaming vs 100 Thieves (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2590",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-04T16:08:19.180305Z",
+          "parent_commit": "105652cb277bbdbe507016fa06b863a8eccedc05",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47372572345"
+        }
+      ]
     },
     {
       "pick_rank": 7,
