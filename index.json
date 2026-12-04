@@ -2,31 +2,31 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1438,
-    "sealed": 4,
+    "opened": 1439,
+    "sealed": 3,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1162,
+    "proven": 1163,
     "proven_record": {
-      "wins": 614,
+      "wins": 615,
       "losses": 537,
-      "decided": 1151,
+      "decided": 1152,
       "withdrawn": 2,
-      "hit_rate": "53.3",
-      "profit_usd": "-23320.79",
-      "staked": "1151000",
+      "hit_rate": "53.4",
+      "profit_usd": "-22550.87",
+      "staked": "1152000",
       "roi": "-2.0"
     },
-    "wins": 798,
+    "wins": 799,
     "losses": 627,
     "voids": 9,
-    "decided": 1425,
+    "decided": 1426,
     "withdrawn": 4,
     "hit_rate": "56.0",
     "stake_usd": "1000",
-    "profit_usd": "-1633.10",
-    "staked": "1425000",
+    "profit_usd": "-863.19",
+    "staked": "1426000",
     "roi": "-0.1",
     "through": "2026-12-04"
   },
@@ -57737,16 +57737,41 @@
       "publication_order": 10,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "09ada4e540ce122f297710888cc4cfa2061d80805ac708ee22bddc8dbf570a42",
+      "commitment_nonce": "b3f64b8004dc80dec859456071b82251b48481fee80a82dd7ca1187d682141e4",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T17:25:02.976652Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2594",
       "first_observation": {
         "observed_at": "2026-12-04T17:25:15.290836Z",
         "parent_commit": "e114efb747f8a61bc9a44cca3b9b93e31544c14d",
         "run": "https://github.com/0xinsider/picks/actions/runs/47386774163"
-      }
+      },
+      "kickoff": "2026-12-04T18:00:00Z",
+      "resolved_at": "2026-12-04T20:24:36.065184Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.565000",
+        "condition_id": "0x01dae142a90eee1da484e2e0cc332b8b76000000000000000000000000000000",
+        "kickoff": "2026-12-04T18:00:00Z",
+        "pick_date": "2026-12-04",
+        "pick_id": "2594",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Valerio Aboian",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Bogota 2: Valerio Aboian vs Franco Agamenone",
+      "category": "Tennis",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2594",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-04T20:24:36.065184Z",
+          "parent_commit": "23f1ac09333a6499e62b00a5b4a5219823aa6d63",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47418290650"
+        }
+      ]
     }
   ]
 }
