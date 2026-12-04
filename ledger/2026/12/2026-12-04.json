@@ -7,16 +7,41 @@
       "publication_order": 1,
       "is_free_selection": true,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "ecf083506bd98dd14fac6e9e903a69a9e797ee184d9a8df7506bc78de135e744",
+      "commitment_nonce": "9d91b957260f83525a50678543af171275c12bdfb14b62ec530ea264a4f661b8",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T06:00:19.900282Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2585",
       "first_observation": {
         "observed_at": "2026-12-04T06:00:35.375853Z",
         "parent_commit": "b99b38a2f87093463e76264cb59fc6a4d4ee55ea",
         "run": "https://github.com/0xinsider/picks/actions/runs/47277982330"
-      }
+      },
+      "kickoff": "2026-12-04T09:00:00Z",
+      "resolved_at": "2026-12-04T15:47:55.969195Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.315000",
+        "condition_id": "0x0100a00affd73aafb57f0d574320258a37000000000000000000000000000000",
+        "kickoff": "2026-12-04T09:00:00Z",
+        "pick_date": "2026-12-04",
+        "pick_id": "2585",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Sangal",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: fnatic vs Sangal (BO3) - ROG Journey Playoffs",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2585",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-04T15:47:55.969195Z",
+          "parent_commit": "efbeef4ae615d17afe61cc7a4016d4092c7fc801",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47368789518"
+        }
+      ]
     },
     {
       "pick_rank": 2,
