@@ -2,31 +2,31 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1436,
-    "sealed": 4,
+    "opened": 1437,
+    "sealed": 3,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1160,
+    "proven": 1161,
     "proven_record": {
       "wins": 613,
-      "losses": 536,
-      "decided": 1149,
+      "losses": 537,
+      "decided": 1150,
       "withdrawn": 2,
-      "hit_rate": "53.4",
-      "profit_usd": "-22663.07",
-      "staked": "1149000",
-      "roi": "-2.0"
+      "hit_rate": "53.3",
+      "profit_usd": "-23663.07",
+      "staked": "1150000",
+      "roi": "-2.1"
     },
     "wins": 797,
-    "losses": 626,
+    "losses": 627,
     "voids": 9,
-    "decided": 1423,
+    "decided": 1424,
     "withdrawn": 4,
     "hit_rate": "56.0",
     "stake_usd": "1000",
-    "profit_usd": "-975.39",
-    "staked": "1423000",
+    "profit_usd": "-1975.39",
+    "staked": "1424000",
     "roi": "-0.1",
     "through": "2026-12-04"
   },
@@ -57468,16 +57468,41 @@
       "publication_order": 2,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "cf5de7a63d696bfade82bf7a8862f1de23bdaf7a5c79f0862983c19eb41196a4",
+      "commitment_nonce": "335d108df273ed51f261a485086af68ffd388c32797254f43d898d11d06a73df",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T06:00:19.920547Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2586",
       "first_observation": {
         "observed_at": "2026-12-04T06:00:35.375853Z",
         "parent_commit": "b99b38a2f87093463e76264cb59fc6a4d4ee55ea",
         "run": "https://github.com/0xinsider/picks/actions/runs/47277982330"
-      }
+      },
+      "kickoff": "2026-12-04T09:00:00Z",
+      "resolved_at": "2026-12-04T16:13:03.027706Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.615000",
+        "condition_id": "0x015ed6914ab675f71f9a42482ec1e9c011000000000000000000000000000000",
+        "kickoff": "2026-12-04T09:00:00Z",
+        "pick_date": "2026-12-04",
+        "pick_id": "2586",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Spirit",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2586",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-04T16:13:03.027706Z",
+          "parent_commit": "4ce4788e8fad853562b392460ffccc56a933876f",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47373440875"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-04",
