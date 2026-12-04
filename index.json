@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1433,
-    "sealed": 6,
+    "opened": 1434,
+    "sealed": 5,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1157,
+    "proven": 1158,
     "proven_record": {
-      "wins": 611,
+      "wins": 612,
       "losses": 535,
-      "decided": 1146,
+      "decided": 1147,
       "withdrawn": 2,
-      "hit_rate": "53.3",
-      "profit_usd": "-23367.40",
-      "staked": "1146000",
+      "hit_rate": "53.4",
+      "profit_usd": "-22387.21",
+      "staked": "1147000",
       "roi": "-2.0"
     },
-    "wins": 795,
+    "wins": 796,
     "losses": 625,
     "voids": 9,
-    "decided": 1420,
+    "decided": 1421,
     "withdrawn": 4,
     "hit_rate": "56.0",
     "stake_usd": "1000",
-    "profit_usd": "-1679.72",
-    "staked": "1420000",
-    "roi": "-0.1",
+    "profit_usd": "-699.52",
+    "staked": "1421000",
+    "roi": "-0.0",
     "through": "2026-12-04"
   },
   "picks": [
@@ -57504,16 +57504,41 @@
       "publication_order": 4,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "51314e1e488a58c95d83193c35fea7feec3584f17700008ae1ccc23918af5eb6",
+      "commitment_nonce": "61038e6f5baba826f0bf3ffc53cbcdf3980fb25b8b15002ed1b7b188cc60bd77",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T08:55:14.293711Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2588",
       "first_observation": {
         "observed_at": "2026-12-04T08:55:26.668304Z",
         "parent_commit": "217c6cac4d6b9992ab58db2450f645e7b4063b84",
         "run": "https://github.com/0xinsider/picks/actions/runs/47301743795"
-      }
+      },
+      "kickoff": "2026-12-04T10:30:00Z",
+      "resolved_at": "2026-12-04T12:52:33.411645Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x0237b1226e419c9b5afdce0332933a9207e902c3a26f17f704773e9418bcf4e5",
+        "kickoff": "2026-12-04T10:30:00Z",
+        "pick_date": "2026-12-04",
+        "pick_id": "2588",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Thomas Faurel",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Chisinau 2: Johannus Monday vs Thomas Faurel",
+      "category": "Tennis",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2588",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-04T12:52:33.411645Z",
+          "parent_commit": "4095754e93b48dcf326ce7bbf1a7edb6a28560bc",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47338318910"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-04",
