@@ -385,16 +385,41 @@
       "publication_order": 10,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "26e4002dec21e0c8ca7672505adad479e6bfe421b2a4bfb0eafd09ef9c3a9642",
+      "commitment_nonce": "322ddcd2fef80368c948e3911ad39977237770dad0f8226735f1c5da3e7dcceb",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-03T20:15:21.400974Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2578",
       "first_observation": {
         "observed_at": "2026-12-03T20:15:34.046829Z",
         "parent_commit": "52aa9e906251cae461c571fcb7366d08939d225e",
         "run": "https://github.com/0xinsider/picks/actions/runs/47193963723"
-      }
+      },
+      "kickoff": "2026-12-03T22:00:00Z",
+      "resolved_at": "2026-12-04T04:19:01.475621Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.625000",
+        "condition_id": "0x0729aa5f8c1736edccbea142d7bb785952312b235ad43a887f85955a545e9d83",
+        "kickoff": "2026-12-03T22:00:00Z",
+        "pick_date": "2026-12-03",
+        "pick_id": "2578",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Axorfy Gaming",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: Axorfy Gaming vs Procyon Gaming (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2578",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-04T04:19:01.475621Z",
+          "parent_commit": "a71d982ae4b76c83658d05140dd21d55d96801f5",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47265664694"
+        }
+      ]
     },
     {
       "pick_rank": 11,
