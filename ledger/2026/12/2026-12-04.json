@@ -301,16 +301,41 @@
       "publication_order": 8,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "318f201c14224ca9b33810004ecefcbf70454f4f8c47367719c59dd73c7c5729",
+      "commitment_nonce": "03bcd00b765c9a4a630c0b99d52d03be3dca3896de2a0165e90848af921bf52b",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T15:00:25.238939Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2592",
       "first_observation": {
         "observed_at": "2026-12-04T15:00:39.323466Z",
         "parent_commit": "5efd962389c6bdbf0b8ffa46b32c176c5f876bac",
         "run": "https://github.com/0xinsider/picks/actions/runs/47359989059"
-      }
+      },
+      "kickoff": "2026-12-04T18:00:00Z",
+      "resolved_at": "2026-12-04T23:47:37.257227Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.725000",
+        "condition_id": "0x0128a616d1ad5cb3a2ee4939bf9c6a36c7000000000000000000000000000000",
+        "kickoff": "2026-12-04T18:00:00Z",
+        "pick_date": "2026-12-04",
+        "pick_id": "2592",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "B8",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: B8 vs Betclic Apogee Esports (BO3) - ROG Journey Playoffs",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2592",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-04T23:47:37.257227Z",
+          "parent_commit": "08d2e3cd0a5963d1eb3864cb6ca3aa72418be6d7",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47449535201"
+        }
+      ]
     },
     {
       "pick_rank": 9,
