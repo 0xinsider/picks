@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1424,
-    "sealed": 8,
+    "opened": 1425,
+    "sealed": 7,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1148,
+    "proven": 1149,
     "proven_record": {
       "wins": 609,
-      "losses": 529,
-      "decided": 1138,
+      "losses": 530,
+      "decided": 1139,
       "withdrawn": 2,
       "hit_rate": "53.5",
-      "profit_usd": "-19097.01",
-      "staked": "1138000",
-      "roi": "-1.7"
+      "profit_usd": "-20097.01",
+      "staked": "1139000",
+      "roi": "-1.8"
     },
     "wins": 793,
-    "losses": 619,
+    "losses": 620,
     "voids": 8,
-    "decided": 1412,
+    "decided": 1413,
     "withdrawn": 4,
-    "hit_rate": "56.2",
+    "hit_rate": "56.1",
     "stake_usd": "1000",
-    "profit_usd": "2590.67",
-    "staked": "1412000",
-    "roi": "0.2",
+    "profit_usd": "1590.67",
+    "staked": "1413000",
+    "roi": "0.1",
     "through": "2026-12-03"
   },
   "picks": [
@@ -57117,16 +57117,41 @@
       "publication_order": 11,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "b3bf6e5e797d2134ab20ce459ffb4fff843c2d9144180b8b1fbdc4268031fce3",
+      "commitment_nonce": "94d3d39b4a5eaf21132aa19d57f5e0cd537ba4f7e655f171aecf5b48428bd9f1",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-03T21:00:15.520949Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2579",
       "first_observation": {
         "observed_at": "2026-12-03T21:00:32.769261Z",
         "parent_commit": "de255aa03398c729ef59e3f39b232ac430831ec6",
         "run": "https://github.com/0xinsider/picks/actions/runs/47201953071"
-      }
+      },
+      "kickoff": "2026-12-04T00:00:00Z",
+      "resolved_at": "2026-12-04T02:53:09.322495Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.405000",
+        "condition_id": "0xab9fb8ff43e9399e36e3f3b34b00a07db08c2f1954f49861079e0d27738e7d69",
+        "kickoff": "2026-12-04T00:00:00Z",
+        "pick_date": "2026-12-03",
+        "pick_id": "2579",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Maple Leafs",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Panthers vs. Maple Leafs",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2579",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-04T02:53:09.322495Z",
+          "parent_commit": "9ca7f5b80817476d3ba5fdac6572c431b13aaad9",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47255009411"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-03",
