@@ -293,16 +293,41 @@
       "publication_order": 9,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "bc3a0317d0a08ba860f908d2ebbcd0ed2667bb1482f9531147e9a706fb061aa9",
+      "commitment_nonce": "efaa4605ba9f2cc5024c10e5a37ddfb2e1c6326dee02516b160651d236519de5",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T16:45:32.663242Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2593",
       "first_observation": {
         "observed_at": "2026-12-04T16:45:46.478521Z",
         "parent_commit": "f4cdd4600830789140f4231ecf77df4396225109",
         "run": "https://github.com/0xinsider/picks/actions/runs/47379542489"
-      }
+      },
+      "kickoff": "2026-12-04T19:45:00Z",
+      "resolved_at": "2026-12-04T21:54:16.104335Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.445000",
+        "condition_id": "0xd3322de35d396382e6dc916e2412107288071043322233ad45bd0ce681388420",
+        "kickoff": "2026-12-04T19:45:00Z",
+        "pick_date": "2026-12-04",
+        "pick_id": "2593",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Bologna FC 1909 vs. AS Roma",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2593",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-04T21:54:16.104335Z",
+          "parent_commit": "40a8571882fdf64724140520817c02469b7976da",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47433075380"
+        }
+      ]
     },
     {
       "pick_rank": 10,
