@@ -7,16 +7,41 @@
       "publication_order": 1,
       "is_free_selection": true,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "19e77ec39dde1a520b88134b4f66902d41b2ea65370daa7204fbc6d0cc8fe9e1",
+      "commitment_nonce": "137d9d1c81a2046ba0e02ec2ee69f97860640233400b40c7e2a4aa2f15dea067",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T05:00:20.870573Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2603",
       "first_observation": {
         "observed_at": "2026-12-05T05:00:34.028426Z",
         "parent_commit": "ff1cbf7c22f4470271565c5d46f51ac8d2e75dc3",
         "run": "https://github.com/0xinsider/picks/actions/runs/47481546426"
-      }
+      },
+      "kickoff": "2026-12-05T06:00:00Z",
+      "resolved_at": "2026-12-05T09:57:18.589416Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.685000",
+        "condition_id": "0x011fcc6e44368051673876f0f480872ff3000000000000000000000000000000",
+        "kickoff": "2026-12-05T06:00:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2603",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Vitality",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: NIP vs Vitality (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2603",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-05T09:57:18.589416Z",
+          "parent_commit": "2f6a7df6787b7e8dfae507cddb0a039a8d79c1df",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47506865208"
+        }
+      ]
     },
     {
       "pick_rank": 2,
