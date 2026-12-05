@@ -327,16 +327,41 @@
       "publication_order": 11,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "f5b8277ef0133ce0039ab09d55c7b3e0c2056023bbfa421fd6fbfc59c0a4334d",
+      "commitment_nonce": "a2139d32b258d991c4ab00546603d82b2c431e8d32cc49b957a5e400b14cd2b4",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T13:25:04.314105Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2613",
       "first_observation": {
         "observed_at": "2026-12-05T13:25:17.570439Z",
         "parent_commit": "0f2b9681100c360e02da6a628940fa23c1b3fe7f",
         "run": "https://github.com/0xinsider/picks/actions/runs/47524896712"
-      }
+      },
+      "kickoff": "2026-12-05T14:00:00Z",
+      "resolved_at": "2026-12-05T17:57:49.853622Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.715000",
+        "condition_id": "0x8f49c6e65f87cdb21d57c14b5ec1f0d8bdcb45d7d0d76e57d1bdf151c4ada249",
+        "kickoff": "2026-12-05T14:00:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2613",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Modena FC 2018 vs. SS Arezzo",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2613",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-05T17:57:49.853622Z",
+          "parent_commit": "a45d0f308a4665b5fc760d8717b6a472212010bf",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47550858793"
+        }
+      ]
     },
     {
       "pick_rank": 12,
