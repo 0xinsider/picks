@@ -432,6 +432,57 @@
         "parent_commit": "6a61caaea8f9f9946c05b67c00e3f829fea82046",
         "run": "https://github.com/0xinsider/picks/actions/runs/47537992354"
       }
+    },
+    {
+      "pick_rank": 22,
+      "pick_id": "2624",
+      "publication_order": 22,
+      "is_free_selection": false,
+      "commitment_version": 2,
+      "state": "sealed",
+      "commitment_hash": "951aa86838cad3fa039d284baaf006013e79d8bf748a4cdeb61a9dc676a954a5",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-05T16:40:03.027252Z",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2624",
+      "first_observation": {
+        "observed_at": "2026-12-05T16:45:15.683934Z",
+        "parent_commit": "ce77c6e4ac6e421153daaf9a0cb61d751efa1204",
+        "run": "https://github.com/0xinsider/picks/actions/runs/47543810025"
+      }
+    },
+    {
+      "pick_rank": 23,
+      "pick_id": "2625",
+      "publication_order": 23,
+      "is_free_selection": false,
+      "commitment_version": 2,
+      "state": "sealed",
+      "commitment_hash": "bac59e53dae4670ad1bb3ce28a2462dd6efe1bc6aa68a76377d7abcbeea0c81b",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-05T16:45:03.582751Z",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2625",
+      "first_observation": {
+        "observed_at": "2026-12-05T16:45:15.683934Z",
+        "parent_commit": "ce77c6e4ac6e421153daaf9a0cb61d751efa1204",
+        "run": "https://github.com/0xinsider/picks/actions/runs/47543810025"
+      }
+    },
+    {
+      "pick_rank": 24,
+      "pick_id": "2626",
+      "publication_order": 24,
+      "is_free_selection": false,
+      "commitment_version": 2,
+      "state": "sealed",
+      "commitment_hash": "38703c1ca7bec95eed9b933ea5939b7b19e4ddce69f9368f071aeb37d13b3205",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-05T16:45:03.594632Z",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2626",
+      "first_observation": {
+        "observed_at": "2026-12-05T16:45:15.683934Z",
+        "parent_commit": "ce77c6e4ac6e421153daaf9a0cb61d751efa1204",
+        "run": "https://github.com/0xinsider/picks/actions/runs/47543810025"
+      }
     }
   ]
 }
