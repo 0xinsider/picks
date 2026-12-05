@@ -268,16 +268,41 @@
       "publication_order": 9,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "f95e5420f174d3f4e41ee71334d61dd1660c3809368cd92a16fca5e98d9dd9d1",
+      "commitment_nonce": "b9efa8866ee6287c1420ad97a9040cbf913c840306c320a31b8aed4408f0987e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T12:00:11.462655Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2611",
       "first_observation": {
         "observed_at": "2026-12-05T12:00:24.031393Z",
         "parent_commit": "68ad3bdd58072326d9e5f50d21b3865fb70062d0",
         "run": "https://github.com/0xinsider/picks/actions/runs/47517313392"
-      }
+      },
+      "kickoff": "2026-12-05T15:00:00Z",
+      "resolved_at": "2026-12-05T17:18:46.891269Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x737b7cbe330b579e1f519857f7ef79af9d2d7100e42a913a5a13db0380d3aba9",
+        "kickoff": "2026-12-05T15:00:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2611",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Matthieu Letho Duclos",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "UFC Fight Night: Matthieu Letho Duclos vs. Modestino Rodrigues (Middleweight, Prelims)",
+      "category": "MMA",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2611",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-05T17:18:46.891269Z",
+          "parent_commit": "5b9e970630b3b36a2e896b984444c521cc077bd8",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47547092409"
+        }
+      ]
     },
     {
       "pick_rank": 10,
