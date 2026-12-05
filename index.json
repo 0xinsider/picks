@@ -3,7 +3,7 @@
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
     "opened": 1452,
-    "sealed": 12,
+    "sealed": 13,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
@@ -58492,6 +58492,24 @@
         "observed_at": "2026-12-05T14:00:27.480748Z",
         "parent_commit": "f6e3be0a3023cf0d5fff66e18b77e91d220f108a",
         "run": "https://github.com/0xinsider/picks/actions/runs/47528031165"
+      }
+    },
+    {
+      "pick_date": "2026-12-05",
+      "pick_rank": 16,
+      "pick_id": "2618",
+      "publication_order": 16,
+      "is_free_selection": false,
+      "commitment_version": 2,
+      "state": "sealed",
+      "commitment_hash": "146ba9d62a29254a4c2aee85f7541426eab76fe1ddd3c166b8371070f66aa889",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-05T14:20:43.141531Z",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2618",
+      "first_observation": {
+        "observed_at": "2026-12-05T14:20:55.939954Z",
+        "parent_commit": "eb62eb2b4a343cdedc58cda91e56b27969a8b024",
+        "run": "https://github.com/0xinsider/picks/actions/runs/47529995683"
       }
     }
   ]
