@@ -2,31 +2,31 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1467,
-    "sealed": 7,
+    "opened": 1468,
+    "sealed": 6,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1191,
+    "proven": 1192,
     "proven_record": {
-      "wins": 626,
+      "wins": 627,
       "losses": 554,
-      "decided": 1180,
+      "decided": 1181,
       "withdrawn": 2,
       "hit_rate": "53.1",
-      "profit_usd": "-31082.16",
-      "staked": "1180000",
+      "profit_usd": "-30213.00",
+      "staked": "1181000",
       "roi": "-2.6"
     },
-    "wins": 810,
+    "wins": 811,
     "losses": 644,
     "voids": 9,
-    "decided": 1454,
+    "decided": 1455,
     "withdrawn": 4,
     "hit_rate": "55.7",
     "stake_usd": "1000",
-    "profit_usd": "-9394.47",
-    "staked": "1454000",
+    "profit_usd": "-8525.32",
+    "staked": "1455000",
     "roi": "-0.6",
     "through": "2026-12-05"
   },
@@ -58984,16 +58984,41 @@
       "publication_order": 22,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "951aa86838cad3fa039d284baaf006013e79d8bf748a4cdeb61a9dc676a954a5",
+      "commitment_nonce": "859c55d3f9bb02334336eb62bc9938f611f69a10f4a8e5c74086eef3080c65ab",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T16:40:03.027252Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2624",
       "first_observation": {
         "observed_at": "2026-12-05T16:45:15.683934Z",
         "parent_commit": "ce77c6e4ac6e421153daaf9a0cb61d751efa1204",
         "run": "https://github.com/0xinsider/picks/actions/runs/47543810025"
-      }
+      },
+      "kickoff": "2026-12-05T17:15:00Z",
+      "resolved_at": "2026-12-05T21:10:57.619802Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.535000",
+        "condition_id": "0x4896f6139ae3e8b79e4501d95b43d3f2b6f7cc22cec6af3792f96983a96fe52a",
+        "kickoff": "2026-12-05T17:15:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2624",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Dover Athletic FC vs. Leicester City FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2624",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-05T21:10:57.619802Z",
+          "parent_commit": "ad6ad3f17b855eed50ba6c3d32b620d31ad79960",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47569695551"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-05",
