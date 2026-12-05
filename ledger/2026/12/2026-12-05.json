@@ -310,16 +310,41 @@
       "publication_order": 10,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "b66487d6542bb6c24d510d5ad668e22076ef90eb2b21d3dcd65c5bf5ba5cf375",
+      "commitment_nonce": "69e1eb7c3b2a9246fd281674a0cb6d6d92df2475330c497cb19d08d881d71f70",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T12:13:21.420081Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2612",
       "first_observation": {
         "observed_at": "2026-12-05T12:13:32.835237Z",
         "parent_commit": "dd32785e80babebb8ce126b4f5c152ba5439e612",
         "run": "https://github.com/0xinsider/picks/actions/runs/47518482032"
-      }
+      },
+      "kickoff": "2026-12-05T15:00:00Z",
+      "resolved_at": "2026-12-05T18:54:41.929264Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.645000",
+        "condition_id": "0x3aa44d193e82448e6f48781ab75ccf84cccf0b26b57c33c27b934fa8442ff14a",
+        "kickoff": "2026-12-05T15:00:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2612",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Stoke City FC vs. Queens Park Rangers FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2612",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T18:54:41.929264Z",
+          "parent_commit": "d2ebb1405593a9f86c53fddc3f5a7426ce757992",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47556483348"
+        }
+      ]
     },
     {
       "pick_rank": 11,
