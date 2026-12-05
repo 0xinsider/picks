@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1465,
-    "sealed": 9,
+    "opened": 1466,
+    "sealed": 8,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1189,
+    "proven": 1190,
     "proven_record": {
       "wins": 625,
-      "losses": 553,
-      "decided": 1178,
+      "losses": 554,
+      "decided": 1179,
       "withdrawn": 2,
-      "hit_rate": "53.1",
-      "profit_usd": "-31023.90",
-      "staked": "1178000",
-      "roi": "-2.6"
+      "hit_rate": "53.0",
+      "profit_usd": "-32023.90",
+      "staked": "1179000",
+      "roi": "-2.7"
     },
     "wins": 809,
-    "losses": 643,
+    "losses": 644,
     "voids": 9,
-    "decided": 1452,
+    "decided": 1453,
     "withdrawn": 4,
     "hit_rate": "55.7",
     "stake_usd": "1000",
-    "profit_usd": "-9336.22",
-    "staked": "1452000",
-    "roi": "-0.6",
+    "profit_usd": "-10336.22",
+    "staked": "1453000",
+    "roi": "-0.7",
     "through": "2026-12-05"
   },
   "picks": [
@@ -58690,16 +58690,41 @@
       "publication_order": 14,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "80ffa0e60b3dbe546dc8d8dbb4402702b670283886e1563373d81a46ffadc514",
+      "commitment_nonce": "17b37703b17d4afcc4eec0dba87d8023b025d842376fe356e825d2905016911a",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T14:00:11.308771Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2616",
       "first_observation": {
         "observed_at": "2026-12-05T14:00:27.480748Z",
         "parent_commit": "f6e3be0a3023cf0d5fff66e18b77e91d220f108a",
         "run": "https://github.com/0xinsider/picks/actions/runs/47528031165"
-      }
+      },
+      "kickoff": "2026-12-05T17:00:00Z",
+      "resolved_at": "2026-12-05T20:33:53.372841Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.575000",
+        "condition_id": "0x2082a0e48c2028cf29b51e24e427b178780fe82b71cbacbdbd893ec93b6a60f0",
+        "kickoff": "2026-12-05T17:00:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2616",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Miami (FL)",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Wake Forest vs. Miami (FL)",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2616",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T20:33:53.372841Z",
+          "parent_commit": "8d90a95c7631cbd3e6ac7fef15dfe411775bbc97",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47566141704"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-05",
