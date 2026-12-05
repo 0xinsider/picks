@@ -427,16 +427,41 @@
       "publication_order": 12,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "f6bea4fd04a6656228d0bcb196b1f41fe60c0e9cba0c9028b43922f07a77ae8d",
+      "commitment_nonce": "49e211e3bb8a789301bedcb942529cdf9f35466dc43762f874da0325842ea675",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T21:54:07.564536Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2596",
       "first_observation": {
         "observed_at": "2026-12-04T21:54:18.076858Z",
         "parent_commit": "e5ccf16f0d609463699b0acb54430b1843bf6b92",
         "run": "https://github.com/0xinsider/picks/actions/runs/47433051946"
-      }
+      },
+      "kickoff": "2026-12-05T00:00:00Z",
+      "resolved_at": "2026-12-05T03:07:03.719185Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.595000",
+        "condition_id": "0xd36da6af4539cc80269312b76ace6629cdd73a86962af28bb58e794634330e8d",
+        "kickoff": "2026-12-05T00:00:00Z",
+        "pick_date": "2026-12-04",
+        "pick_id": "2596",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Islanders",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Sharks vs. Islanders",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2596",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T03:07:03.719185Z",
+          "parent_commit": "abac09985a70be09226dfa7a9b658712eee497a6",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47471427282"
+        }
+      ]
     },
     {
       "pick_rank": 13,
