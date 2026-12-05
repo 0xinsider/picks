@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1443,
-    "sealed": 6,
+    "opened": 1444,
+    "sealed": 5,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1167,
+    "proven": 1168,
     "proven_record": {
       "wins": 617,
-      "losses": 539,
-      "decided": 1156,
+      "losses": 540,
+      "decided": 1157,
       "withdrawn": 2,
-      "hit_rate": "53.4",
-      "profit_usd": "-22924.37",
-      "staked": "1156000",
-      "roi": "-2.0"
+      "hit_rate": "53.3",
+      "profit_usd": "-23924.37",
+      "staked": "1157000",
+      "roi": "-2.1"
     },
     "wins": 801,
-    "losses": 629,
+    "losses": 630,
     "voids": 9,
-    "decided": 1430,
+    "decided": 1431,
     "withdrawn": 4,
     "hit_rate": "56.0",
     "stake_usd": "1000",
-    "profit_usd": "-1236.69",
-    "staked": "1430000",
-    "roi": "-0.1",
+    "profit_usd": "-2236.69",
+    "staked": "1431000",
+    "roi": "-0.2",
     "through": "2026-12-04"
   },
   "picks": [
@@ -57970,16 +57970,41 @@
       "publication_order": 17,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "60708bdb47a2428053abbc0ce9323e601ccbf58e41f61c1fdee0ee56b6dc1727",
+      "commitment_nonce": "47c5b1e492336039a0bc29acb6a9f4d680455b053d10eaa0462f94117e70fca6",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T23:10:02.909866Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2601",
       "first_observation": {
         "observed_at": "2026-12-04T23:10:15.156518Z",
         "parent_commit": "a32e9e31a705734a1af088895b61280b025a9ce7",
         "run": "https://github.com/0xinsider/picks/actions/runs/47444472731"
-      }
+      },
+      "kickoff": "2026-12-05T00:00:00Z",
+      "resolved_at": "2026-12-05T03:15:55.455514Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.515000",
+        "condition_id": "0xba4c9317af875c16ad05516e160b78da1206559301e51257d45d84e2b45fcc0a",
+        "kickoff": "2026-12-05T00:00:00Z",
+        "pick_date": "2026-12-04",
+        "pick_id": "2601",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Louisiana Tech vs. Georgia Southern",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2601",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T03:15:55.455514Z",
+          "parent_commit": "d7aa573982650ffdb0c74bebc487363f158884f9",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47472266665"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-04",
