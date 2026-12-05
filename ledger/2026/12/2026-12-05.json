@@ -217,16 +217,41 @@
       "publication_order": 6,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "dabbcf8caac4554b6218c1f2c5de5ac13dae8ee5e3fa6705d03fba0ba81fdd25",
+      "commitment_nonce": "ca3483affb2023a15e7669cb4c71772f6a6342cca142beb9bd64d1f8101b29ef",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T11:00:23.301694Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2608",
       "first_observation": {
         "observed_at": "2026-12-05T11:00:35.570652Z",
         "parent_commit": "6b767dc55f5938a040c6ea04f10eb115d5fff6a4",
         "run": "https://github.com/0xinsider/picks/actions/runs/47512210819"
-      }
+      },
+      "kickoff": "2026-12-05T14:00:00Z",
+      "resolved_at": "2026-12-05T19:56:22.044706Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.735000",
+        "condition_id": "0x01178a0717d1d06a28f1cdd055e6e6e185000000000000000000000000000000",
+        "kickoff": "2026-12-05T14:00:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2608",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "B8",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: SAW vs B8 (BO3) - ROG Journey Playoffs",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2608",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T19:56:22.044706Z",
+          "parent_commit": "56639f8a0bf365b9cc5c72d973d446671bb65175",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47562446958"
+        }
+      ]
     },
     {
       "pick_rank": 7,
