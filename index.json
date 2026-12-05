@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1444,
-    "sealed": 5,
+    "opened": 1445,
+    "sealed": 4,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1168,
+    "proven": 1169,
     "proven_record": {
-      "wins": 617,
+      "wins": 618,
       "losses": 540,
-      "decided": 1157,
+      "decided": 1158,
       "withdrawn": 2,
-      "hit_rate": "53.3",
-      "profit_usd": "-23924.37",
-      "staked": "1157000",
-      "roi": "-2.1"
+      "hit_rate": "53.4",
+      "profit_usd": "-23055.21",
+      "staked": "1158000",
+      "roi": "-2.0"
     },
-    "wins": 801,
+    "wins": 802,
     "losses": 630,
     "voids": 9,
-    "decided": 1431,
+    "decided": 1432,
     "withdrawn": 4,
     "hit_rate": "56.0",
     "stake_usd": "1000",
-    "profit_usd": "-2236.69",
-    "staked": "1431000",
-    "roi": "-0.2",
+    "profit_usd": "-1367.53",
+    "staked": "1432000",
+    "roi": "-0.1",
     "through": "2026-12-04"
   },
   "picks": [
@@ -57898,16 +57898,41 @@
       "publication_order": 13,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "0bcceaac22d68c7c4afcb66bd7c0d32da3ff532379706ed5db15181a46401be0",
+      "commitment_nonce": "a0041b07562159d2551608e545ce80c03d9d207a5c075f00ddc366f066325e60",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T22:00:07.502710Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2597",
       "first_observation": {
         "observed_at": "2026-12-04T22:00:23.548919Z",
         "parent_commit": "fac94b2b3827915eafa6416db1316716fb345e61",
         "run": "https://github.com/0xinsider/picks/actions/runs/47433970949"
-      }
+      },
+      "kickoff": "2026-12-05T01:00:00Z",
+      "resolved_at": "2026-12-05T04:42:12.896774Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.535000",
+        "condition_id": "0xb33e79ca3b82a47bb8ed45906bd904b66cca0a4bffb2bffe66ab9a78c8e00846",
+        "kickoff": "2026-12-05T01:00:00Z",
+        "pick_date": "2026-12-04",
+        "pick_id": "2597",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "San Diego State vs. Boise State",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2597",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-05T04:42:12.896774Z",
+          "parent_commit": "614299acb33657a3794d48c15f7420a7aaaad16a",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47480045081"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-04",
