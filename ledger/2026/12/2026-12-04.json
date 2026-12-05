@@ -511,16 +511,41 @@
       "publication_order": 14,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "5b2038d34b6e08c5bb74fb95a7e87af0ad9e6374868c79153b054ffc2cbf2637",
+      "commitment_nonce": "fe52c7994c480bf843a2969b1f41fea568cf514169af4b66fe1464d16be174f1",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-04T22:00:07.529734Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2598",
       "first_observation": {
         "observed_at": "2026-12-04T22:00:23.548919Z",
         "parent_commit": "fac94b2b3827915eafa6416db1316716fb345e61",
         "run": "https://github.com/0xinsider/picks/actions/runs/47433970949"
-      }
+      },
+      "kickoff": "2026-12-05T01:00:00Z",
+      "resolved_at": "2026-12-05T05:17:34.220708Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.475000",
+        "condition_id": "0x2375119fb994685c52db8574c2a3fc2031132260016183812335f3b44e57ff32",
+        "kickoff": "2026-12-05T01:00:00Z",
+        "pick_date": "2026-12-04",
+        "pick_id": "2598",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Texas Tech",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Texas Tech vs. Utah",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2598",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T05:17:34.220708Z",
+          "parent_commit": "f9549288e84aaf9d371a8b126e66064d57ea1adb",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47483070510"
+        }
+      ]
     },
     {
       "pick_rank": 15,
