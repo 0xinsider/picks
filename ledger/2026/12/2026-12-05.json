@@ -91,16 +91,41 @@
       "publication_order": 3,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "80db413fbd398f4df0fe81bb6943e8ac8fd728465f94f3ffcfe7f20288cd8b13",
+      "commitment_nonce": "08539c2138e5f277796e72aac0fbefbf3cf2b76e3cf1a1d3c3b6c8b9b003ee72",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T06:57:00.042853Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2605",
       "first_observation": {
         "observed_at": "2026-12-05T06:57:12.856194Z",
         "parent_commit": "f6f28fbbf12a72f0a227dd162c2687d553c55f44",
         "run": "https://github.com/0xinsider/picks/actions/runs/47491534088"
-      }
+      },
+      "kickoff": "2026-12-05T08:30:00Z",
+      "resolved_at": "2026-12-05T12:46:17.337750Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.335000",
+        "condition_id": "0x0140c9082fd400eb367c46c1648169995b000000000000000000000000000000",
+        "kickoff": "2026-12-05T08:30:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2605",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "BB Team",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2605",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T12:46:17.337750Z",
+          "parent_commit": "44e66b6a7fae4c8ef65ae0e5ab984cd4859202ee",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47521421406"
+        }
+      ]
     },
     {
       "pick_rank": 4,
