@@ -2,31 +2,31 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1461,
-    "sealed": 13,
+    "opened": 1462,
+    "sealed": 12,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1185,
+    "proven": 1186,
     "proven_record": {
       "wins": 625,
-      "losses": 549,
-      "decided": 1174,
+      "losses": 550,
+      "decided": 1175,
       "withdrawn": 2,
       "hit_rate": "53.2",
-      "profit_usd": "-27023.90",
-      "staked": "1174000",
-      "roi": "-2.3"
+      "profit_usd": "-28023.90",
+      "staked": "1175000",
+      "roi": "-2.4"
     },
     "wins": 809,
-    "losses": 639,
+    "losses": 640,
     "voids": 9,
-    "decided": 1448,
+    "decided": 1449,
     "withdrawn": 4,
-    "hit_rate": "55.9",
+    "hit_rate": "55.8",
     "stake_usd": "1000",
-    "profit_usd": "-5336.22",
-    "staked": "1448000",
+    "profit_usd": "-6336.22",
+    "staked": "1449000",
     "roi": "-0.4",
     "through": "2026-12-05"
   },
@@ -58658,16 +58658,41 @@
       "publication_order": 15,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "2c7d68415f283c6ef2f91ce50fee57cbd35b5ad5fd97b35f2f7c48649c366f3a",
+      "commitment_nonce": "11f2c7a3eb790f09955e536ce6e3da9e4ab6de78792128fdea0e98c22c4867f2",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T14:00:11.326102Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2617",
       "first_observation": {
         "observed_at": "2026-12-05T14:00:27.480748Z",
         "parent_commit": "f6e3be0a3023cf0d5fff66e18b77e91d220f108a",
         "run": "https://github.com/0xinsider/picks/actions/runs/47528031165"
-      }
+      },
+      "kickoff": "2026-12-05T17:00:00Z",
+      "resolved_at": "2026-12-05T19:14:32.867968Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.655000",
+        "condition_id": "0x59bfcdc6fb4a3694a9e5cfb68aeaad51a819e89790fcdea7a3dc377dd1397142",
+        "kickoff": "2026-12-05T17:00:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2617",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Frosinone Calcio vs. FC Internazionale Milano",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2617",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T19:14:32.867968Z",
+          "parent_commit": "bbc532f95d24fa907c6546ff795a96d3a3ae7874",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47558438224"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-05",
