@@ -301,16 +301,41 @@
       "publication_order": 8,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "77310b557253092ae7d7de8cdc123ef7f3c730e035255c66efbc872e26d6a8be",
+      "commitment_nonce": "3367901fbca1954440b453b4e12a38581ce690d6e39004419a4bf60a18fb392f",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T12:00:11.442242Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2610",
       "first_observation": {
         "observed_at": "2026-12-05T12:00:24.031393Z",
         "parent_commit": "68ad3bdd58072326d9e5f50d21b3865fb70062d0",
         "run": "https://github.com/0xinsider/picks/actions/runs/47517313392"
-      }
+      },
+      "kickoff": "2026-12-05T15:00:00Z",
+      "resolved_at": "2026-12-05T21:13:23.246724Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.575000",
+        "condition_id": "0x2bd9faab563109331cc153daf760b472892fe8384eb1546472102d7c9d8fadc1",
+        "kickoff": "2026-12-05T15:00:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2610",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Ian Machado Garry",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+      "category": "MMA",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2610",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-05T21:13:23.246724Z",
+          "parent_commit": "31cfcc83d67963e07ad14c4f0c82e2073c4ff189",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47569934355"
+        }
+      ]
     },
     {
       "pick_rank": 9,
