@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1459,
-    "sealed": 15,
+    "opened": 1460,
+    "sealed": 14,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1183,
+    "proven": 1184,
     "proven_record": {
       "wins": 625,
-      "losses": 547,
-      "decided": 1172,
+      "losses": 548,
+      "decided": 1173,
       "withdrawn": 2,
       "hit_rate": "53.3",
-      "profit_usd": "-25023.90",
-      "staked": "1172000",
-      "roi": "-2.1"
+      "profit_usd": "-26023.90",
+      "staked": "1173000",
+      "roi": "-2.2"
     },
     "wins": 809,
-    "losses": 637,
+    "losses": 638,
     "voids": 9,
-    "decided": 1446,
+    "decided": 1447,
     "withdrawn": 4,
     "hit_rate": "55.9",
     "stake_usd": "1000",
-    "profit_usd": "-3336.22",
-    "staked": "1446000",
-    "roi": "-0.2",
+    "profit_usd": "-4336.22",
+    "staked": "1447000",
+    "roi": "-0.3",
     "through": "2026-12-05"
   },
   "picks": [
@@ -58529,16 +58529,41 @@
       "publication_order": 12,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "ac152ea2fc05adeb9cc529b7fe899a93d0067db7a84cb86a8e220e46343c0da9",
+      "commitment_nonce": "43d534876175e3e96ed2d8986ee4a2f1384c744211ea30926d78368452c09e2c",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T13:30:05.083542Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2614",
       "first_observation": {
         "observed_at": "2026-12-05T13:30:17.181216Z",
         "parent_commit": "a9b1fdd48c3ad1ed9175daa402f7d991e6976654",
         "run": "https://github.com/0xinsider/picks/actions/runs/47525325962"
-      }
+      },
+      "kickoff": "2026-12-05T15:00:00Z",
+      "resolved_at": "2026-12-05T18:53:22.244184Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.455000",
+        "condition_id": "0x06092bb02bd687eddb973238cc366fc8cc7654bd608e38af0d1f0df36dcc79cb",
+        "kickoff": "2026-12-05T15:00:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2614",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Wigan Athletic FC vs. Barnsley FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2614",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T18:53:22.244184Z",
+          "parent_commit": "db835769ef9644c4df6e4e76bffbe384b540553f",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47556357782"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-05",
