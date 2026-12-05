@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1471,
-    "sealed": 3,
+    "opened": 1473,
+    "sealed": 1,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1195,
+    "proven": 1197,
     "proven_record": {
       "wins": 628,
-      "losses": 556,
-      "decided": 1184,
+      "losses": 558,
+      "decided": 1186,
       "withdrawn": 2,
       "hit_rate": "53.0",
-      "profit_usd": "-31473.87",
-      "staked": "1184000",
-      "roi": "-2.7"
+      "profit_usd": "-33473.87",
+      "staked": "1186000",
+      "roi": "-2.8"
     },
     "wins": 812,
-    "losses": 646,
+    "losses": 648,
     "voids": 9,
-    "decided": 1458,
+    "decided": 1460,
     "withdrawn": 4,
-    "hit_rate": "55.7",
+    "hit_rate": "55.6",
     "stake_usd": "1000",
-    "profit_usd": "-9786.19",
-    "staked": "1458000",
-    "roi": "-0.7",
+    "profit_usd": "-11786.19",
+    "staked": "1460000",
+    "roi": "-0.8",
     "through": "2026-12-05"
   },
   "picks": [
@@ -59102,16 +59102,41 @@
       "publication_order": 23,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "bac59e53dae4670ad1bb3ce28a2462dd6efe1bc6aa68a76377d7abcbeea0c81b",
+      "commitment_nonce": "e5784f3e9573d84a21edb8514fb71a94398c8ea99b1278b9238f069cd30720f0",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T16:45:03.582751Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2625",
       "first_observation": {
         "observed_at": "2026-12-05T16:45:15.683934Z",
         "parent_commit": "ce77c6e4ac6e421153daaf9a0cb61d751efa1204",
         "run": "https://github.com/0xinsider/picks/actions/runs/47543810025"
-      }
+      },
+      "kickoff": "2026-12-05T19:45:00Z",
+      "resolved_at": "2026-12-05T21:55:26.409513Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.665000",
+        "condition_id": "0x7d693a4d4324e31e6f30b393c605f819c1a45e3a3b6690f79524ecfa9dee00cd",
+        "kickoff": "2026-12-05T19:45:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2625",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "SSC Napoli vs. US Lecce",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2625",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T21:55:26.409513Z",
+          "parent_commit": "8139151b5bf3171bb91a4021d35f45a884698fb3",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47573906470"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-05",
@@ -59120,16 +59145,41 @@
       "publication_order": 24,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "38703c1ca7bec95eed9b933ea5939b7b19e4ddce69f9368f071aeb37d13b3205",
+      "commitment_nonce": "43e8e4b0506aaa6ee2c3bfcc3dbba8104be461087b71f6a6f54667fe6fc59f25",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T16:45:03.594632Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2626",
       "first_observation": {
         "observed_at": "2026-12-05T16:45:15.683934Z",
         "parent_commit": "ce77c6e4ac6e421153daaf9a0cb61d751efa1204",
         "run": "https://github.com/0xinsider/picks/actions/runs/47543810025"
-      }
+      },
+      "kickoff": "2026-12-05T19:45:00Z",
+      "resolved_at": "2026-12-05T21:55:30.215061Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.725000",
+        "condition_id": "0xd3bd6361c9f4eab4acc2226c22b262334eb66b58c0aec96f890988172697e990",
+        "kickoff": "2026-12-05T19:45:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2626",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "SSC Napoli vs. US Lecce",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2626",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T21:55:30.215061Z",
+          "parent_commit": "8139151b5bf3171bb91a4021d35f45a884698fb3",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47573906470"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-05",
