@@ -286,16 +286,41 @@
       "publication_order": 13,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "2a4d372675a91d70716c6abed69805ec629b4eb1582c6ef1a9a2945aa2b6cc91",
+      "commitment_nonce": "dc1be6a63e0371a80a747a5fe761a4095875a6532891b91a5740df51379853fe",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T13:45:02.644291Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2615",
       "first_observation": {
         "observed_at": "2026-12-05T13:45:15.645950Z",
         "parent_commit": "c733b5daa141b446bf98a53e865f1938307e6915",
         "run": "https://github.com/0xinsider/picks/actions/runs/47526683223"
-      }
+      },
+      "kickoff": "2026-12-05T14:30:00Z",
+      "resolved_at": "2026-12-05T16:42:16.296122Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.545000",
+        "condition_id": "0xedff29c719c46865595cbcac58ec2a259c4c1fc14b8cb3b18e426806cb21c140",
+        "kickoff": "2026-12-05T14:30:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2615",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "RB Leipzig vs. 1. FSV Mainz 05",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2615",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T16:42:16.296122Z",
+          "parent_commit": "0a0434cc481517fbe298f0951339fb32e0bf6db4",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47544013859"
+        }
+      ]
     },
     {
       "pick_rank": 14,
@@ -354,16 +379,41 @@
       "publication_order": 17,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "591911325a750860bd54fff350aa2d1a3f58010077c0fa9cc1f349c65f5cc6ba",
+      "commitment_nonce": "76363085574392df2e10ecfa3424fc4313be88f3b8a474067ffd57447b986cc4",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T14:21:23.344194Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2619",
       "first_observation": {
         "observed_at": "2026-12-05T14:21:35.893617Z",
         "parent_commit": "746be7543452809d108153cf0abd57dd717d85de",
         "run": "https://github.com/0xinsider/picks/actions/runs/47530058752"
-      }
+      },
+      "kickoff": "2026-12-05T15:00:00Z",
+      "resolved_at": "2026-12-05T16:47:07.431558Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.445000",
+        "condition_id": "0x365d49dc557060147da00f1dc745abc01a0ca085f84c6b23e20406e1c073a341",
+        "kickoff": "2026-12-05T15:00:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2619",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Bruno Silva",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "UFC Fight Night: Bruno Silva vs. Jafel Filho (Flyweight, Prelims)",
+      "category": "MMA",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2619",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T16:47:07.431558Z",
+          "parent_commit": "0a0434cc481517fbe298f0951339fb32e0bf6db4",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47544013859"
+        }
+      ]
     },
     {
       "pick_rank": 18,
