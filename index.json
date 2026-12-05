@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1470,
-    "sealed": 4,
+    "opened": 1471,
+    "sealed": 3,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1194,
+    "proven": 1195,
     "proven_record": {
       "wins": 628,
-      "losses": 555,
-      "decided": 1183,
+      "losses": 556,
+      "decided": 1184,
       "withdrawn": 2,
-      "hit_rate": "53.1",
-      "profit_usd": "-30473.87",
-      "staked": "1183000",
-      "roi": "-2.6"
+      "hit_rate": "53.0",
+      "profit_usd": "-31473.87",
+      "staked": "1184000",
+      "roi": "-2.7"
     },
     "wins": 812,
-    "losses": 645,
+    "losses": 646,
     "voids": 9,
-    "decided": 1457,
+    "decided": 1458,
     "withdrawn": 4,
     "hit_rate": "55.7",
     "stake_usd": "1000",
-    "profit_usd": "-8786.19",
-    "staked": "1457000",
-    "roi": "-0.6",
+    "profit_usd": "-9786.19",
+    "staked": "1458000",
+    "roi": "-0.7",
     "through": "2026-12-05"
   },
   "picks": [
@@ -58930,16 +58930,41 @@
       "publication_order": 19,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "c891657b1d1d5b7fbb2111bd50857828ee78e4f0b67ad667ee143e654ed280c7",
+      "commitment_nonce": "beba8a9a0f6313bd3595ca6a77ff18e24ec911f4cf65e1542ddf32c52ae15464",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T14:45:02.875234Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2621",
       "first_observation": {
         "observed_at": "2026-12-05T14:45:16.647673Z",
         "parent_commit": "49fdefdfddaba4ff9a96358c0c38ef1e174eeb68",
         "run": "https://github.com/0xinsider/picks/actions/runs/47532277188"
-      }
+      },
+      "kickoff": "2026-12-05T17:45:00Z",
+      "resolved_at": "2026-12-05T21:37:49.505114Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.555000",
+        "condition_id": "0x9047484dc1af5908611ab2742beb1c0549619fe8bfd6cf554103e5ae6e8e10b8",
+        "kickoff": "2026-12-05T17:45:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2621",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Sparta Rotterdam vs. NEC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2621",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T21:37:49.505114Z",
+          "parent_commit": "31333eae7bf65f2b0c52a527728884ec3fb85f9c",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47572276338"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-05",
