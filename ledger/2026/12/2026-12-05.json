@@ -1015,16 +1015,41 @@
       "publication_order": 25,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "4f0607abb7acddf177915bd6ad3a0edb72e12d92841103c9d59a3d9f2a9d7071",
+      "commitment_nonce": "217e366024db5282a0817b34065d78acfa1e03fdb01ae7508c0988b84f86bd28",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T17:00:05.019115Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2627",
       "first_observation": {
         "observed_at": "2026-12-05T17:00:20.014642Z",
         "parent_commit": "395a0bde6f4e55d4afa41080755af97c1bdac7f6",
         "run": "https://github.com/0xinsider/picks/actions/runs/47545226038"
-      }
+      },
+      "kickoff": "2026-12-05T20:00:00Z",
+      "resolved_at": "2026-12-05T22:18:30.492149Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x2520a571e93de2cc82f453cb474f620c3245b6b2850feb9f69a252b4844ccbd2",
+        "kickoff": "2026-12-05T20:00:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2627",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "FC Barcelona vs. RC Celta de Vigo",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2627",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T22:18:30.492149Z",
+          "parent_commit": "6ef8382182a9d48feef9c08bf478b1193c04ba1e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47576131474"
+        }
+      ]
     }
   ]
 }
