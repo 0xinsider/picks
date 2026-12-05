@@ -780,16 +780,41 @@
       "publication_order": 20,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "7731b4f3c02a8f02d8d0aefba6c7f862ba55d1e9eede157eb789324776874f9c",
+      "commitment_nonce": "128d96c7d49f9b1d7d2100535b2f6d26306e7e7901753c344d0d9bf01ff6c769",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T15:25:02.288922Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2622",
       "first_observation": {
         "observed_at": "2026-12-05T15:25:17.353043Z",
         "parent_commit": "ddd3378801d9dd9cf1f010df2da88046ebcdddf4",
         "run": "https://github.com/0xinsider/picks/actions/runs/47536078780"
-      }
+      },
+      "kickoff": "2026-12-05T17:30:00Z",
+      "resolved_at": "2026-12-05T21:25:57.683598Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x4ab0d70b7f9ef1530e3457e358611f6603a0f7bdb5f5108aed055b3f62957dfb",
+        "kickoff": "2026-12-05T17:30:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2622",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "FC Andorra vs. Real Oviedo",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2622",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T21:25:57.683598Z",
+          "parent_commit": "3f2ac5c5d3e320f12f72ce6b6b33abcc4dd4d48d",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47571143406"
+        }
+      ]
     },
     {
       "pick_rank": 21,
