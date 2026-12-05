@@ -150,16 +150,41 @@
       "publication_order": 5,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "e507b54df73020090bbff2f930dbd9232a40dabc2655409d15e0547bd1430d94",
+      "commitment_nonce": "a2f34798cd9e9b61e229a09d9c8f7ca2e3a626ff09c4513eccda3553981f13ed",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T09:26:04.348451Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2607",
       "first_observation": {
         "observed_at": "2026-12-05T09:26:14.798640Z",
         "parent_commit": "bb997020e62bbb89e9fe7bed16cc243e1d90c093",
         "run": "https://github.com/0xinsider/picks/actions/runs/47504233480"
-      }
+      },
+      "kickoff": "2026-12-05T11:00:00Z",
+      "resolved_at": "2026-12-05T16:49:56.928730Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.425000",
+        "condition_id": "0x01d48e9b6ce17a51c10fd2c171834fce5e000000000000000000000000000000",
+        "kickoff": "2026-12-05T11:00:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2607",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Aurora Gaming",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2607",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-05T16:49:56.928730Z",
+          "parent_commit": "cc607393695847cb1b438362c6fbffe59d089636",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47544286821"
+        }
+      ]
     },
     {
       "pick_rank": 6,
