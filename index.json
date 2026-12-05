@@ -2,32 +2,32 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1462,
-    "sealed": 12,
+    "opened": 1463,
+    "sealed": 11,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1186,
+    "proven": 1187,
     "proven_record": {
       "wins": 625,
-      "losses": 550,
-      "decided": 1175,
+      "losses": 551,
+      "decided": 1176,
       "withdrawn": 2,
-      "hit_rate": "53.2",
-      "profit_usd": "-28023.90",
-      "staked": "1175000",
-      "roi": "-2.4"
+      "hit_rate": "53.1",
+      "profit_usd": "-29023.90",
+      "staked": "1176000",
+      "roi": "-2.5"
     },
     "wins": 809,
-    "losses": 640,
+    "losses": 641,
     "voids": 9,
-    "decided": 1449,
+    "decided": 1450,
     "withdrawn": 4,
     "hit_rate": "55.8",
     "stake_usd": "1000",
-    "profit_usd": "-6336.22",
-    "staked": "1449000",
-    "roi": "-0.4",
+    "profit_usd": "-7336.22",
+    "staked": "1450000",
+    "roi": "-0.5",
     "through": "2026-12-05"
   },
   "picks": [
@@ -58787,16 +58787,41 @@
       "publication_order": 18,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "9f2aee38b1a3fc027567437d7c1dfd8e2c2b2952be5df23425073a5a951d3225",
+      "commitment_nonce": "7c8ff3b4bfc7b309fe5f518c2d3df2f7b06d8b50e5b37968de3531080b7296b4",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T14:30:03.086315Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2620",
       "first_observation": {
         "observed_at": "2026-12-05T14:30:16.074249Z",
         "parent_commit": "33908442b930ab00f0609f2be8068145d605b284",
         "run": "https://github.com/0xinsider/picks/actions/runs/47530861125"
-      }
+      },
+      "kickoff": "2026-12-05T17:30:00Z",
+      "resolved_at": "2026-12-05T19:38:50.696019Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0xb512e6202596ca0b27297800aad60afcc9b82427aae68fe3a7b5bddce1108294",
+        "kickoff": "2026-12-05T17:30:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2620",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Villarreal CF vs. Real Sociedad de Fútbol",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2620",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-05T19:38:50.696019Z",
+          "parent_commit": "df28567284a7ac3e65b956adf1e642743e6755ba",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47560791660"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-05",
