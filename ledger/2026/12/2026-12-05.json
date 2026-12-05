@@ -49,16 +49,41 @@
       "publication_order": 2,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "2c212178dd234a4eca46b92628aa75644d1ce7ab24d810b136a8a5e48da4ab14",
+      "commitment_nonce": "afbe08162e1301137741145be813c6197382e34ee3e498bd3320171b64e1fea5",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T05:30:16.997959Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2604",
       "first_observation": {
         "observed_at": "2026-12-05T05:30:29.413627Z",
         "parent_commit": "1ab09f5b1ce8d0e241ee58352468419541871e56",
         "run": "https://github.com/0xinsider/picks/actions/runs/47484153203"
-      }
+      },
+      "kickoff": "2026-12-05T08:30:00Z",
+      "resolved_at": "2026-12-05T11:01:00.361856Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.715000",
+        "condition_id": "0x0114d3db73d83dbf2f36eadf701d8a1912000000000000000000000000000000",
+        "kickoff": "2026-12-05T08:30:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2604",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "MOUZ",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2604",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-05T11:01:00.361856Z",
+          "parent_commit": "4d9d15d42c9da52ddf11d353011f03d2225228d0",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47512271074"
+        }
+      ]
     },
     {
       "pick_rank": 3,

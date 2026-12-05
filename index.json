@@ -2,31 +2,31 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1450,
-    "sealed": 6,
+    "opened": 1451,
+    "sealed": 5,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1174,
+    "proven": 1175,
     "proven_record": {
-      "wins": 620,
+      "wins": 621,
       "losses": 543,
-      "decided": 1163,
+      "decided": 1164,
       "withdrawn": 2,
-      "hit_rate": "53.3",
-      "profit_usd": "-25020.56",
-      "staked": "1163000",
-      "roi": "-2.2"
+      "hit_rate": "53.4",
+      "profit_usd": "-24621.96",
+      "staked": "1164000",
+      "roi": "-2.1"
     },
-    "wins": 804,
+    "wins": 805,
     "losses": 633,
     "voids": 9,
-    "decided": 1437,
+    "decided": 1438,
     "withdrawn": 4,
-    "hit_rate": "55.9",
+    "hit_rate": "56.0",
     "stake_usd": "1000",
-    "profit_usd": "-3332.88",
-    "staked": "1437000",
+    "profit_usd": "-2934.27",
+    "staked": "1438000",
     "roi": "-0.2",
     "through": "2026-12-05"
   },
@@ -58199,16 +58199,41 @@
       "publication_order": 2,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "2c212178dd234a4eca46b92628aa75644d1ce7ab24d810b136a8a5e48da4ab14",
+      "commitment_nonce": "afbe08162e1301137741145be813c6197382e34ee3e498bd3320171b64e1fea5",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-05T05:30:16.997959Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2604",
       "first_observation": {
         "observed_at": "2026-12-05T05:30:29.413627Z",
         "parent_commit": "1ab09f5b1ce8d0e241ee58352468419541871e56",
         "run": "https://github.com/0xinsider/picks/actions/runs/47484153203"
-      }
+      },
+      "kickoff": "2026-12-05T08:30:00Z",
+      "resolved_at": "2026-12-05T11:01:00.361856Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.715000",
+        "condition_id": "0x0114d3db73d83dbf2f36eadf701d8a1912000000000000000000000000000000",
+        "kickoff": "2026-12-05T08:30:00Z",
+        "pick_date": "2026-12-05",
+        "pick_id": "2604",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "MOUZ",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2604",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-05T11:01:00.361856Z",
+          "parent_commit": "4d9d15d42c9da52ddf11d353011f03d2225228d0",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47512271074"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-05",
