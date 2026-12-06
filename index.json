@@ -2,31 +2,31 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1475,
-    "sealed": 5,
+    "opened": 1476,
+    "sealed": 4,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1199,
+    "proven": 1200,
     "proven_record": {
-      "wins": 628,
+      "wins": 629,
       "losses": 560,
-      "decided": 1188,
+      "decided": 1189,
       "withdrawn": 2,
       "hit_rate": "52.9",
-      "profit_usd": "-35473.87",
-      "staked": "1188000",
-      "roi": "-3.0"
+      "profit_usd": "-34947.15",
+      "staked": "1189000",
+      "roi": "-2.9"
     },
-    "wins": 812,
+    "wins": 813,
     "losses": 650,
     "voids": 9,
-    "decided": 1462,
+    "decided": 1463,
     "withdrawn": 4,
-    "hit_rate": "55.5",
+    "hit_rate": "55.6",
     "stake_usd": "1000",
-    "profit_usd": "-13786.19",
-    "staked": "1462000",
+    "profit_usd": "-13259.47",
+    "staked": "1463000",
     "roi": "-0.9",
     "through": "2026-12-06"
   },
@@ -59274,16 +59274,41 @@
       "publication_order": 2,
       "is_free_selection": false,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "c3b03e4012281864e8fb47ecc2ce0717c1d46ec0194efa60acddf48309f4390b",
+      "commitment_nonce": "000ed931566eaa4da4049ea2b958346781a9968fc071be821b2c384a21379cbb",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-06T05:30:15.547129Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2629",
       "first_observation": {
         "observed_at": "2026-12-06T05:30:27.836835Z",
         "parent_commit": "3718ab2b0c10a472b4f7c56edce8883a9ef7221e",
         "run": "https://github.com/0xinsider/picks/actions/runs/47613379536"
-      }
+      },
+      "kickoff": "2026-12-06T08:30:00Z",
+      "resolved_at": "2026-12-06T14:19:08.219523Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.655000",
+        "condition_id": "0x016405f126094102e2646f8059ec902584000000000000000000000000000000",
+        "kickoff": "2026-12-06T08:30:00Z",
+        "pick_date": "2026-12-06",
+        "pick_id": "2629",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Natus Vincere",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2629",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-06T14:19:08.219523Z",
+          "parent_commit": "fe71cf0ded3621878aecfd93678fc470bd94a775",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47660124745"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-06",
