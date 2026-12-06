@@ -360,16 +360,41 @@
       "season_label": "Season I",
       "season_number": 1479,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "905a15a19dbda0522f0d6d70e32648ec1dafbf6d2b070ee55d7d3fc640db29ea",
+      "commitment_nonce": "9516ad5a449e76c06f0add6c4030b3226d8e47a76c0fe673e44420b3cb71342e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-06T16:45:11.600567Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2636",
       "first_observation": {
         "observed_at": "2026-12-06T16:45:25.891474Z",
         "parent_commit": "56a500c389d5b82e557267749b8cc59b70c399cf",
         "run": "https://github.com/0xinsider/picks/actions/runs/47674942138"
-      }
+      },
+      "kickoff": "2026-12-06T18:00:00Z",
+      "resolved_at": "2026-12-06T21:38:09.212069Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.465000",
+        "condition_id": "0x723dac502b45442a49c68994e6fcf5ca5331cbb98333c65ad4752b70957160c1",
+        "kickoff": "2026-12-06T18:00:00Z",
+        "pick_date": "2026-12-06",
+        "pick_id": "2636",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Bengals",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Bengals vs. Browns",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2636",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-06T21:38:09.212069Z",
+          "parent_commit": "d097c1704fa131cbf5bf52f28bd02060853747dc",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47705112316"
+        }
+      ]
     }
   ]
 }
