@@ -166,6 +166,13 @@ SEALED_FIELDS = (
     "pick_id",
     "publication_order",
     "is_free_selection",
+    "rarity",
+    "stake_units",
+    "stake_units_display",
+    "season",
+    "season_year",
+    "season_label",
+    "season_number",
     "supersedes_pick_id",
     "commitment_version",
     "state",
@@ -180,6 +187,13 @@ OPENED_FIELDS = (
     "pick_id",
     "publication_order",
     "is_free_selection",
+    "rarity",
+    "stake_units",
+    "stake_units_display",
+    "season",
+    "season_year",
+    "season_label",
+    "season_number",
     "supersedes_pick_id",
     "commitment_version",
     "state",
@@ -201,7 +215,11 @@ OPENED_FIELDS = (
     "permalink",
     "revisions",
 )
-KNOWN_FIELDS = frozenset(SEALED_FIELDS) | frozenset(OPENED_FIELDS) | {"pick_date"}
+KNOWN_FIELDS = (
+    frozenset(SEALED_FIELDS)
+    | frozenset(OPENED_FIELDS)
+    | {"pick_date", "withdrawn_at"}
+)
 
 # The order an opened record is written in. `outage` is computed HERE, from the
 # windows committed under outages/, and is deliberately absent from
@@ -213,6 +231,13 @@ RECORD_FIELDS = (
     "pick_id",
     "publication_order",
     "is_free_selection",
+    "rarity",
+    "stake_units",
+    "stake_units_display",
+    "season",
+    "season_year",
+    "season_label",
+    "season_number",
     "supersedes_pick_id",
     "commitment_version",
     "state",
@@ -608,6 +633,10 @@ def validate(entry: dict) -> tuple[str, int, str]:
     if state == "uncommitted":
         require("commitment_version" not in entry,
                 f"{who}: uncommitted disclosure cannot claim a proof version")
+    try:
+        verify.validate_season_and_stake(entry, pick_date)
+    except verify.Failure as exc:
+        raise MirrorError(f"{who}: {exc}") from None
 
     unknown = set(entry) - KNOWN_FIELDS
     if unknown:
@@ -1096,6 +1125,17 @@ def apply_reveal(entries: list[dict], context: dict) -> list[str]:
             if prior.get("state") == "sealed":
                 require(verify.commitment_version(prior) == verify.commitment_version(entry),
                         f"{who}: commitment version changed between seal and reveal")
+                for immutable_meta in ("rarity", "season", "season_number"):
+                    if immutable_meta in prior and immutable_meta in entry:
+                        require(
+                            prior[immutable_meta] == entry[immutable_meta],
+                            f"{who}: {immutable_meta} changed between seal and reveal",
+                        )
+                if "stake_units" in prior and "stake_units" in entry:
+                    require(
+                        Decimal(str(prior["stake_units"])) == Decimal(str(entry["stake_units"])),
+                        f"{who}: stake_units changed between seal and reveal",
+                    )
                 # A pick sealed here opens with that same hash or not at all.
                 # Recording it as pre_commitment instead would drop a committed
                 # pick out of the proven set with nothing failing, which is the
@@ -1155,6 +1195,17 @@ def apply_reveal(entries: list[dict], context: dict) -> list[str]:
             if isinstance(prior.get("payload"), dict) and isinstance(entry.get("payload"), dict):
                 require(prior["payload"] == entry["payload"],
                         f"{who}: payload changed after opening; nothing was written")
+            for immutable_meta in ("rarity", "season", "season_number"):
+                if immutable_meta in prior and immutable_meta in entry:
+                    require(
+                        prior[immutable_meta] == entry[immutable_meta],
+                        f"{who}: {immutable_meta} changed after opening; nothing was written",
+                    )
+            if "stake_units" in prior and "stake_units" in entry:
+                require(
+                    Decimal(str(prior["stake_units"])) == Decimal(str(entry["stake_units"])),
+                    f"{who}: stake_units changed after opening; nothing was written",
+                )
             # The endpoint serves `payload: null` for a settled uncommitted pick
             # whose row lacks a column. Once it serves the payload, the record
             # gains it: a field that was absent is added, never rewritten, and
@@ -1257,14 +1308,20 @@ def build_opened(
         for field in (
             "commitment_hash", "commitment_algo", "sealed_at", "kickoff",
             "permalink", "first_observation",
+            "rarity", "stake_units", "stake_units_display",
+            "season", "season_year", "season_label", "season_number",
         ):
             if field in sealed:
                 record[field] = sealed[field]
         if "pick_id" not in sealed:
             # Opening a legacy seal appends its disclosure, never new proof
             # metadata or a rewritten permalink to its pre-game record.
-            for field in ("pick_id", "publication_order", "is_free_selection",
-                          "supersedes_pick_id", "commitment_version"):
+            for field in (
+                "pick_id", "publication_order", "is_free_selection",
+                "rarity", "stake_units", "stake_units_display",
+                "season", "season_year", "season_label", "season_number",
+                "supersedes_pick_id", "commitment_version",
+            ):
                 record.pop(field, None)
     payload_kickoff = (entry.get("payload") or {}).get("kickoff")
     if payload_kickoff is not None:
@@ -1290,16 +1347,47 @@ def tally() -> dict:
     proven_staked = Decimal(0)
     last_date = None
     flat: list[dict] = []
+    season_stats: dict[int, dict] = {}
+
+    def season_acc(season_num: int) -> dict:
+        if season_num not in season_stats:
+            season_stats[season_num] = {
+                "season": season_num,
+                "season_year": verify.season_year(season_num),
+                "season_label": verify.season_label(season_num),
+                "opened": 0,
+                "sealed": 0,
+                "proven": 0,
+                "proven_wins": 0,
+                "proven_losses": 0,
+                "proven_withdrawn": 0,
+                "proven_profit": Decimal(0),
+                "proven_staked": Decimal(0),
+                "wins": 0,
+                "losses": 0,
+                "voids": 0,
+                "withdrawn": 0,
+                "profit": Decimal(0),
+                "staked": Decimal(0),
+                "through": None,
+            }
+        return season_stats[season_num]
 
     for _, day in read_all_days():
         pick_date = day["pick_date"]
+        s_acc = season_acc(verify.season_for_date(pick_date))
         for pick in day.get("picks", []):
             flat.append({"pick_date": pick_date, **pick})
             if pick.get("state") == "sealed":
                 sealed += 1
+                s_acc["sealed"] += 1
                 continue
             opened += 1
+            s_acc["opened"] += 1
             last_date = pick_date if last_date is None else max(last_date, pick_date)
+            s_acc["through"] = (
+                pick_date if s_acc["through"] is None else max(s_acc["through"], pick_date)
+            )
             if pick.get("pre_commitment"):
                 pre_commitment += 1
             elif pick.get("outage"):
@@ -1309,6 +1397,8 @@ def tally() -> dict:
             proven = not any(
                 pick.get(field) for field in ("pre_commitment", "outage", "late_unproven")
             )
+            if proven:
+                s_acc["proven"] += 1
             outcome = pick.get("outcome")
             if verify.withdrawn(pick, pick_date):
                 # The site leaves a withdrawn pick out of its record, every
@@ -1316,25 +1406,86 @@ def tally() -> dict:
                 # stays in ledger/, opened and verified; `withdrawn` counts it,
                 # so `decided + voids + withdrawn == opened`.
                 withdrawn += 1
+                s_acc["withdrawn"] += 1
                 proven_withdrawn += proven
+                s_acc["proven_withdrawn"] += proven
                 continue
             if outcome == "win":
                 wins += 1
+                s_acc["wins"] += 1
             elif outcome == "loss":
                 losses += 1
+                s_acc["losses"] += 1
             elif outcome == "void":
                 voids += 1
+                s_acc["voids"] += 1
             price = Decimal(str(pick.get("payload", {}).get("backed_price", "0")))
-            value = verify.stake_return(outcome, price) if price > 0 else None
+            pick_stake = verify.pick_stake_usd(pick, pick_date)
+            value = verify.stake_return(outcome, price, pick_stake) if price > 0 else None
             if value is not None and proven:
                 proven_wins += outcome == "win"
                 proven_losses += outcome == "loss"
+                s_acc["proven_wins"] += outcome == "win"
+                s_acc["proven_losses"] += outcome == "loss"
             if value is not None and verify.in_money(pick, pick_date):
-                profit += value - verify.STAKE_USD
-                staked += verify.STAKE_USD
+                profit += value - pick_stake
+                staked += pick_stake
+                s_acc["profit"] += value - pick_stake
+                s_acc["staked"] += pick_stake
                 if proven:
-                    proven_profit += value - verify.STAKE_USD
-                    proven_staked += verify.STAKE_USD
+                    proven_profit += value - pick_stake
+                    proven_staked += pick_stake
+                    s_acc["proven_profit"] += value - pick_stake
+                    s_acc["proven_staked"] += pick_stake
+
+    seasons_list: list[dict] = []
+    for s_num in sorted(season_stats):
+        sa = season_stats[s_num]
+        s_dec = sa["wins"] + sa["losses"]
+        sp_dec = sa["proven_wins"] + sa["proven_losses"]
+        seasons_list.append(
+            {
+                "season": sa["season"],
+                "season_year": sa["season_year"],
+                "season_label": sa["season_label"],
+                "opened": sa["opened"],
+                "sealed": sa["sealed"],
+                "proven": sa["proven"],
+                "proven_record": {
+                    "wins": sa["proven_wins"],
+                    "losses": sa["proven_losses"],
+                    "decided": sp_dec,
+                    "withdrawn": sa["proven_withdrawn"],
+                    "hit_rate": f"{sa['proven_wins'] / sp_dec * 100:.1f}" if sp_dec else None,
+                    "units": (
+                        f"{sa['proven_profit'] / verify.STAKE_USD:.2f}"
+                        if sa["proven_staked"]
+                        else None
+                    ),
+                    "profit_usd": (
+                        f"{sa['proven_profit']:.2f}" if sa["proven_staked"] else None
+                    ),
+                    "staked": f"{sa['proven_staked']:.0f}" if sa["proven_staked"] else None,
+                    "roi": (
+                        f"{sa['proven_profit'] / sa['proven_staked'] * 100:.1f}"
+                        if sa["proven_staked"]
+                        else None
+                    ),
+                },
+                "wins": sa["wins"],
+                "losses": sa["losses"],
+                "voids": sa["voids"],
+                "decided": s_dec,
+                "withdrawn": sa["withdrawn"],
+                "hit_rate": f"{sa['wins'] / s_dec * 100:.1f}" if s_dec else None,
+                "stake_basis": "flat_1u" if s_num == 1 else "tier_units_1_3.5_10",
+                "units": f"{sa['profit'] / verify.STAKE_USD:.2f}" if sa["staked"] else None,
+                "profit_usd": f"{sa['profit']:.2f}" if sa["staked"] else None,
+                "staked": f"{sa['staked']:.0f}" if sa["staked"] else None,
+                "roi": f"{sa['profit'] / sa['staked'] * 100:.1f}" if sa["staked"] else None,
+                "through": sa["through"],
+            }
+        )
 
     decided = wins + losses
     return {
@@ -1356,6 +1507,7 @@ def tally() -> dict:
                 f"{proven_wins / (proven_wins + proven_losses) * 100:.1f}"
                 if proven_wins + proven_losses else None
             ),
+            "units": f"{proven_profit / verify.STAKE_USD:.2f}" if proven_staked else None,
             "profit_usd": f"{proven_profit:.2f}" if proven_staked else None,
             "staked": f"{proven_staked:.0f}" if proven_staked else None,
             "roi": f"{proven_profit / proven_staked * 100:.1f}" if proven_staked else None,
@@ -1368,14 +1520,15 @@ def tally() -> dict:
         # count above and every money figure below, as on the site.
         "withdrawn": withdrawn,
         "hit_rate": f"{wins / decided * 100:.1f}" if decided else None,
-        # The stake every money figure below is computed at. Stated in the
-        # record so a reader of index.json alone can tell which basis it is on:
-        # $100 until 2026-09-22, $1,000 since.
+        # Value of one unit (`1u`), in USD: $1,000 (Season I flat 1u per pick;
+        # Season II+ 1u Epic / 3.5u Legendary / 10u Mythic).
         "stake_usd": f"{verify.STAKE_USD:.0f}",
+        "units": f"{profit / verify.STAKE_USD:.2f}" if staked else None,
         "profit_usd": f"{profit:.2f}" if staked else None,
         "staked": f"{staked:.0f}" if staked else None,
         "roi": f"{profit / staked * 100:.1f}" if staked else None,
         "through": last_date,
+        "seasons": seasons_list,
         "picks": flat,
     }
 
@@ -1428,14 +1581,20 @@ def render_record(stats: dict) -> str:
     if stats["opened"] == 0 and stats["sealed"] == 0:
         return "\nNothing is mirrored yet. This table fills in with the first sealed pick.\n\n"
 
+    has_season_ii = any(s["season"] >= 2 for s in stats.get("seasons", []))
+    profit_label = (
+        f"Profit at ${verify.STAKE_USD:,.0f} per unit, before fees"
+        if has_season_ii
+        else f"Profit at ${verify.STAKE_USD:,.0f} per pick, before fees"
+    )
     rows = [
         ("Decided picks", str(stats["decided"])),
         ("Record", f"{stats['wins']}W {stats['losses']}L {stats['voids']}V"),
         ("Hit rate", f"{stats['hit_rate']}%" if stats["hit_rate"] else "not yet"),
         (
-            f"Profit at ${verify.STAKE_USD:,.0f} per pick, before fees",
+            profit_label,
             # Signed on purpose. An unsigned P&L reads as a gain by default.
-            f"{Decimal(stats['profit_usd']):+,.2f} USD on {Decimal(stats['staked']):,.0f} staked"
+            f"{Decimal(stats['profit_usd']):+,.2f} USD ({Decimal(stats['units']):+.2f}u) on {Decimal(stats['staked']):,.0f} staked"
             if stats["profit_usd"] is not None
             else "not yet",
         ),
@@ -1460,15 +1619,40 @@ def render_record(stats: dict) -> str:
     rows.append(("Git-dated cohort ROI before fees", f"{Decimal(proof['roi']):+.1f}%" if proof["roi"] is not None else "not yet"))
     lines = ["", f"Record through {stats['through'] or 'no settled pick yet'}.", "", "| | |", "| --- | --- |"]
     lines += [f"| {label} | {value} |" for label, value in rows]
+    if stats.get("seasons"):
+        lines += [
+            "",
+            "| Season | Record | Hit rate | Units | Profit before fees | ROI |",
+            "| --- | --- | --- | --- | --- | --- |",
+        ]
+        for s in stats["seasons"]:
+            s_hr = f"{s['hit_rate']}%" if s["hit_rate"] else "not yet"
+            s_units = f"{Decimal(s['units']):+.2f}u" if s["units"] is not None else "not yet"
+            s_prof = (
+                f"{Decimal(s['profit_usd']):+,.2f} USD"
+                if s["profit_usd"] is not None
+                else "not yet"
+            )
+            s_roi = f"{Decimal(s['roi']):+.1f}%" if s["roi"] is not None else "not yet"
+            lines.append(
+                f"| {s['season_label']} ({s['season_year']}) | "
+                f"{s['wins']}W {s['losses']}L {s['voids']}V | "
+                f"{s_hr} | {s_units} | {s_prof} | {s_roi} |"
+            )
+    stake_sentence = (
+        "Profit and ROI count $1,000 per unit (flat 1u in Season I 2026; 1u Epic, 3.5u Legendary, and 10u Mythic from Season II 2027) at the frozen price on each win and loss, before fees."
+        if has_season_ii
+        else "Profit and ROI count a flat $1,000 stake (1u) at the frozen price on each win and loss, before fees."
+    )
     lines += [
         "",
         "Recomputed from `ledger/` by `.github/scripts/mirror.py`, not typed in.",
         "A pick the site withdrew is left out of the record and the money, as on the site;",
         "it stays in `ledger/` and is verified like any other.",
-        "Profit and ROI count a flat $1,000 stake at the frozen price on each win and loss, before fees.",
+        stake_sentence,
         "A void is left out of the money.",
         "These figures do not establish fills, actual wagers, or subscriber profit.",
-        "`python3 verify.py` checks the same data and public git history.",
+        "`python3 verify.py` (or `python3 verify.py --season 1` / `--season 2`) checks the same data and public git history.",
         "",
     ]
     return "\n".join(lines)
@@ -1532,10 +1716,11 @@ def cumulative_series(picks: list[dict]) -> list[tuple[float, Decimal, bool]]:
         if not verify.in_money(pick):
             continue
         price = Decimal(str(pick.get("payload", {}).get("backed_price", "0")))
-        value = verify.stake_return(pick["outcome"], price) if price > 0 else None
+        pick_stake = verify.pick_stake_usd(pick, pick["pick_date"])
+        value = verify.stake_return(pick["outcome"], price, pick_stake) if price > 0 else None
         if value is None:
             continue
-        decided.append((pick["pick_date"], value - verify.STAKE_USD, not any(
+        decided.append((pick["pick_date"], value - pick_stake, not any(
             pick.get(field) for field in ("pre_commitment", "outage", "late_unproven")
         )))
 
@@ -1582,7 +1767,9 @@ def render_chart(stats: dict, picks: list[dict]) -> str:
     )
     out = [head]
     points = cumulative_series(picks)
-    title = f"Profit at ${verify.STAKE_USD:,.0f} per pick, before fees"
+    has_season_ii = any(s["season"] >= 2 for s in stats.get("seasons", []))
+    basis_phrase = "per unit" if has_season_ii else "per pick"
+    title = f"Profit at ${verify.STAKE_USD:,.0f} {basis_phrase}, before fees"
     if not points:
         out.append(f"<title id=\"title\">{esc(title)}</title>\n")
         out.append('<desc id="desc">No settled pick with a price yet.</desc>\n')
@@ -1611,7 +1798,7 @@ def render_chart(stats: dict, picks: list[dict]) -> str:
     )
     final = points[-1][1]
     desc = (
-        f"Cumulative profit before fees at {verify.STAKE_USD:,.0f} USD per pick from {long_date(first_date)} to "
+        f"Cumulative profit before fees at {verify.STAKE_USD:,.0f} USD {basis_phrase} from {long_date(first_date)} to "
         f"{long_date(stats['through'])}: {final:+,.2f} USD. {subtitle}"
     )
     out.append(f'<title id="title">{esc(title)}</title>\n')
@@ -1725,8 +1912,10 @@ def render_chart_embed(stats: dict) -> str:
     if stats["opened"] == 0:
         alt = "Cumulative return chart. No settled pick yet."
     else:
+        has_season_ii = any(s["season"] >= 2 for s in stats.get("seasons", []))
+        basis_phrase = "per unit" if has_season_ii else "per pick"
         alt = (
-            f"Cumulative profit before fees at {verify.STAKE_USD:,.0f} USD per pick through {long_date(stats['through'])}: "
+            f"Cumulative profit before fees at {verify.STAKE_USD:,.0f} USD {basis_phrase} through {long_date(stats['through'])}: "
             f"{Decimal(stats['profit_usd']):+,.2f} USD on {Decimal(stats['staked']):,.0f} USD staked. "
             f"{stats['decided']} decided picks, {stats['wins']}W {stats['losses']}L {stats['voids']}V, "
             f"{stats['hit_rate']}% hit rate, {Decimal(stats['roi']):+.1f}% ROI."

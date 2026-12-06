@@ -28,6 +28,10 @@ with `sha256sum`.
 
 ```
 git clone https://github.com/0xinsider/picks && cd picks && python3 verify.py
+
+# Or verify a single season on its own (Season I = 2026, Season II = 2027):
+python3 verify.py --season 1
+python3 verify.py --season 2
 ```
 
 Standard library only. No network, no credentials, no dependencies. Exit 0 means
@@ -49,7 +53,7 @@ Record through 2026-12-06.
 | Decided picks | 1463 |
 | Record | 813W 650L 9V |
 | Hit rate | 55.6% |
-| Profit at $1,000 per pick, before fees | -13,259.47 USD on 1,463,000 staked |
+| Profit at $1,000 per pick, before fees | -13,259.47 USD (-13.26u) on 1,463,000 staked |
 | ROI before fees | -0.9% |
 | Withdrawn by the site, left out of the record | 4 |
 | Sealed, not yet settled | 4 |
@@ -60,28 +64,45 @@ Record through 2026-12-06.
 | Git-dated cohort record | 629W 560L |
 | Git-dated cohort ROI before fees | -2.9% |
 
+| Season | Record | Hit rate | Units | Profit before fees | ROI |
+| --- | --- | --- | --- | --- | --- |
+| Season I (2026) | 813W 650L 9V | 55.6% | -13.26u | -13,259.47 USD | -0.9% |
+
 Recomputed from `ledger/` by `.github/scripts/mirror.py`, not typed in.
 A pick the site withdrew is left out of the record and the money, as on the site;
 it stays in `ledger/` and is verified like any other.
-Profit and ROI count a flat $1,000 stake at the frozen price on each win and loss, before fees.
+Profit and ROI count a flat $1,000 stake (1u) at the frozen price on each win and loss, before fees.
 A void is left out of the money.
 These figures do not establish fills, actual wagers, or subscriber profit.
-`python3 verify.py` checks the same data and public git history.
+`python3 verify.py` (or `python3 verify.py --season 1` / `--season 2`) checks the same data and public git history.
 <!-- RECORD:END -->
 
-One pick each day is free to any signed-in account. Pro opens 5 daily picks
-in total, including the free pick. Max opens every available pick, up to 25 a
-day. Resolved picks are public. The record counts all of them the same way:
-$1,000 on every pick, a win returns
-1,000 divided by the backed price, a loss forfeits the stake, and a void
-returns 500 divided by the backed price, because Polymarket resolves a void
-market 50-50 and pays half a dollar a share rather than refunding the stake.
-A pick the site withdrew because Polymarket cancelled its game stays in the
+One pick each day is free without an account (`is_free_selection: true`, always
+`epic` at `1u`). Pro opens 5 daily picks in total, including the free pick. Max
+opens every available pick, up to 25 a day. Resolved picks are public.
+
+All seasons stay in this repository (`ledger/2026/...`, `ledger/2027/...`, and
+so on) and can be verified together (`python3 verify.py`) or season by season
+(`python3 verify.py --season 1`, `python3 verify.py --season 2`). One unit (`1u`)
+is $1,000:
+- **Season I (2026, through December 31, 2026):** kept whole with its original
+  flat `1u` ($1,000) stake on every pick across every card tier, and its
+  original sealed commitment hashes.
+- **Season II (from January 1, 2027):** restarts its own season record at zero
+  while keeping the all-time ledger continuous here, and stakes each pick by the
+  card tier sealed before kickoff: `1u` ($1,000) for Epic, `3.5u` ($3,500) for
+  Legendary, and `10u` ($10,000) for Mythic.
+
+For every staked pick (`stake_usd = $1,000 * stake_units`), a win returns
+`stake_usd` divided by the backed price, a loss forfeits `stake_usd`, and a void
+is left out of the money as no bet (`VERIFY.md`).
+A pick the site withdrew because Polymarket cancelled its game or because it
+published at or after kickoff stays in the
 ledger with its real outcome and is left out of the money
-(`VERIFY.md`, "Withdrawn picks"). The stake was $100 until September 22, 2026;
-the figures above and in `index.json` are recomputed at $1,000 for every pick,
-including the ones published before that date, and the units, ROI and hit
-rate are the same under either stake.
+(`VERIFY.md`, "Withdrawn picks"). The unit value was $100 until September 22, 2026;
+the figures above and in `index.json` are recomputed at $1,000 per unit across
+every pick, including the ones published before that date, and the units, ROI and
+hit rate are the same under either dollar unit.
 
 Sealing started on September 21, 2026. Every pick before that is in the record
 with no pre-game proof and is marked `"pre_commitment": true`. The table reports
@@ -100,8 +121,9 @@ not. When it does not, the data states the available evidence:
   sealed the pick on time, this repository could not read the ledger before
   kickoff, and the hash landed after the game. The pick keeps its hash and
   names the window under `outages/` that was open when its game started.
-- **`"late_unproven": true`, the public hash arrived after kickoff.** Nine
-  commitments affected by the September 22-24 ledger API outage are retained
+- **`"late_unproven": true`, the public hash arrived after kickoff.** Eleven
+  commitments (nine from the September 22-24 ledger API outage and two from a
+  delayed November 25 scheduled mirror run) are retained
   with their original hashes, outcomes and first-commit identities. Their timing
   is checked against the reviewed incident list in `verify.py`. A new late
   commitment still turns verification red until it is investigated.

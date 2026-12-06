@@ -159,16 +159,139 @@ KNOWN_LATE_COMMITS = {
     ("2026-09-23", rank): "67c9070d9347d6cfb8f8efeaf0e503b4c4a935fc"
     for rank in (1, 2, 3, 5)
 } | {
-    ("2026-09-23", 4): "110a506ebd36e1388b64d710a5d423c045022d2f"
+    ("2026-09-23", 4): "110a506ebd36e1388b64d710a5d423c045022d2f",
+    # 2026-11-24 ids 2449 (win) and 2450 (loss): sealed 2026-11-25T01:00:10Z
+    # before 03:00:00Z kickoff; scheduled seal.yml run 45544671427 observed and
+    # pushed them at 04:08:19Z (while both games were still in play; settled
+    # 05:52:29Z and 05:42:00Z). Marked late_unproven and excluded from proven.
+    ("2026-11-24", "2449"): "d96970e2b83846018e042665c3c4e58745b0da76",
+    ("2026-11-24", "2450"): "d96970e2b83846018e042665c3c4e58745b0da76",
 }
 
-# The flat stake the site's record puts on every pick: $100 until 2026-09-22 and
-# $1,000 since. The ledger stores only the backed
-# price and the outcome, so every money figure is recomputed at this stake, the
-# picks before that date included. The site's own arithmetic uses the same
-# number; units, ROI and hit rate
-# are the same under either stake.
+# The dollar value of one unit (`1u`): $100 until 2026-09-22 and $1,000 since.
+# Season I (through 2026-12-31) stakes a flat 1u ($1,000) on every pick across
+# every card tier. Starting in Season II (2027-01-01), stakes follow the card
+# tier sealed before kickoff: 1u Epic ($1,000), 3.5u Legendary ($3,500), and
+# 10u Mythic ($10,000), with the daily free selection (`is_free_selection`)
+# pinned to Epic (1u). Historical 2026 picks without stored tier/season fields
+# resolve deterministically to Season I (`season = 1`, `stake_units = 1`).
 STAKE_USD = Decimal(1000)
+SEASON_II_START = "2027-01-01"
+RARITIES = ("epic", "legendary", "mythic")
+SEASON_II_TIER_UNITS = {
+    "epic": Decimal("1"),
+    "legendary": Decimal("3.5"),
+    "mythic": Decimal("10"),
+}
+_ROMAN_NUMERALS = (
+    (1000, "M"), (900, "CM"), (500, "D"), (400, "CD"),
+    (100, "C"), (90, "XC"), (50, "L"), (40, "XL"),
+    (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I"),
+)
+
+
+def season_for_date(pick_date: str) -> int:
+    """Season index for an America/New_York product day (`1` = 2026, `2` = 2027, ...)."""
+    if pick_date < SEASON_II_START:
+        return 1
+    return int(pick_date[:4]) - 2025
+
+
+def season_year(season: int) -> int:
+    return 2025 + season
+
+
+def season_label(season: int) -> str:
+    n = max(1, season)
+    parts: list[str] = []
+    for value, glyph in _ROMAN_NUMERALS:
+        while n >= value:
+            parts.append(glyph)
+            n -= value
+    return f"Season {''.join(parts)}"
+
+
+def expected_stake_units(pick_date: str, rarity: str | None) -> Decimal:
+    """Exact unit stake the rules allow for `(pick_date, rarity)`."""
+    if season_for_date(pick_date) == 1:
+        return Decimal("1")
+    if rarity not in SEASON_II_TIER_UNITS:
+        raise Failure(f"Season II+ pick requires rarity in {RARITIES}, got {rarity!r}")
+    return SEASON_II_TIER_UNITS[rarity]
+
+
+def fmt_stake_units(units: Decimal) -> str:
+    text = format(units, "f")
+    if "." in text:
+        text = text.rstrip("0").rstrip(".")
+    return f"{text}u"
+
+
+def validate_season_and_stake(pick: dict, pick_date: str) -> None:
+    """Check optional Season I metadata or required Season II+ tier/stake metadata."""
+    expected_season = season_for_date(pick_date)
+    rarity = pick.get("rarity")
+    if rarity is not None:
+        if rarity not in RARITIES:
+            raise Failure(f"invalid rarity {rarity!r}")
+        if pick.get("is_free_selection") is True and rarity != "epic":
+            raise Failure(f"free selection must have rarity 'epic', got {rarity!r}")
+    elif expected_season >= 2:
+        raise Failure("Season II+ pick is missing rarity")
+
+    raw_units = pick.get("stake_units")
+    if raw_units is not None:
+        if isinstance(raw_units, bool) or not isinstance(raw_units, (int, float)):
+            raise Failure(f"stake_units must be a JSON number, got {raw_units!r}")
+        try:
+            units = Decimal(str(raw_units))
+        except InvalidOperation as exc:
+            raise Failure(f"invalid stake_units {raw_units!r}") from exc
+        want_units = expected_stake_units(pick_date, rarity)
+        if units != want_units:
+            raise Failure(
+                f"stake_units {units} disagrees with expected {want_units} "
+                f"for {pick_date} rarity={rarity!r}"
+            )
+        display = pick.get("stake_units_display")
+        if display is not None and display != fmt_stake_units(want_units):
+            raise Failure(
+                f"stake_units_display {display!r} disagrees with {fmt_stake_units(want_units)!r}"
+            )
+    elif expected_season >= 2:
+        raise Failure("Season II+ pick is missing stake_units")
+
+    if "season" in pick and (type(pick["season"]) is not int or pick["season"] != expected_season):
+        raise Failure(f"season {pick.get('season')!r} disagrees with {expected_season} for {pick_date}")
+    if "season_year" in pick and (
+        type(pick["season_year"]) is not int or pick["season_year"] != season_year(expected_season)
+    ):
+        raise Failure(
+            f"season_year {pick.get('season_year')!r} disagrees with {season_year(expected_season)}"
+        )
+    if "season_label" in pick and pick["season_label"] != season_label(expected_season):
+        raise Failure(
+            f"season_label {pick.get('season_label')!r} disagrees with {season_label(expected_season)!r}"
+        )
+    if "season_number" in pick and (
+        type(pick["season_number"]) is not int or pick["season_number"] < 1
+    ):
+        raise Failure(f"invalid season_number {pick.get('season_number')!r}")
+
+
+def pick_stake_units(pick: dict, pick_date: str) -> Decimal:
+    """Unit stake (`1`, `3.5`, or `10`) for a verified pick."""
+    if season_for_date(pick_date) == 1:
+        return Decimal("1")
+    raw_units = pick.get("stake_units")
+    if raw_units is None:
+        return expected_stake_units(pick_date, pick.get("rarity"))
+    return Decimal(str(raw_units))
+
+
+def pick_stake_usd(pick: dict, pick_date: str) -> Decimal:
+    """Dollar stake (`STAKE_USD * stake_units`) for a verified pick."""
+    return STAKE_USD * pick_stake_units(pick, pick_date)
 
 # The highest rank, and so the highest `publication_order`, a product day can
 # use: ranks run 1 to this. It is NOT the daily pick count. A day carries at most
@@ -584,7 +707,10 @@ def pre_game_check(
     )
     if marker is None:
         if late_marker:
-            expected = KNOWN_LATE_COMMITS.get((payload["pick_date"], payload.get("pick_rank")))
+            late_key = pick.get("pick_id") if "pick_id" in pick else payload.get("pick_rank")
+            expected = KNOWN_LATE_COMMITS.get((payload["pick_date"], late_key))
+            if expected is None and payload.get("pick_rank") is not None:
+                expected = KNOWN_LATE_COMMITS.get((payload["pick_date"], payload.get("pick_rank")))
             if sha == expected:
                 return [], (
                     f"UNPROVEN {who}: hash first appeared {utc(when)} in {sha[:10]}, "
@@ -799,6 +925,43 @@ def observation_failures(who: str, history: list[dict], current: dict) -> list[s
     return []
 
 
+def tier_stake_failures(
+    who: str, history: list[dict], current: dict, pick_date: str
+) -> list[str]:
+    """Tier, stake, and season identity are write-once and sealed before kickoff in Season II+."""
+    failures: list[str] = []
+    for field in ("rarity", "stake_units", "season", "season_number"):
+        seen_raw = [v["pick"][field] for v in history if field in v["pick"]]
+        if field in current:
+            seen_raw.append(current[field])
+        if not seen_raw:
+            continue
+        if field == "stake_units":
+            normalized = [Decimal(str(val)) for val in seen_raw]
+        else:
+            normalized = seen_raw
+        if any(val != normalized[0] for val in normalized[1:]):
+            failures.append(
+                f"STAKE    {who}: {field} changed across history ({seen_raw[0]!r} -> {seen_raw[-1]!r})"
+            )
+    if (
+        season_for_date(pick_date) >= 2
+        and not current.get("pre_commitment")
+        and history
+    ):
+        first_sealed = next(
+            (v["pick"] for v in history if v["pick"].get("commitment_hash")),
+            None,
+        )
+        if first_sealed is not None:
+            for field in ("rarity", "stake_units", "season"):
+                if field not in first_sealed:
+                    failures.append(
+                        f"STAKE    {who}: Season II+ committed pick lacked {field} in its first hash commit"
+                    )
+    return failures
+
+
 def withdrawn(pick: dict, pick_date: str | None = None) -> bool:
     """Whether the site withdrew this opened pick, so it leaves the record.
 
@@ -837,11 +1000,13 @@ def in_money(pick: dict, pick_date: str | None = None) -> bool:
     )
 
 
-def stake_return(outcome: str, price: Decimal) -> Decimal | None:
-    """What a flat STAKE_USD stake returned. Mirrors the site's own arithmetic.
+def stake_return(
+    outcome: str, price: Decimal, stake_usd: Decimal = STAKE_USD
+) -> Decimal | None:
+    """What `stake_usd` returned (`STAKE_USD * stake_units`). Mirrors the site's own arithmetic.
 
-    The stake buys STAKE_USD/price shares. A win pays 1 on each, so it returns
-    STAKE_USD/price; a loss pays nothing. A void has no return: its game had
+    The stake buys `stake_usd/price` shares. A win pays 1 on each, so it returns
+    `stake_usd/price`; a loss pays nothing. A void has no return: its game had
     no winner, so the record counts it as no bet and leaves it out of every
     money figure (0xinsider/0xinsider#26178). The site's owner is
     `pick_gross_return` in 0xinsider/0xinsider
@@ -850,7 +1015,7 @@ def stake_return(outcome: str, price: Decimal) -> Decimal | None:
     counted in the outcome tallies.
     """
     if outcome == "win":
-        return None if price <= 0 else STAKE_USD / price
+        return None if price <= 0 else stake_usd / price
     if outcome == "loss":
         return Decimal(0)
     return None
@@ -930,8 +1095,27 @@ def load_ledger() -> list[tuple[Path, dict]]:
                     canonical_json(payload, version)
                 except Failure as exc:
                     raise SystemExit(f"{path}: {identity!r}: {exc}") from None
+            try:
+                validate_season_and_stake(pick, pick_date)
+            except Failure as exc:
+                raise SystemExit(f"{path}: {identity!r}: {exc}") from None
         days.append((path, day))
     return days
+
+
+def parse_season_filter(raw: str, now: datetime) -> int | None:
+    """Return `None` for `all`, or the positive season integer to verify."""
+    cleaned = raw.strip().lower()
+    if cleaned == "all":
+        return None
+    if cleaned == "current":
+        et_now = now - timedelta(hours=5)
+        return season_for_date(et_now.strftime("%Y-%m-%d"))
+    if cleaned.isdecimal() and int(cleaned) >= 1:
+        return int(cleaned)
+    raise SystemExit(
+        f"invalid --season {raw!r}: expected 'all', 'current', or a positive integer (1, 2, ...)"
+    )
 
 
 def main() -> int:
@@ -941,13 +1125,34 @@ def main() -> int:
         action="store_true",
         help="skip the history checks (2, 3 and 6). They need a full clone, not a shallow one.",
     )
+    parser.add_argument(
+        "--season",
+        default="all",
+        help="verify one season ('1', '2', ..., or 'current') or 'all' (default).",
+    )
     args = parser.parse_args()
 
     self_test()
     print(f"self-test OK  algo={COMMITMENT_ALGO}\n")
 
+    now = datetime.now(timezone.utc)
+    target_season = parse_season_filter(args.season, now)
     days = load_ledger()
+    if target_season is not None:
+        days = [
+            (path, day)
+            for path, day in days
+            if season_for_date(day["pick_date"]) == target_season
+        ]
+        print(
+            f"scope       {season_label(target_season)} ({season_year(target_season)})"
+        )
     if not days:
+        if target_season is not None:
+            print(
+                f"PASSED  {season_label(target_season)} ({season_year(target_season)}) has 0 published picks yet."
+            )
+            return 0
         print("ledger is empty: nothing to verify, and nothing is claimed.")
         return 0
 
@@ -965,17 +1170,34 @@ def main() -> int:
     withdrawn_outcomes = {"win": 0, "loss": 0, "void": 0}
     profit = Decimal(0)
     staked = Decimal(0)
-    now = datetime.now(timezone.utc)
+    season_tallies: dict[int, dict[str, object]] = {}
+
+    def season_bucket(season_num: int) -> dict[str, object]:
+        if season_num not in season_tallies:
+            season_tallies[season_num] = {
+                "opened": 0,
+                "sealed": 0,
+                "wins": 0,
+                "losses": 0,
+                "voids": 0,
+                "withdrawn": 0,
+                "profit": Decimal(0),
+                "staked": Decimal(0),
+            }
+        return season_tallies[season_num]
 
     for path, day in days:
+        pick_date = day.get("pick_date", "")
+        s_bucket = season_bucket(season_for_date(pick_date))
         for pick in day.get("picks", []):
             rank = pick.get("pick_rank")
             identity = pick_identity(pick)
-            who = f"{day.get('pick_date')} {identity[0]} {identity[1]}"
+            who = f"{pick_date} {identity[0]} {identity[1]}"
             state = pick.get("state")
 
             if state == "sealed":
                 sealed += 1
+                s_bucket["sealed"] = int(s_bucket["sealed"]) + 1
                 kickoff_raw = pick.get("kickoff")
                 if kickoff_raw:
                     try:
@@ -992,9 +1214,15 @@ def main() -> int:
                         f"PENDING  {who}: kickoff withheld; pre-game timing and "
                         "kickoff-based gap checks await the canonical opened payload."
                     )
-                if pick.get("first_observation") is not None and not args.skip_git:
+                if not args.skip_git and (
+                    pick.get("first_observation") is not None
+                    or any(k in pick for k in ("rarity", "stake_units", "season", "season_number"))
+                ):
                     try:
-                        failures.extend(observation_failures(who, pick_history(path, pick), pick))
+                        sealed_history = pick_history(path, pick)
+                        if pick.get("first_observation") is not None:
+                            failures.extend(observation_failures(who, sealed_history, pick))
+                        failures.extend(tier_stake_failures(who, sealed_history, pick, pick_date))
                     except Failure as exc:
                         failures.append(f"OBSERVATION {who}: {exc}")
                 continue
@@ -1004,17 +1232,22 @@ def main() -> int:
                 continue
 
             opened += 1
+            s_bucket["opened"] = int(s_bucket["opened"]) + 1
             outcome = pick.get("outcome")
             if outcome not in ("win", "loss", "void"):
                 failures.append(f"STATE    {who}: unknown outcome {outcome!r}")
-            elif withdrawn(pick, day.get("pick_date")):
+            elif withdrawn(pick, pick_date):
                 withdrawn_outcomes[outcome] += 1
+                s_bucket["withdrawn"] = int(s_bucket["withdrawn"]) + 1
             elif outcome == "win":
                 wins += 1
+                s_bucket["wins"] = int(s_bucket["wins"]) + 1
             elif outcome == "loss":
                 losses += 1
+                s_bucket["losses"] = int(s_bucket["losses"]) + 1
             else:
                 voids += 1
+                s_bucket["voids"] = int(s_bucket["voids"]) + 1
 
             # Walked once here and read by checks 3 and 6. Check 6 covers EVERY
             # opened pick, `pre_commitment` ones included: those carry no hash
@@ -1079,18 +1312,22 @@ def main() -> int:
 
             # 6. CORRECTIONS
             if history is not None:
-                failures.extend(correction_failures(who, history, pick, day.get("pick_date")))
+                failures.extend(correction_failures(who, history, pick, pick_date))
                 failures.extend(observation_failures(who, history, pick))
+                failures.extend(tier_stake_failures(who, history, pick, pick_date))
 
             # 5. RECORD
             try:
                 price = Decimal(str(pick.get("payload", {}).get("backed_price", "")))
             except (InvalidOperation, ValueError):
                 price = Decimal(-1)
-            value = stake_return(outcome, price) if price > 0 else None
-            if value is not None and in_money(pick, day.get("pick_date")):
-                profit += value - STAKE_USD
-                staked += STAKE_USD
+            pick_stake = pick_stake_usd(pick, pick_date)
+            value = stake_return(outcome, price, pick_stake) if price > 0 else None
+            if value is not None and in_money(pick, pick_date):
+                profit += value - pick_stake
+                staked += pick_stake
+                s_bucket["profit"] = Decimal(s_bucket["profit"]) + (value - pick_stake)
+                s_bucket["staked"] = Decimal(s_bucket["staked"]) + pick_stake
 
     decided = wins + losses
     print(f"picks       {opened} opened, {sealed} sealed and pending")
@@ -1120,11 +1357,31 @@ def main() -> int:
     if decided:
         print(f"hit rate    {wins / decided * 100:.1f}%  over {decided} decided")
     if staked > 0:
-        label = f"${STAKE_USD:,.0f}/pick"
+        has_season_ii = any(s >= 2 for s in season_tallies) or (
+            target_season is not None and target_season >= 2
+        )
+        label = f"${STAKE_USD:,.0f}/unit" if has_season_ii else f"${STAKE_USD:,.0f}/pick"
+        units = profit / STAKE_USD
         print(
-            f"profit at {label}: {profit:+,.2f} USD on {staked:,.0f} "
+            f"profit at {label}: {profit:+,.2f} USD ({units:+.2f}u) on {staked:,.0f} "
             f"staked, before fees ({profit / staked * 100:+.1f}% ROI)"
         )
+    if target_season is None and season_tallies:
+        for s_num in sorted(season_tallies):
+            sb = season_tallies[s_num]
+            s_w = int(sb["wins"])
+            s_l = int(sb["losses"])
+            s_v = int(sb["voids"])
+            s_dec = s_w + s_l
+            s_prof = Decimal(sb["profit"])
+            s_staked = Decimal(sb["staked"])
+            s_units = s_prof / STAKE_USD
+            s_hr = f"{s_w / s_dec * 100:.1f}%" if s_dec else "n/a"
+            s_roi = f"{s_prof / s_staked * 100:+.1f}% ROI" if s_staked else "0 staked"
+            print(
+                f"season {s_num}    {season_label(s_num)} ({season_year(s_num)}): "
+                f"{s_w}W {s_l}L {s_v}V ({s_hr}), {s_units:+.2f}u / {s_prof:+,.2f} USD ({s_roi})"
+            )
     print("            compare these against https://0xinsider.com/pick-of-the-day\n")
 
     for note in outage_notes + late_notes:

@@ -14,6 +14,7 @@
       "decided": 1189,
       "withdrawn": 2,
       "hit_rate": "52.9",
+      "units": "-34.95",
       "profit_usd": "-34947.15",
       "staked": "1189000",
       "roi": "-2.9"
@@ -25,10 +26,44 @@
     "withdrawn": 4,
     "hit_rate": "55.6",
     "stake_usd": "1000",
+    "units": "-13.26",
     "profit_usd": "-13259.47",
     "staked": "1463000",
     "roi": "-0.9",
-    "through": "2026-12-06"
+    "through": "2026-12-06",
+    "seasons": [
+      {
+        "season": 1,
+        "season_year": 2026,
+        "season_label": "Season I",
+        "opened": 1476,
+        "sealed": 4,
+        "proven": 1200,
+        "proven_record": {
+          "wins": 629,
+          "losses": 560,
+          "decided": 1189,
+          "withdrawn": 2,
+          "hit_rate": "52.9",
+          "units": "-34.95",
+          "profit_usd": "-34947.15",
+          "staked": "1189000",
+          "roi": "-2.9"
+        },
+        "wins": 813,
+        "losses": 650,
+        "voids": 9,
+        "decided": 1463,
+        "withdrawn": 4,
+        "hit_rate": "55.6",
+        "stake_basis": "flat_1u",
+        "units": "-13.26",
+        "profit_usd": "-13259.47",
+        "staked": "1463000",
+        "roi": "-0.9",
+        "through": "2026-12-06"
+      }
+    ]
   },
   "picks": [
     {
