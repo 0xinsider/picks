@@ -90,17 +90,49 @@
       "pick_id": "2630",
       "publication_order": 3,
       "is_free_selection": false,
+      "rarity": "epic",
+      "stake_units": 1.0,
+      "stake_units_display": "1u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1473,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "18c23c7a55949d6a3d762d73d569d1e46be8471bc4628406dac69e3676e1e77b",
+      "commitment_nonce": "c260c88982aca57de955091ef49877c6d6ec972a6e794699a8d949b453a574b3",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-06T08:00:04.059146Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2630",
       "first_observation": {
         "observed_at": "2026-12-06T08:00:16.986422Z",
         "parent_commit": "4e2944453bd9480c8aee2c3420cb874353fd396b",
         "run": "https://github.com/0xinsider/picks/actions/runs/47625582224"
-      }
+      },
+      "kickoff": "2026-12-06T11:00:00Z",
+      "resolved_at": "2026-12-06T17:36:45.259400Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.495000",
+        "condition_id": "0x01a463ffb67ac1dc46160b4c068249b2bf000000000000000000000000000000",
+        "kickoff": "2026-12-06T11:00:00Z",
+        "pick_date": "2026-12-06",
+        "pick_id": "2630",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "MOUZ",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2630",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-06T17:36:45.259400Z",
+          "parent_commit": "6204c88f06cfea8c2fd76d60c1425d158c453374",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47680166179"
+        }
+      ]
     },
     {
       "pick_rank": 4,
