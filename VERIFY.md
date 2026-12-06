@@ -16,6 +16,10 @@ lists its strengths is marketing wearing a lab coat.
 
 ```
 git clone https://github.com/0xinsider/picks && cd picks && python3 verify.py
+
+# Verify a single season (Season I = 2026, Season II = 2027, or current):
+python3 verify.py --season 1
+python3 verify.py --season 2
 ```
 
 `verify.py` uses the Python standard library and nothing else, talks to no
@@ -34,9 +38,16 @@ Each pick has three moments.
 qualifies: never more than 4 hours before its kickoff, a bound in force since
 October 29, 2026 (earlier picks could publish up to 19 hours ahead), and never
 less than 30 minutes. The pick goes live on the site. The backed
-side of it -- which market, which outcome, at what price -- is behind sign-in
-for the designated free selection, behind Pro for the next four in publication
-order, and behind Max for the rest. Unauthorized unresolved game identity stays hidden. In the same pass the backend
+side of it -- which market, which outcome, at what price -- is public without
+an account for the designated daily free selection (`is_free_selection: true`,
+always `epic` at `1u`), behind Pro for the next four in publication
+order, and behind Max for the rest. Unauthorized unresolved game identity stays hidden.
+Each entry also carries its card tier (`rarity`), unit stake (`stake_units`),
+and season identity (`season`, `season_year`, `season_label`, `season_number`)
+outside `payload` so canonical proof bytes never move; in Season II (from
+January 1, 2027), `seal.yml` records `rarity`, `stake_units` (`1`, `3.5`, or
+`10`), and `season` in the pre-game commit before kickoff, and `verify.py`
+checks across git history that none of them changed at or after settlement. In the same pass the backend
 computes
 
 ```
