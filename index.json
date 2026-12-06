@@ -2,33 +2,33 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1474,
-    "sealed": 3,
+    "opened": 1475,
+    "sealed": 2,
     "pre_commitment": 250,
     "outage": 15,
     "late_unproven": 11,
-    "proven": 1198,
+    "proven": 1199,
     "proven_record": {
       "wins": 628,
-      "losses": 559,
-      "decided": 1187,
+      "losses": 560,
+      "decided": 1188,
       "withdrawn": 2,
       "hit_rate": "52.9",
-      "profit_usd": "-34473.87",
-      "staked": "1187000",
-      "roi": "-2.9"
+      "profit_usd": "-35473.87",
+      "staked": "1188000",
+      "roi": "-3.0"
     },
     "wins": 812,
-    "losses": 649,
+    "losses": 650,
     "voids": 9,
-    "decided": 1461,
+    "decided": 1462,
     "withdrawn": 4,
-    "hit_rate": "55.6",
+    "hit_rate": "55.5",
     "stake_usd": "1000",
-    "profit_usd": "-12786.19",
-    "staked": "1461000",
+    "profit_usd": "-13786.19",
+    "staked": "1462000",
     "roi": "-0.9",
-    "through": "2026-12-05"
+    "through": "2026-12-06"
   },
   "picks": [
     {
@@ -59231,16 +59231,41 @@
       "publication_order": 1,
       "is_free_selection": true,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "2965438b5cdc1a3bb7098ed1cd133bb0574533183aa4c33bd0a31ace3b4a0e7f",
+      "commitment_nonce": "8f7556808096dc60f2684b8cac244cdd399b7c084ec4c3d9d7b120c58acbf55d",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-06T05:00:48.210336Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2628",
       "first_observation": {
         "observed_at": "2026-12-06T05:01:03.204567Z",
         "parent_commit": "46067cd4283b3c9ee6c4609dd7b6e596f1d27ba9",
         "run": "https://github.com/0xinsider/picks/actions/runs/47610953874"
-      }
+      },
+      "kickoff": "2026-12-06T06:00:00Z",
+      "resolved_at": "2026-12-06T11:40:39.620358Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.455000",
+        "condition_id": "0x01324b0f1c4849b308f9df0510a2a7d242000000000000000000000000000000",
+        "kickoff": "2026-12-06T06:00:00Z",
+        "pick_date": "2026-12-06",
+        "pick_id": "2628",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Legacy",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: NIP vs Legacy (BO3) - PGL Major Singapore Stage 3",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2628",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-06T11:40:39.620358Z",
+          "parent_commit": "e2d0b22cc5acdbdeaf61f521004070364ea4d731",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47645082190"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-06",
