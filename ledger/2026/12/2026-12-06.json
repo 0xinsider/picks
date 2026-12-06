@@ -107,17 +107,49 @@
       "pick_id": "2631",
       "publication_order": 4,
       "is_free_selection": false,
+      "rarity": "epic",
+      "stake_units": 1.0,
+      "stake_units_display": "1u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1474,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "b3b59f467b182d25e7f4d69fbce861955f3c81295b356e6ffac824d1c28b0c9a",
+      "commitment_nonce": "adf678716c18b57c5caf5af82129e7e04d93971a6a4dff5e1f487b456c767e9f",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-06T12:01:33.332356Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2631",
       "first_observation": {
         "observed_at": "2026-12-06T12:01:46.189379Z",
         "parent_commit": "c33f1e7973ec016b21b53a7fc08aacd459821b2c",
         "run": "https://github.com/0xinsider/picks/actions/runs/47646930116"
-      }
+      },
+      "kickoff": "2026-12-06T14:00:00Z",
+      "resolved_at": "2026-12-06T16:16:49.979022Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.545000",
+        "condition_id": "0x0ecf706aa71df0fa529fd9acf277bc33e0b187df0dd3b57bdd5c4efd9ceedb37",
+        "kickoff": "2026-12-06T14:00:00Z",
+        "pick_date": "2026-12-06",
+        "pick_id": "2631",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Newcastle United FC vs. Sunderland AFC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2631",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-06T16:16:49.979022Z",
+          "parent_commit": "46a912a36f87ef80d32fc78ebb168eca94ae8907",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47672055443"
+        }
+      ]
     },
     {
       "pick_rank": 5,
