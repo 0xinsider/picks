@@ -262,16 +262,41 @@
       "season_label": "Season I",
       "season_number": 1477,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "239951ee92898a2a87e5f41fe1e47a0bb849df016c3bf6a4e349ccc7886d10fd",
+      "commitment_nonce": "7b093755fe851690c254a438b8a7542dbb715c639425fd27dd69cc9bfee0e60a",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-06T15:20:26.493677Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2634",
       "first_observation": {
         "observed_at": "2026-12-06T15:20:41.860042Z",
         "parent_commit": "44c615f1b999fb6eead6530c0f985b1a387f7901",
         "run": "https://github.com/0xinsider/picks/actions/runs/47666307277"
-      }
+      },
+      "kickoff": "2026-12-06T18:00:00Z",
+      "resolved_at": "2026-12-06T21:32:26.759332Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.615000",
+        "condition_id": "0xe0f0d7dac6ac967cdd2a3002039db64e12a3762580842eb7a979f04ecb5e1857",
+        "kickoff": "2026-12-06T18:00:00Z",
+        "pick_date": "2026-12-06",
+        "pick_id": "2634",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Bears",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Jaguars vs. Bears",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2634",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-06T21:32:26.759332Z",
+          "parent_commit": "ffd6199a5ab1b6bb1b540b68a2e7b86c36bb2385",
+          "run": "https://github.com/0xinsider/picks/actions/runs/47704527615"
+        }
+      ]
     },
     {
       "pick_rank": 8,
