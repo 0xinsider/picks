@@ -1127,6 +1127,13 @@ def apply_reveal(entries: list[dict], context: dict) -> list[str]:
                         f"{who}: commitment version changed between seal and reveal")
                 for immutable_meta in ("rarity", "season", "season_number"):
                     if immutable_meta in prior and immutable_meta in entry:
+                        if immutable_meta == "rarity" and (
+                            verify.KNOWN_PRE_SHARP_RARITY_RENAMES.get(
+                                (pick_date, str(prior.get("pick_id", "")))
+                            )
+                            == (prior["rarity"], entry["rarity"])
+                        ):
+                            continue
                         require(
                             prior[immutable_meta] == entry[immutable_meta],
                             f"{who}: {immutable_meta} changed between seal and reveal",
@@ -1197,6 +1204,13 @@ def apply_reveal(entries: list[dict], context: dict) -> list[str]:
                         f"{who}: payload changed after opening; nothing was written")
             for immutable_meta in ("rarity", "season", "season_number"):
                 if immutable_meta in prior and immutable_meta in entry:
+                    if immutable_meta == "rarity" and (
+                        verify.KNOWN_PRE_SHARP_RARITY_RENAMES.get(
+                            (pick_date, str(prior.get("pick_id", "")))
+                        )
+                        == (prior["rarity"], entry["rarity"])
+                    ):
+                        continue
                     require(
                         prior[immutable_meta] == entry[immutable_meta],
                         f"{who}: {immutable_meta} changed after opening; nothing was written",
