@@ -169,19 +169,41 @@ KNOWN_LATE_COMMITS = {
 }
 
 # The dollar value of one unit (`1u`): $100 until 2026-09-22 and $1,000 since.
-# Season I (through 2026-12-31) stakes a flat 1u ($1,000) on every pick across
-# every card tier. Starting in Season II (2027-01-01), stakes follow the card
-# tier sealed before kickoff: 1u Epic ($1,000), 3.5u Legendary ($3,500), and
+# Prior to 2026-12-13T00:02:07Z (0xinsider/0xinsider#38127), Season I picks
+# staked a flat 1u ($1,000). Since 2026-12-13T00:02:07Z (and across Season II
+# starting 2027-01-01), stakes follow the 4-tier card rarity sealed before
+# kickoff: 1u Sharp ($1,000), 1.5u Epic ($1,500), 3.5u Legendary ($3,500), and
 # 10u Mythic ($10,000), with the daily free selection (`is_free_selection`)
-# pinned to Epic (1u). Historical 2026 picks without stored tier/season fields
-# resolve deterministically to Season I (`season = 1`, `stake_units = 1`).
+# pinned to Sharp (1u) (0xinsider/0xinsider#38002, #38007, #38127). Historical
+# 2026 picks without stored tier/season fields resolve deterministically to
+# Season I (`season = 1`, `stake_units = 1`).
 STAKE_USD = Decimal(1000)
 SEASON_II_START = "2027-01-01"
-RARITIES = ("epic", "legendary", "mythic")
-SEASON_II_TIER_UNITS = {
-    "epic": Decimal("1"),
+RARITY_SYSTEM_LIVE_AT = "2026-12-13T00:02:07Z"
+RARITY_SYSTEM_LIVE_DATE = "2026-12-13"
+RARITIES = ("sharp", "epic", "legendary", "mythic")
+TIER_UNITS = {
+    "sharp": Decimal("1"),
+    "epic": Decimal("1.5"),
     "legendary": Decimal("3.5"),
     "mythic": Decimal("10"),
+}
+SEASON_II_TIER_UNITS = TIER_UNITS
+
+# 0xinsider/0xinsider#38002 (2026-12-07T19:18:52Z) split the bottom "epic" tier
+# into "sharp" (1u) and "epic" (1.5u) without altering committed hashes,
+# payloads, or the flat 1u stake on Season I picks. These 7 picks had already
+# been written here as "epic" after 0xinsider/picks#29 (2026-12-06T14:51:48Z).
+# Their committed "epic" value is preserved untouched in ledger/ (2638 is also
+# the daily free selection), while the endpoint now reports "sharp" at 1u.
+KNOWN_PRE_SHARP_RARITY_RENAMES = {
+    ("2026-12-06", "2630"): ("epic", "sharp"),
+    ("2026-12-06", "2631"): ("epic", "sharp"),
+    ("2026-12-06", "2632"): ("epic", "sharp"),
+    ("2026-12-07", "2638"): ("epic", "sharp"),
+    ("2026-12-07", "2639"): ("epic", "sharp"),
+    ("2026-12-07", "2640"): ("epic", "sharp"),
+    ("2026-12-07", "2641"): ("epic", "sharp"),
 }
 _ROMAN_NUMERALS = (
     (1000, "M"), (900, "CM"), (500, "D"), (400, "CD"),
@@ -211,13 +233,24 @@ def season_label(season: int) -> str:
     return f"Season {''.join(parts)}"
 
 
-def expected_stake_units(pick_date: str, rarity: str | None) -> Decimal:
-    """Exact unit stake the rules allow for `(pick_date, rarity)`."""
-    if season_for_date(pick_date) == 1:
+def tiered_stakes_active(pick_date: str, sealed_at: str | None = None) -> bool:
+    """True once live 4-tier stakes launched (2026-12-13T00:02:07Z, #38127)."""
+    if isinstance(sealed_at, str) and sealed_at:
+        return parse_ts(sealed_at, "sealed_at") >= parse_ts(
+            RARITY_SYSTEM_LIVE_AT, "RARITY_SYSTEM_LIVE_AT"
+        )
+    return pick_date >= RARITY_SYSTEM_LIVE_DATE
+
+
+def expected_stake_units(
+    pick_date: str, rarity: str | None, sealed_at: str | None = None
+) -> Decimal:
+    """Exact unit stake the rules allow for `(pick_date, rarity, sealed_at)`."""
+    if not tiered_stakes_active(pick_date, sealed_at):
         return Decimal("1")
-    if rarity not in SEASON_II_TIER_UNITS:
-        raise Failure(f"Season II+ pick requires rarity in {RARITIES}, got {rarity!r}")
-    return SEASON_II_TIER_UNITS[rarity]
+    if rarity not in TIER_UNITS:
+        raise Failure(f"tiered pick requires rarity in {RARITIES}, got {rarity!r}")
+    return TIER_UNITS[rarity]
 
 
 def fmt_stake_units(units: Decimal) -> str:
@@ -228,16 +261,23 @@ def fmt_stake_units(units: Decimal) -> str:
 
 
 def validate_season_and_stake(pick: dict, pick_date: str) -> None:
-    """Check optional Season I metadata or required Season II+ tier/stake metadata."""
+    """Check optional pre-tier metadata or required tiered/Season II+ metadata."""
     expected_season = season_for_date(pick_date)
+    sealed_at = pick.get("sealed_at")
+    tiered = tiered_stakes_active(pick_date, sealed_at)
     rarity = pick.get("rarity")
     if rarity is not None:
         if rarity not in RARITIES:
             raise Failure(f"invalid rarity {rarity!r}")
-        if pick.get("is_free_selection") is True and rarity != "epic":
-            raise Failure(f"free selection must have rarity 'epic', got {rarity!r}")
-    elif expected_season >= 2:
-        raise Failure("Season II+ pick is missing rarity")
+        if pick.get("is_free_selection") is True:
+            rename_key = (pick_date, str(pick.get("pick_id", "")))
+            allowed_free = {"sharp"}
+            if rename_key in KNOWN_PRE_SHARP_RARITY_RENAMES:
+                allowed_free.add(KNOWN_PRE_SHARP_RARITY_RENAMES[rename_key][0])
+            if rarity not in allowed_free:
+                raise Failure(f"free selection must have rarity 'sharp', got {rarity!r}")
+    elif expected_season >= 2 or tiered:
+        raise Failure("tiered/Season II+ pick is missing rarity")
 
     raw_units = pick.get("stake_units")
     if raw_units is not None:
@@ -247,7 +287,7 @@ def validate_season_and_stake(pick: dict, pick_date: str) -> None:
             units = Decimal(str(raw_units))
         except InvalidOperation as exc:
             raise Failure(f"invalid stake_units {raw_units!r}") from exc
-        want_units = expected_stake_units(pick_date, rarity)
+        want_units = expected_stake_units(pick_date, rarity, sealed_at)
         if units != want_units:
             raise Failure(
                 f"stake_units {units} disagrees with expected {want_units} "
@@ -258,8 +298,8 @@ def validate_season_and_stake(pick: dict, pick_date: str) -> None:
             raise Failure(
                 f"stake_units_display {display!r} disagrees with {fmt_stake_units(want_units)!r}"
             )
-    elif expected_season >= 2:
-        raise Failure("Season II+ pick is missing stake_units")
+    elif expected_season >= 2 or tiered:
+        raise Failure("tiered/Season II+ pick is missing stake_units")
 
     if "season" in pick and (type(pick["season"]) is not int or pick["season"] != expected_season):
         raise Failure(f"season {pick.get('season')!r} disagrees with {expected_season} for {pick_date}")
@@ -280,12 +320,10 @@ def validate_season_and_stake(pick: dict, pick_date: str) -> None:
 
 
 def pick_stake_units(pick: dict, pick_date: str) -> Decimal:
-    """Unit stake (`1`, `3.5`, or `10`) for a verified pick."""
-    if season_for_date(pick_date) == 1:
-        return Decimal("1")
+    """Unit stake (`1`, `1.5`, `3.5`, or `10`) for a verified pick."""
     raw_units = pick.get("stake_units")
     if raw_units is None:
-        return expected_stake_units(pick_date, pick.get("rarity"))
+        return expected_stake_units(pick_date, pick.get("rarity"), pick.get("sealed_at"))
     return Decimal(str(raw_units))
 
 
