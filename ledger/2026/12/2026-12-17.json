@@ -113,16 +113,41 @@
       "season_label": "Season I",
       "season_number": 1616,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "97c051321c79f3a4ce14663873dd75b6f2ddaf4c6fac843b0fab0281c7bf73a0",
+      "commitment_nonce": "b5e611f614000cd5e9f7d87d3ab7b60b296fde2af80f56cf96e389967b3c1d0a",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-17T18:45:07.813559Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2779",
       "first_observation": {
         "observed_at": "2026-12-17T18:45:20.464248Z",
         "parent_commit": "895a7103c1d5d74b6d3cc5bc40c5fe1d6356375b",
         "run": "https://github.com/0xinsider/picks/actions/runs/50129768487"
-      }
+      },
+      "kickoff": "2026-12-17T20:00:00Z",
+      "resolved_at": "2026-12-17T22:34:57.716876Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.515000",
+        "condition_id": "0x02851e527009931222a699e171322cfd66000300000000000000000000000200",
+        "kickoff": "2026-12-17T20:00:00Z",
+        "pick_date": "2026-12-17",
+        "pick_id": "2779",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Panathinaikós AO vs. Brighton & Hove Albion FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2779",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-17T22:34:57.716876Z",
+          "parent_commit": "2906265a2216c0afaf32cc48218e99ba280ecd62",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50174278369"
+        }
+      ]
     },
     {
       "pick_rank": 4,
