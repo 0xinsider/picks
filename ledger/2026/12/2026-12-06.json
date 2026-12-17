@@ -237,17 +237,49 @@
       "pick_id": "2633",
       "publication_order": 6,
       "is_free_selection": false,
+      "rarity": "sharp",
+      "stake_units": 1.0,
+      "stake_units_display": "1u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1476,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "c1a8c13d562020038bfc01f9c644ffbcf2a2aefea41b5b4507e9c7e4eeff75aa",
+      "commitment_nonce": "29e84c0cd1ace73f5da13f9a6b0ce1377dd2c6ab1b45ad8fb00cecdc6ea6165c",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-06T13:45:02.815904Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2633",
       "first_observation": {
         "observed_at": "2026-12-06T13:45:16.418240Z",
         "parent_commit": "55b425b0e8f3cf0c9f55f9320f2cd88782c17033",
         "run": "https://github.com/0xinsider/picks/actions/runs/47656787715"
-      }
+      },
+      "kickoff": "2026-12-06T15:45:00Z",
+      "resolved_at": "2026-12-09T06:11:06.858660Z",
+      "outcome": "void",
+      "payload": {
+        "backed_price": "0.475000",
+        "condition_id": "0x01fd7694e98fb6abf300eaa83152b68257000000000000000000000000000000",
+        "kickoff": "2026-12-06T15:45:00Z",
+        "pick_date": "2026-12-06",
+        "pick_id": "2633",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "ADO Den Haag vs. SBV Excelsior",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2633",
+      "revisions": [
+        {
+          "outcome": "void",
+          "resolved_at": "2026-12-09T06:11:06.858660Z",
+          "parent_commit": "4932e6e255d4e7c9a7393cd5f87e7a66a9cc1b2e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50071014530"
+        }
+      ]
     },
     {
       "pick_rank": 7,

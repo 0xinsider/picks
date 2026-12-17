@@ -14,16 +14,41 @@
       "season_label": "Season I",
       "season_number": 1481,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "a1c050de6985fadc24426afafa91d5f30624cde7433e0400616745275a06f952",
+      "commitment_nonce": "bc13257afb7fb5053cd4dbf5aa553db8aab2daf53414d196d6c4a93bff6bf771",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-07T15:28:17.016618Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2638",
       "first_observation": {
         "observed_at": "2026-12-07T15:28:33.640384Z",
         "parent_commit": "7867ac5b1344bf58aa742b3806cd2f866c369a78",
         "run": "https://github.com/0xinsider/picks/actions/runs/47854460611"
-      }
+      },
+      "kickoff": "2026-12-07T17:00:00Z",
+      "resolved_at": "2026-12-07T20:58:57.968478Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.445000",
+        "condition_id": "0x1aaa8ff8ab63a7ce136578964f3c22bb73564f9b06b1aa3db120310f66b565a6",
+        "kickoff": "2026-12-07T17:00:00Z",
+        "pick_date": "2026-12-07",
+        "pick_id": "2638",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Panaitolikos Agrinio vs. Atromitos Athinon",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2638",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-07T20:58:57.968478Z",
+          "parent_commit": "4932e6e255d4e7c9a7393cd5f87e7a66a9cc1b2e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50071014530"
+        }
+      ]
     },
     {
       "pick_rank": 2,
@@ -38,16 +63,41 @@
       "season_label": "Season I",
       "season_number": 1482,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "ba1994bcbbe42b61383c948ad819f4abba706be798ee759e6417fec55db67e0b",
+      "commitment_nonce": "806200871876efa64d1a52dc4bb4ef9822e0a1bba7a24b87940caa7d29c8cf62",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-07T15:36:19.045460Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2639",
       "first_observation": {
         "observed_at": "2026-12-07T15:36:31.962568Z",
         "parent_commit": "81fe9c98b3d15f5ccbf51d8e3d91d474dbc6d842",
         "run": "https://github.com/0xinsider/picks/actions/runs/47856107076"
-      }
+      },
+      "kickoff": "2026-12-07T17:30:00Z",
+      "resolved_at": "2026-12-07T19:47:04.075663Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x20ef52208768a02230580565655175313086223baa60e6e9a47c32afbf1565d1",
+        "kickoff": "2026-12-07T17:30:00Z",
+        "pick_date": "2026-12-07",
+        "pick_id": "2639",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Venezia FC vs. US Sassuolo Calcio",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2639",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-07T19:47:04.075663Z",
+          "parent_commit": "4932e6e255d4e7c9a7393cd5f87e7a66a9cc1b2e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50071014530"
+        }
+      ]
     },
     {
       "pick_rank": 3,
@@ -62,16 +112,41 @@
       "season_label": "Season I",
       "season_number": 1483,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "257b9beb3fa7fbd4a4c1fbd82bc9ada84a3880e0662ea0d1e9701963ba09fd47",
+      "commitment_nonce": "4747aef070fca0bf527335ba9dbe80b9a9a28621d9d4398e69976a5d33cf7d19",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-07T16:32:26.402146Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2640",
       "first_observation": {
         "observed_at": "2026-12-07T16:32:42.003024Z",
         "parent_commit": "ad07a5f08e070dbbae24cda461154af5c6ac9241",
         "run": "https://github.com/0xinsider/picks/actions/runs/47867707068"
-      }
+      },
+      "kickoff": "2026-12-07T18:00:00Z",
+      "resolved_at": "2026-12-07T21:13:08.771130Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.565000",
+        "condition_id": "0xe227e1e9775b81bdaa3001f728c10217df4b23cf652db4486590767c38218044",
+        "kickoff": "2026-12-07T18:00:00Z",
+        "pick_date": "2026-12-07",
+        "pick_id": "2640",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Avalanche",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Avalanche vs. Islanders",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2640",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-07T21:13:08.771130Z",
+          "parent_commit": "4932e6e255d4e7c9a7393cd5f87e7a66a9cc1b2e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50071014530"
+        }
+      ]
     },
     {
       "pick_rank": 4,
@@ -86,16 +161,311 @@
       "season_label": "Season I",
       "season_number": 1484,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "12a59cead983031385321760c53c367e35c06ea09223782f1cc0eb2f641e8e4b",
+      "commitment_nonce": "9c74d88d9bb76e5b04bbe5c99c0d743001bb73dcc2318d6ec41e699452c3914f",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-07T17:15:02.121647Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2641",
       "first_observation": {
         "observed_at": "2026-12-07T17:15:19.105304Z",
         "parent_commit": "3207ca1f16e2ee64f86d7fccd546b9ed15a18706",
         "run": "https://github.com/0xinsider/picks/actions/runs/47876445044"
-      }
+      },
+      "kickoff": "2026-12-07T18:00:00Z",
+      "resolved_at": "2026-12-08T00:46:21.008664Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.565000",
+        "condition_id": "0x01ba591907c9079d9c1b14e05270aa9a39000000000000000000000000000000",
+        "kickoff": "2026-12-07T18:00:00Z",
+        "pick_date": "2026-12-07",
+        "pick_id": "2641",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "LEGION",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Dota 2: HULIGANI vs LEGION (BO3) - DreamLeague Group Stage",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2641",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-08T00:46:21.008664Z",
+          "parent_commit": "4932e6e255d4e7c9a7393cd5f87e7a66a9cc1b2e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50071014530"
+        }
+      ]
+    },
+    {
+      "pick_rank": 5,
+      "pick_id": "2642",
+      "publication_order": 5,
+      "is_free_selection": false,
+      "rarity": "legendary",
+      "stake_units": 1.0,
+      "stake_units_display": "1u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1485,
+      "commitment_version": 2,
+      "state": "opened",
+      "outage": "2026-12-07-ledger-refused",
+      "commitment_hash": "cbf32d279855bc95885460286140f3b6edcef349883743168946ec813c9ef80d",
+      "commitment_nonce": "55b9877d9193bee19ad63470f532e0a8e1778e9cce4c577ac49e99189870f746",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-07T21:09:04.617874Z",
+      "kickoff": "2026-12-07T22:00:00Z",
+      "resolved_at": "2026-12-08T04:41:47.696253Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.350000",
+        "condition_id": "0x0171616ddb3d626e778ffe7908432d4fa5000000000000000000000000000000",
+        "kickoff": "2026-12-07T22:00:00Z",
+        "pick_date": "2026-12-07",
+        "pick_id": "2642",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Turma do Pagode",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Counter-Strike: Turma do Pagode vs BARCA (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2642",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-08T04:41:47.696253Z",
+          "parent_commit": "4932e6e255d4e7c9a7393cd5f87e7a66a9cc1b2e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50071014530"
+        }
+      ]
+    },
+    {
+      "pick_rank": 6,
+      "pick_id": "2643",
+      "publication_order": 6,
+      "is_free_selection": false,
+      "rarity": "epic",
+      "stake_units": 1.0,
+      "stake_units_display": "1u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1486,
+      "commitment_version": 2,
+      "state": "opened",
+      "outage": "2026-12-07-ledger-refused",
+      "commitment_hash": "3fcc9373adefe87089f669d00c7e2da07afeb54d776af27124de2b5b6d31db4e",
+      "commitment_nonce": "6436866dcca998b9c3f471d833f0ca3647e326fc4cb054a67f83fbe41eb8f708",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-07T22:35:03.382893Z",
+      "kickoff": "2026-12-08T00:00:00Z",
+      "resolved_at": "2026-12-08T02:49:30.857064Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.605000",
+        "condition_id": "0xa628ba058d24ce78575a196e8c37fd4525f614b581678428bf89f2d3d6b5d81e",
+        "kickoff": "2026-12-08T00:00:00Z",
+        "pick_date": "2026-12-07",
+        "pick_id": "2643",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Pacers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Heat vs. Pacers",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2643",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-08T02:49:30.857064Z",
+          "parent_commit": "4932e6e255d4e7c9a7393cd5f87e7a66a9cc1b2e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50071014530"
+        }
+      ]
+    },
+    {
+      "pick_rank": 7,
+      "pick_id": "2644",
+      "publication_order": 7,
+      "is_free_selection": false,
+      "rarity": "epic",
+      "stake_units": 1.0,
+      "stake_units_display": "1u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1487,
+      "commitment_version": 2,
+      "state": "opened",
+      "outage": "2026-12-07-ledger-refused",
+      "commitment_hash": "50e6453de26ed0cd2886c26f19fd96f95d7fc05fcf05d09024e5feed3f51b03a",
+      "commitment_nonce": "37fe109c10e745c615d0c18a9ec9738980b712cb5a7c0fa90c5f93745beef999",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-07T22:55:06.274433Z",
+      "kickoff": "2026-12-08T00:30:00Z",
+      "resolved_at": "2026-12-08T03:29:17.367195Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.315000",
+        "condition_id": "0xf65bb8c2a2502995488de779c6362571cc9fbed7c8544a24856767a4b31fe47e",
+        "kickoff": "2026-12-08T00:30:00Z",
+        "pick_date": "2026-12-07",
+        "pick_id": "2644",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Hornets",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Hornets vs. Raptors",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2644",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-08T03:29:17.367195Z",
+          "parent_commit": "4932e6e255d4e7c9a7393cd5f87e7a66a9cc1b2e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50071014530"
+        }
+      ]
+    },
+    {
+      "pick_rank": 8,
+      "pick_id": "2645",
+      "publication_order": 8,
+      "is_free_selection": false,
+      "rarity": "sharp",
+      "stake_units": 1.0,
+      "stake_units_display": "1u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1488,
+      "commitment_version": 2,
+      "state": "opened",
+      "outage": "2026-12-07-ledger-refused",
+      "commitment_hash": "13e48e1fb45ca6ba83b71ca990bdf994711322d1823dee432c9945c02d82e89d",
+      "commitment_nonce": "eec5948f16382069ecf978f65aa209be2c403108330d835789a581abfcc61c25",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-07T23:20:51.083527Z",
+      "kickoff": "2026-12-08T00:00:00Z",
+      "resolved_at": "2026-12-08T03:02:48.694260Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.655000",
+        "condition_id": "0xcd00c2fdb40b148551bc1923e11d322c6e4e23010ea7ee0cd0874ff40bbc29e2",
+        "kickoff": "2026-12-08T00:00:00Z",
+        "pick_date": "2026-12-07",
+        "pick_id": "2645",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Rangers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Devils vs. Rangers",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2645",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-08T03:02:48.694260Z",
+          "parent_commit": "4932e6e255d4e7c9a7393cd5f87e7a66a9cc1b2e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50071014530"
+        }
+      ]
+    },
+    {
+      "pick_rank": 9,
+      "pick_id": "2646",
+      "publication_order": 9,
+      "is_free_selection": false,
+      "rarity": "sharp",
+      "stake_units": 1.0,
+      "stake_units_display": "1u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1489,
+      "commitment_version": 2,
+      "state": "opened",
+      "outage": "2026-12-07-ledger-refused",
+      "commitment_hash": "6effc34d154ef4a6d2cf18a72be6552f9ece5df1840d7b6706f423afe5c83a4c",
+      "commitment_nonce": "f75fda2518e69a92b503f9098323473f2d86a7684f99f1ace0bd4c670c914988",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-07T23:41:21.514043Z",
+      "kickoff": "2026-12-08T01:00:00Z",
+      "resolved_at": "2026-12-08T04:03:24.857907Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.445000",
+        "condition_id": "0x8ab6b2b677fd2370d0110aa326d02abb27d30962dd344ff2004f058d2219f827",
+        "kickoff": "2026-12-08T01:00:00Z",
+        "pick_date": "2026-12-07",
+        "pick_id": "2646",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Pelicans",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Warriors vs. Pelicans",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2646",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-08T04:03:24.857907Z",
+          "parent_commit": "4932e6e255d4e7c9a7393cd5f87e7a66a9cc1b2e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50071014530"
+        }
+      ]
+    },
+    {
+      "pick_rank": 10,
+      "pick_id": "2647",
+      "publication_order": 10,
+      "is_free_selection": false,
+      "rarity": "epic",
+      "stake_units": 1.0,
+      "stake_units_display": "1u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1490,
+      "commitment_version": 2,
+      "state": "opened",
+      "outage": "2026-12-07-ledger-refused",
+      "commitment_hash": "2c939c5ac0ef1bc999f1e7dca7071c152df23eacce5a163240cac45bd232e378",
+      "commitment_nonce": "1781c3c6f84afb358e48ef5f18b20e65086e4271579760d8470b4fb136d22241",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-07T23:53:51.251024Z",
+      "kickoff": "2026-12-08T01:00:00Z",
+      "resolved_at": "2026-12-08T05:12:17.900521Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.515000",
+        "condition_id": "0x0761d44fbcd8f6b2411afaa4628eb5a9839d20646fcfbd2f5d110b6f330b1cdf",
+        "kickoff": "2026-12-08T01:00:00Z",
+        "pick_date": "2026-12-07",
+        "pick_id": "2647",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "William & Mary Tribe vs. Ole Miss Rebels",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2647",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-08T05:12:17.900521Z",
+          "parent_commit": "4932e6e255d4e7c9a7393cd5f87e7a66a9cc1b2e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50071014530"
+        }
+      ]
     }
   ]
 }
