@@ -38,16 +38,41 @@
       "season_label": "Season I",
       "season_number": 1628,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "f688ecd0f76faa820744fd9df9304a5e3074c08190459e4a62a12cadacc0bd1c",
+      "commitment_nonce": "1c39011b8e892481037c38181e6714d4d1aab51f28a48cfbc4b788b9b941ee33",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-18T14:30:06.207073Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2791",
       "first_observation": {
         "observed_at": "2026-12-18T14:30:23.670759Z",
         "parent_commit": "e0e48c5b0d8fa624bca0fb95c9308810fec08b5f",
         "run": "https://github.com/0xinsider/picks/actions/runs/50315903527"
-      }
+      },
+      "kickoff": "2026-12-18T16:00:00Z",
+      "resolved_at": "2026-12-18T21:42:44.991976Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.555000",
+        "condition_id": "0x018b24b436d393be026caa037baac715e2000000000000000000000000000000",
+        "kickoff": "2026-12-18T16:00:00Z",
+        "pick_date": "2026-12-18",
+        "pick_id": "2791",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "UConn",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "UConn vs. Florida Atlantic",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2791",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-18T21:42:44.991976Z",
+          "parent_commit": "f57722ab69b4125ce91c029478bc3845822dabcf",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50394416795"
+        }
+      ]
     },
     {
       "pick_rank": 3,
