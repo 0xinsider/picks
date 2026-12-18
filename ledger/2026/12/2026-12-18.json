@@ -111,16 +111,41 @@
       "season_label": "Season I",
       "season_number": 1630,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "8122bc090446540ed775fdef6b84190849a030cef84fc328b51075337b6b1a4f",
+      "commitment_nonce": "bae9c717afc7546798df4a76f011cded227188efdfe3839a25893cf69f26a7c9",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-18T18:33:37.514003Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2793",
       "first_observation": {
         "observed_at": "2026-12-18T18:33:50.665014Z",
         "parent_commit": "621ecc659f18e04c8adfde386cc4cf8c38aa0902",
         "run": "https://github.com/0xinsider/picks/actions/runs/50361762548"
-      }
+      },
+      "kickoff": "2026-12-18T19:45:00Z",
+      "resolved_at": "2026-12-18T22:00:01.997338Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.765000",
+        "condition_id": "0x02234a8b653354d8a98632afc977b3cbed000300000000000000000000000200",
+        "kickoff": "2026-12-18T19:45:00Z",
+        "pick_date": "2026-12-18",
+        "pick_id": "2793",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "US Lecce vs. FC Internazionale Milano",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2793",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-18T22:00:01.997338Z",
+          "parent_commit": "85ed8e3c6262309fe5ee92960d8ab35dd14e6cba",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50397201627"
+        }
+      ]
     }
   ]
 }
