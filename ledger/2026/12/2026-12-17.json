@@ -162,16 +162,41 @@
       "season_label": "Season I",
       "season_number": 1617,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "b0b9a99ab7c523fbffeffe201e021044c6abac94736b55bc68a5404142ae8b91",
+      "commitment_nonce": "c5e749fc0db82dfa421d6a7d0406d078a082df730c22ee2284b8795d057eec3f",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-17T22:30:06.376269Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2780",
       "first_observation": {
         "observed_at": "2026-12-17T22:30:17.559185Z",
         "parent_commit": "d8865e7cd90e28a07133d7db6dc158610c69018d",
         "run": "https://github.com/0xinsider/picks/actions/runs/50173386045"
-      }
+      },
+      "kickoff": "2026-12-18T00:00:00Z",
+      "resolved_at": "2026-12-18T02:52:38.773601Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.575000",
+        "condition_id": "0x01bf7df9c2ab2b34a116557ff74ab4b903000000000000000000000000000000",
+        "kickoff": "2026-12-18T00:00:00Z",
+        "pick_date": "2026-12-17",
+        "pick_id": "2780",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Bruins",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Blues vs. Bruins",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2780",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-18T02:52:38.773601Z",
+          "parent_commit": "e1bea7da709bfe12fab0063e58543ff80309928c",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50212793188"
+        }
+      ]
     },
     {
       "pick_rank": 5,
