@@ -505,16 +505,41 @@
       "season_label": "Season I",
       "season_number": 1624,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "5fabebc53d4bd218e33432b178fc80691c40e6f9e67cef2281b6f37f4e5e2736",
+      "commitment_nonce": "389354b6f3594a6b9ee0ef71390f2cf4512946f80e964f5f7e9587cec88be90f",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-18T00:00:03.292061Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2787",
       "first_observation": {
         "observed_at": "2026-12-18T00:00:24.442745Z",
         "parent_commit": "2a738d23e3b78a271d387b01e2cfda2f51a5777b",
         "run": "https://github.com/0xinsider/picks/actions/runs/50188246542"
-      }
+      },
+      "kickoff": "2026-12-18T01:15:00Z",
+      "resolved_at": "2026-12-18T04:46:08.922583Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.815000",
+        "condition_id": "0x01558270408a8adc34cadb8e10b2f059ea000000000000000000000000000000",
+        "kickoff": "2026-12-18T01:15:00Z",
+        "pick_date": "2026-12-17",
+        "pick_id": "2787",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "49ers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "49ers vs. Chargers",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2787",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-18T04:46:08.922583Z",
+          "parent_commit": "81bf2e5175d7854cc3bde4254babe3a6a8db6f24",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50227124439"
+        }
+      ]
     },
     {
       "pick_rank": 12,
@@ -553,16 +578,41 @@
       "season_label": "Season I",
       "season_number": 1626,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "4a136ca74a85c34c0bfc6c0c87ea858a5f7ac9fb2ad516a6d206b4526883af7c",
+      "commitment_nonce": "351e31f85b27d0a76915ec6ecb222041ffc348cf126b41449a33f64df7dfe986",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-18T01:10:30.708486Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2789",
       "first_observation": {
         "observed_at": "2026-12-18T01:10:43.317367Z",
         "parent_commit": "745768de7d4f900c230fa924b183a3a562d08ef5",
         "run": "https://github.com/0xinsider/picks/actions/runs/50198865870"
-      }
+      },
+      "kickoff": "2026-12-18T02:00:00Z",
+      "resolved_at": "2026-12-18T04:46:15.604040Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.485000",
+        "condition_id": "0x01f803af72e26fd6d905d6b597d1af1ed0000000000000000000000000000000",
+        "kickoff": "2026-12-18T02:00:00Z",
+        "pick_date": "2026-12-17",
+        "pick_id": "2789",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Hawks vs. Nuggets",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2789",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-18T04:46:15.604040Z",
+          "parent_commit": "81bf2e5175d7854cc3bde4254babe3a6a8db6f24",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50227124439"
+        }
+      ]
     }
   ]
 }
