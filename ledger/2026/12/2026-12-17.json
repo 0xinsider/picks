@@ -211,16 +211,41 @@
       "season_label": "Season I",
       "season_number": 1618,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "64002ccc68111f2985daaa00b05b935e391ebfc64da6235c0769b9368d31708c",
+      "commitment_nonce": "15a13425144b9bd68c96265af3be8479f720c09a3a681b5e6ce845fe3a3eca8f",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-17T22:30:06.397492Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2781",
       "first_observation": {
         "observed_at": "2026-12-17T22:30:17.559185Z",
         "parent_commit": "d8865e7cd90e28a07133d7db6dc158610c69018d",
         "run": "https://github.com/0xinsider/picks/actions/runs/50173386045"
-      }
+      },
+      "kickoff": "2026-12-18T00:00:00Z",
+      "resolved_at": "2026-12-18T03:12:32.832390Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.475000",
+        "condition_id": "0x01b13e66eb744f2549530c460f0db2eadb000000000000000000000000000000",
+        "kickoff": "2026-12-18T00:00:00Z",
+        "pick_date": "2026-12-17",
+        "pick_id": "2781",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Kings",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Kings vs. Penguins",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2781",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-18T03:12:32.832390Z",
+          "parent_commit": "bc3eb40ede4ec910748c81a1944f7f5d83a86740",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50215360197"
+        }
+      ]
     },
     {
       "pick_rank": 6,
