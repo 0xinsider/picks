@@ -358,16 +358,41 @@
       "season_label": "Season I",
       "season_number": 1619,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "8e785fcc77d3c63039480f7cb63fe306a86cf7da87e8271139d6cbab1dadb08f",
+      "commitment_nonce": "947ced2932870028516acec27337252835d04638ffb254948267020326abef98",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-17T23:01:13.726846Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2784",
       "first_observation": {
         "observed_at": "2026-12-17T23:01:40.346474Z",
         "parent_commit": "449519da771119529123371f07c5c059652029df",
         "run": "https://github.com/0xinsider/picks/actions/runs/50178820129"
-      }
+      },
+      "kickoff": "2026-12-18T00:30:00Z",
+      "resolved_at": "2026-12-18T03:26:41.619928Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.535000",
+        "condition_id": "0x01dcf4241857b261190a5cfbbe92ad895c000000000000000000000000000000",
+        "kickoff": "2026-12-18T00:30:00Z",
+        "pick_date": "2026-12-17",
+        "pick_id": "2784",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Maple Leafs vs. Devils",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2784",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-18T03:26:41.619928Z",
+          "parent_commit": "bb10cdc7b45cee9b5a76bf2ee7a0dc677a50d179",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50217199854"
+        }
+      ]
     },
     {
       "pick_rank": 9,
