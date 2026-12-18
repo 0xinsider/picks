@@ -407,16 +407,41 @@
       "season_label": "Season I",
       "season_number": 1622,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "94dea629b6865793f214a2aa3ccf47eec1b3acec665892930c0fff2199f763fe",
+      "commitment_nonce": "82cefc1ebc9b31fb8e42b3071e84d4dc0f8329b55131c1d36e43d0b380cddc5b",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-17T23:30:10.020629Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2785",
       "first_observation": {
         "observed_at": "2026-12-17T23:30:21.871058Z",
         "parent_commit": "e6110cdd42dc43db414280c67cd1b8480e4006ec",
         "run": "https://github.com/0xinsider/picks/actions/runs/50183595714"
-      }
+      },
+      "kickoff": "2026-12-18T01:00:00Z",
+      "resolved_at": "2026-12-18T04:06:06.731608Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.485000",
+        "condition_id": "0x0194eb711e08dcf0f4b527e0de8b37e85f000000000000000000000000000000",
+        "kickoff": "2026-12-18T01:00:00Z",
+        "pick_date": "2026-12-17",
+        "pick_id": "2785",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Stars",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Stars vs. Oilers",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2785",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-18T04:06:06.731608Z",
+          "parent_commit": "a36962a29057d5cd2a493e7ac18d62b863badb4e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50222094893"
+        }
+      ]
     },
     {
       "pick_rank": 10,
@@ -431,16 +456,41 @@
       "season_label": "Season I",
       "season_number": 1623,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "3aa79d8762ccb398ddcc4ad441c5081131759e9629618cbcaa76c43e4b9822df",
+      "commitment_nonce": "55409a7f98f7d9254c17bf26338850a3203061b0c78f7824913f5f12498cf886",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-17T23:30:10.050487Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2786",
       "first_observation": {
         "observed_at": "2026-12-17T23:30:21.871058Z",
         "parent_commit": "e6110cdd42dc43db414280c67cd1b8480e4006ec",
         "run": "https://github.com/0xinsider/picks/actions/runs/50183595714"
-      }
+      },
+      "kickoff": "2026-12-18T01:00:00Z",
+      "resolved_at": "2026-12-18T04:06:05.385748Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.585000",
+        "condition_id": "0x01a4983bd8b7988ded1aefdf6578943228000000000000000000000000000000",
+        "kickoff": "2026-12-18T01:00:00Z",
+        "pick_date": "2026-12-17",
+        "pick_id": "2786",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Stars vs. Oilers",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2786",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-18T04:06:05.385748Z",
+          "parent_commit": "a36962a29057d5cd2a493e7ac18d62b863badb4e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50222094893"
+        }
+      ]
     },
     {
       "pick_rank": 11,
