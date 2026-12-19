@@ -234,16 +234,41 @@
       "season_label": "Season I",
       "season_number": 1646,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "c12daa974cd8f9c9c47b5120432f494f1ca7f3ba8a4fabd6ebcc1665e936e8b5",
+      "commitment_nonce": "4a339f6883c7e65925921562a7df6a10f10e0bd89b774963847431ff6b6d3556",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-19T15:50:07.762533Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2809",
       "first_observation": {
         "observed_at": "2026-12-19T15:50:23.436347Z",
         "parent_commit": "535e0926282b1d3ef02337a3e4afd64b36e02d1a",
         "run": "https://github.com/0xinsider/picks/actions/runs/50507194428"
-      }
+      },
+      "kickoff": "2026-12-19T17:00:00Z",
+      "resolved_at": "2026-12-19T20:02:39.696420Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.625000",
+        "condition_id": "0x010180ccdb2c08a0cf263b39cae439ac0d000000000000000000000000000000",
+        "kickoff": "2026-12-19T17:00:00Z",
+        "pick_date": "2026-12-19",
+        "pick_id": "2809",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "New Jersey Devils",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Boston Bruins vs. New Jersey Devils",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2809",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-19T20:02:39.696420Z",
+          "parent_commit": "8b56564897f2d1e136d6eaed4624d18bcb7ac3bf",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50533307711"
+        }
+      ]
     },
     {
       "pick_rank": 7,
