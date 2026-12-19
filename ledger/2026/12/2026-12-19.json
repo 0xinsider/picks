@@ -63,16 +63,41 @@
       "season_label": "Season I",
       "season_number": 1642,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "926b7a78dbcfee57c3053e55997ec785a5e0d5f93237cf47c6f00a0acdc9b528",
+      "commitment_nonce": "80cd772291cf8eb06b2904be9e979a299b4dad4450560b0aaade0ebf253ec61d",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-19T12:45:07.547623Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2805",
       "first_observation": {
         "observed_at": "2026-12-19T12:45:22.621462Z",
         "parent_commit": "3a6f1eb7045b8ed63e80037c3bea75ac1d47d077",
         "run": "https://github.com/0xinsider/picks/actions/runs/50488984124"
-      }
+      },
+      "kickoff": "2026-12-19T14:00:00Z",
+      "resolved_at": "2026-12-19T16:15:50.650272Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.535000",
+        "condition_id": "0x0119666f5e776e0f190fd3dd6a1587f615000000000000000000000000000000",
+        "kickoff": "2026-12-19T14:00:00Z",
+        "pick_date": "2026-12-19",
+        "pick_id": "2805",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "US Sassuolo Calcio vs. Parma Calcio 1913",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2805",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-19T16:15:50.650272Z",
+          "parent_commit": "96df07c7bdecb86a75112721482929cfed990978",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50509862115"
+        }
+      ]
     },
     {
       "pick_rank": 3,
