@@ -210,16 +210,41 @@
       "season_label": "Season I",
       "season_number": 1645,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "a1643fa557ae1ef39dd985a47b6777fac5084cbaf2cf8694e8da59bf11b4643f",
+      "commitment_nonce": "54899fbfcf341d7d03d0aaa281bc97dee87656474141e0189f2db2e89e6cf7b9",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-19T15:30:08.340850Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2808",
       "first_observation": {
         "observed_at": "2026-12-19T15:30:25.918492Z",
         "parent_commit": "52f6b87870a4c01cc6838aa322c8397c3faa58c4",
         "run": "https://github.com/0xinsider/picks/actions/runs/50505149853"
-      }
+      },
+      "kickoff": "2026-12-19T17:00:00Z",
+      "resolved_at": "2026-12-19T22:47:56.797101Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.535000",
+        "condition_id": "0x01fed8428ee7c6402799b932f63302422c000000000000000000000000000000",
+        "kickoff": "2026-12-19T17:00:00Z",
+        "pick_date": "2026-12-19",
+        "pick_id": "2808",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Iowa vs. Tennessee",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2808",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-19T22:47:56.797101Z",
+          "parent_commit": "e3b7f51f30a8cb67633131c0aa560ca59af9a317",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50549868290"
+        }
+      ]
     },
     {
       "pick_rank": 6,
