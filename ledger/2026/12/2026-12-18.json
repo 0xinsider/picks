@@ -283,16 +283,41 @@
       "season_label": "Season I",
       "season_number": 1633,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "6b7e4caa7de5892674b7a080d14bd0fc9ab0e4b33bc61bfe1c9ebef4cb1b207b",
+      "commitment_nonce": "fb19380ebe83db72e415453afc92bff9b06faf7fd0d71159fa94fe480265d137",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-18T23:31:01.148429Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2796",
       "first_observation": {
         "observed_at": "2026-12-18T23:31:25.308435Z",
         "parent_commit": "c9eda2ac2bcd6cb34e3f7a80a3153e06e6169475",
         "run": "https://github.com/0xinsider/picks/actions/runs/50410871685"
-      }
+      },
+      "kickoff": "2026-12-19T00:00:00Z",
+      "resolved_at": "2026-12-19T03:13:55.129377Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.405000",
+        "condition_id": "0x01fe3587fb25972bb3305134b88b635f26000000000000000000000000000000",
+        "kickoff": "2026-12-19T00:00:00Z",
+        "pick_date": "2026-12-18",
+        "pick_id": "2796",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Raptors",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Warriors vs. Raptors",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2796",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-19T03:13:55.129377Z",
+          "parent_commit": "5205747f26acfdd218b53900f97a5a8559a5889f",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50436330720"
+        }
+      ]
     },
     {
       "pick_rank": 8,
