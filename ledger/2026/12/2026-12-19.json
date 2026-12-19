@@ -332,16 +332,41 @@
       "season_label": "Season I",
       "season_number": 1648,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "21f1d92fb473441877049269f120378ce3029259b87c0b52412c318f351caca6",
+      "commitment_nonce": "7fee1f2cc90a57a9b4505f8c243fa3d4fee9d05657839bae8c732e8d40328c03",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-19T18:30:20.215433Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2811",
       "first_observation": {
         "observed_at": "2026-12-19T18:30:36.903514Z",
         "parent_commit": "420dcb216d59e359b78006f2325aed077801cba0",
         "run": "https://github.com/0xinsider/picks/actions/runs/50523884281"
-      }
+      },
+      "kickoff": "2026-12-19T19:45:00Z",
+      "resolved_at": "2026-12-19T21:59:44.157336Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.455000",
+        "condition_id": "0x02536cc93c0a469d51ae434c4f4b2082f8000300000000000000000000000000",
+        "kickoff": "2026-12-19T19:45:00Z",
+        "pick_date": "2026-12-19",
+        "pick_id": "2811",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "AS Roma vs. Juventus FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2811",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-19T21:59:44.157336Z",
+          "parent_commit": "f6d8ba45d8e7d60cee441b08736ce75f7eb802af",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50545014831"
+        }
+      ]
     },
     {
       "pick_rank": 9,
