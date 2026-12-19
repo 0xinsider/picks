@@ -87,16 +87,41 @@
       "season_label": "Season I",
       "season_number": 1629,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "9e856ffbc17b6c28b4f60edc6d100aedde919c34e1c187e67a9f96025ecd4f64",
+      "commitment_nonce": "adea234ee3bcea13cc34a3856bafb380eaedce6120ddb06dde21a5f0b384fa25",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-18T18:00:10.191967Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2792",
       "first_observation": {
         "observed_at": "2026-12-18T18:00:35.456458Z",
         "parent_commit": "12b807728bc1c776a35c33609d29f62271e21177",
         "run": "https://github.com/0xinsider/picks/actions/runs/50355564215"
-      }
+      },
+      "kickoff": "2026-12-18T19:30:00Z",
+      "resolved_at": "2026-12-19T01:10:46.729898Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.535000",
+        "condition_id": "0x016115a7f1fbac854fb072b12979b1374d000000000000000000000000000000",
+        "kickoff": "2026-12-18T19:30:00Z",
+        "pick_date": "2026-12-18",
+        "pick_id": "2792",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Cincinnati",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Cincinnati vs. Alabama",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2792",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-19T01:10:46.729898Z",
+          "parent_commit": "d93706c96f9d2e789a0ce4c48a165b2a3cfcfbdc",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50423418466"
+        }
+      ]
     },
     {
       "pick_rank": 4,
