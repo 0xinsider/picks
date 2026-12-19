@@ -185,16 +185,41 @@
       "season_label": "Season I",
       "season_number": 1631,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "ca29610b325e0a7a21cb78f3bea963f8ef296224056c19fc189204c84cc288f2",
+      "commitment_nonce": "4502c5f3dd9e16c0d31bb9097d960965737c786f20e9567066c4060f51dc23d2",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-18T22:30:06.865667Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2794",
       "first_observation": {
         "observed_at": "2026-12-18T22:30:24.057389Z",
         "parent_commit": "4b383bbb3604caf5b87c25343ccca47877981d66",
         "run": "https://github.com/0xinsider/picks/actions/runs/50402011690"
-      }
+      },
+      "kickoff": "2026-12-19T00:00:00Z",
+      "resolved_at": "2026-12-19T02:29:38.627418Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.535000",
+        "condition_id": "0x01c7d0718a5e03e3dcef57a1de76ed836e000000000000000000000000000000",
+        "kickoff": "2026-12-19T00:00:00Z",
+        "pick_date": "2026-12-18",
+        "pick_id": "2794",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Kraken vs. Penguins",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2794",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-19T02:29:38.627418Z",
+          "parent_commit": "58fbf969ac8ecc9aa8fa029be63f6f116b91d451",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50431921443"
+        }
+      ]
     },
     {
       "pick_rank": 6,
