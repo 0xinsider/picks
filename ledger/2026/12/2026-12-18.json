@@ -502,16 +502,41 @@
       "season_label": "Season I",
       "season_number": 1639,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "a751ab515b8f4edb63eec74a6bd109c15bc6f5110d8caaf5024503bba4c4c287",
+      "commitment_nonce": "0cec1447cc37e05113a66c2528cb5cc090770628cd1701b041ca0df5676dd23a",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-19T00:34:12.418356Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2802",
       "first_observation": {
         "observed_at": "2026-12-19T00:34:45.004883Z",
         "parent_commit": "782e2413bd03816b8278c281a8db9c528ade6cac",
         "run": "https://github.com/0xinsider/picks/actions/runs/50419006699"
-      }
+      },
+      "kickoff": "2026-12-19T01:00:00Z",
+      "resolved_at": "2026-12-19T03:46:44.589128Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x01aae2665a87a892b6b445dcab1743e026000000000000000000000000000000",
+        "kickoff": "2026-12-19T01:00:00Z",
+        "pick_date": "2026-12-18",
+        "pick_id": "2802",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Grizzlies",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Rockets vs. Grizzlies",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2802",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-19T03:46:44.589128Z",
+          "parent_commit": "b0810998302602f8e23ab50761c255f4f2a20b10",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50439523112"
+        }
+      ]
     },
     {
       "pick_rank": 14,
