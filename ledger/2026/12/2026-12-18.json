@@ -332,16 +332,41 @@
       "season_label": "Season I",
       "season_number": 1634,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "260a6090922e6f690c6895c8db0f96f300ab10c8fa5e922a9d80bd6402dceb34",
+      "commitment_nonce": "da91d867ca0f356b1841d891e223affa6f77603bb0734a17b58efadc738578e9",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-18T23:31:01.159988Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2797",
       "first_observation": {
         "observed_at": "2026-12-18T23:31:25.308435Z",
         "parent_commit": "c9eda2ac2bcd6cb34e3f7a80a3153e06e6169475",
         "run": "https://github.com/0xinsider/picks/actions/runs/50410871685"
-      }
+      },
+      "kickoff": "2026-12-19T00:30:00Z",
+      "resolved_at": "2026-12-19T03:23:54.225605Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x01818a368300f66a7bd3be27bfa98fceaf000000000000000000000000000000",
+        "kickoff": "2026-12-19T00:30:00Z",
+        "pick_date": "2026-12-18",
+        "pick_id": "2797",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Pistons",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Cavaliers vs. Pistons",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2797",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-19T03:23:54.225605Z",
+          "parent_commit": "d89545255e6210f8bd84b9b03828d968260b068c",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50437334526"
+        }
+      ]
     },
     {
       "pick_rank": 9,
