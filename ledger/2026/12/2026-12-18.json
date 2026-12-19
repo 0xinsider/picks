@@ -234,16 +234,41 @@
       "season_label": "Season I",
       "season_number": 1632,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "502829e360e6fab7eb9958f7367fab859e39b43d4eeb820674cc157815381d54",
+      "commitment_nonce": "089afa7ec2db65eb8b69e70d147c8ee1272a68cc98432bafaf7f150f889e5109",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-18T22:55:14.595222Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2795",
       "first_observation": {
         "observed_at": "2026-12-18T22:55:31.359773Z",
         "parent_commit": "1b7d7dbc2b641699a2651807ec8fa170bfc57bc5",
         "run": "https://github.com/0xinsider/picks/actions/runs/50405772681"
-      }
+      },
+      "kickoff": "2026-12-19T00:00:00Z",
+      "resolved_at": "2026-12-19T03:04:38.920092Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.465000",
+        "condition_id": "0x014840ef8a8484d862140be705a93676f8000000000000000000000000000000",
+        "kickoff": "2026-12-19T00:00:00Z",
+        "pick_date": "2026-12-18",
+        "pick_id": "2795",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Rangers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Predators vs. Rangers",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2795",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-19T03:04:38.920092Z",
+          "parent_commit": "8bb6612269462fbd75064c1f14f6c35ebeabfc90",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50435397919"
+        }
+      ]
     },
     {
       "pick_rank": 7,
