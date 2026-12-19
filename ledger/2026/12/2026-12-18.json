@@ -430,16 +430,41 @@
       "season_label": "Season I",
       "season_number": 1636,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "a51d8392ed3b46d29a1bb4a927f62926416651bda0da72d157ddc7f6fae15164",
+      "commitment_nonce": "76e0e25200051386bb22d730685d78f812814fd5c2896dd2c294d59f8a21017f",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-19T00:05:36.430136Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2799",
       "first_observation": {
         "observed_at": "2026-12-19T00:05:54.927049Z",
         "parent_commit": "cef5e2bd76236e658f74e83f1bf163be38236707",
         "run": "https://github.com/0xinsider/picks/actions/runs/50415388965"
-      }
+      },
+      "kickoff": "2026-12-19T01:00:00Z",
+      "resolved_at": "2026-12-19T03:49:23.532202Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.515000",
+        "condition_id": "0x0168870705b279f08970e545214e2aeaff000000000000000000000000000000",
+        "kickoff": "2026-12-19T01:00:00Z",
+        "pick_date": "2026-12-18",
+        "pick_id": "2799",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Suns",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Suns vs. Bucks",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2799",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-19T03:49:23.532202Z",
+          "parent_commit": "ea119b0ac9df85b2100a7b9e4c57ab367185862f",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50439765754"
+        }
+      ]
     },
     {
       "pick_rank": 11,
