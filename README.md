@@ -56,7 +56,7 @@ Record through 2026-12-19.
 | Profit at $1,000 per pick, before fees | +25,393.18 USD (+25.39u) on 1,712,500 staked |
 | ROI before fees | +1.5% |
 | Withdrawn by the site, left out of the record | 4 |
-| Sealed, not yet settled | 2 |
+| Sealed, not yet settled | 3 |
 | Git-dated before kickoff | 1245 |
 | No pre-game proof (pre-commitment) | 250 |
 | No pre-game proof (mirror outage) | 145 |
