@@ -528,16 +528,41 @@
       "season_label": "Season I",
       "season_number": 1638,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "d0d80650a1c0ae71255d2b015ef32ea9e8368477609c6fa5ecd100e8bd1618d7",
+      "commitment_nonce": "62b130338db0032d58dcb0655b10aad1cdc97589f1c37f295365544daca2e793",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-19T00:14:23.202397Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2801",
       "first_observation": {
         "observed_at": "2026-12-19T00:14:39.655625Z",
         "parent_commit": "68da0b0aed60271e08a203e7402d0277af812b95",
         "run": "https://github.com/0xinsider/picks/actions/runs/50416512016"
-      }
+      },
+      "kickoff": "2026-12-19T01:00:00Z",
+      "resolved_at": "2026-12-19T03:54:14.878022Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.555000",
+        "condition_id": "0x01c5d364cf325ffb05081d383fd76faa8f000000000000000000000000000000",
+        "kickoff": "2026-12-19T01:00:00Z",
+        "pick_date": "2026-12-18",
+        "pick_id": "2801",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Lakers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Lakers vs. Timberwolves",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2801",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-19T03:54:14.878022Z",
+          "parent_commit": "61ab7ff3b9afdd8462bdf3a329f1baf8cdaa48a0",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50440213643"
+        }
+      ]
     },
     {
       "pick_rank": 13,
