@@ -626,16 +626,41 @@
       "season_label": "Season I",
       "season_number": 1640,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "c873906dd9e7193fd3d06e767b653c5b2a7eb06214cdfeb69a663b75706873ba",
+      "commitment_nonce": "f919eb9b53b194e22de2988c2b3f248281d1559dc4ecac784539ed679ba4ead3",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-19T01:00:05.739313Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2803",
       "first_observation": {
         "observed_at": "2026-12-19T01:00:25.925886Z",
         "parent_commit": "d8131fc07c940668fe6f721e0fd926a6b4d03436",
         "run": "https://github.com/0xinsider/picks/actions/runs/50422125134"
-      }
+      },
+      "kickoff": "2026-12-19T02:00:00Z",
+      "resolved_at": "2026-12-19T05:22:29.764568Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.465000",
+        "condition_id": "0x015aba7690979f6c8616d76ddb022c006b000000000000000000000000000000",
+        "kickoff": "2026-12-19T02:00:00Z",
+        "pick_date": "2026-12-18",
+        "pick_id": "2803",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Avalanche",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Hurricanes vs. Avalanche",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2803",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-19T05:22:29.764568Z",
+          "parent_commit": "9168ded9a7ef00d8c7cea24b5ec99f402dd780f1",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50448477609"
+        }
+      ]
     }
   ]
 }
