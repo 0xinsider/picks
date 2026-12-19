@@ -161,16 +161,41 @@
       "season_label": "Season I",
       "season_number": 1644,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "eba3ff6e86fd7e2e9722a11f394611d95df8f7a8ce44f402f50736500ae17450",
+      "commitment_nonce": "b8640030f8ac66e2871a0f54bb67cb9ea57722f31d528e09e093b8f0dac8cfa9",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-19T14:35:26.469932Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2807",
       "first_observation": {
         "observed_at": "2026-12-19T14:35:42.890989Z",
         "parent_commit": "3f3a13de0ef82f87689c66a80c3d665a983eb8dd",
         "run": "https://github.com/0xinsider/picks/actions/runs/50499681701"
-      }
+      },
+      "kickoff": "2026-12-19T15:00:00Z",
+      "resolved_at": "2026-12-19T17:38:28.984147Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.605000",
+        "condition_id": "0x0132acc684257d2a146d466d35a468e65e000000000000000000000000000000",
+        "kickoff": "2026-12-19T15:00:00Z",
+        "pick_date": "2026-12-19",
+        "pick_id": "2807",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Hull City AFC",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Manchester City FC vs. Hull City AFC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2807",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-19T17:38:28.984147Z",
+          "parent_commit": "ec3cdefebb2e5516eb2a68d39f029f16ea6efef6",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50518454040"
+        }
+      ]
     },
     {
       "pick_rank": 5,
