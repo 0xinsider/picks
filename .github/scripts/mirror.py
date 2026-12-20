@@ -1356,6 +1356,7 @@ def tally() -> dict:
     wins = losses = voids = withdrawn = 0
     profit = Decimal(0)
     staked = Decimal(0)
+    has_tiered_stakes = False
     proven_wins = proven_losses = proven_withdrawn = 0
     proven_profit = Decimal(0)
     proven_staked = Decimal(0)
@@ -1383,6 +1384,7 @@ def tally() -> dict:
                 "withdrawn": 0,
                 "profit": Decimal(0),
                 "staked": Decimal(0),
+                "tiered_stakes": False,
                 "through": None,
             }
         return season_stats[season_num]
@@ -1446,6 +1448,11 @@ def tally() -> dict:
                 staked += pick_stake
                 s_acc["profit"] += value - pick_stake
                 s_acc["staked"] += pick_stake
+                if pick_stake != verify.STAKE_USD or verify.tiered_stakes_active(
+                    pick_date, pick.get("sealed_at")
+                ):
+                    has_tiered_stakes = True
+                    s_acc["tiered_stakes"] = True
                 if proven:
                     proven_profit += value - pick_stake
                     proven_staked += pick_stake
@@ -1457,6 +1464,7 @@ def tally() -> dict:
         sa = season_stats[s_num]
         s_dec = sa["wins"] + sa["losses"]
         sp_dec = sa["proven_wins"] + sa["proven_losses"]
+        season_tiered = sa["tiered_stakes"] or s_num >= 2
         seasons_list.append(
             {
                 "season": sa["season"],
@@ -1492,7 +1500,7 @@ def tally() -> dict:
                 "decided": s_dec,
                 "withdrawn": sa["withdrawn"],
                 "hit_rate": f"{sa['wins'] / s_dec * 100:.1f}" if s_dec else None,
-                "stake_basis": "flat_1u" if s_num == 1 else "tier_units_1_3.5_10",
+                "stake_basis": "tier_units_1_1.5_3.5_10" if season_tiered else "flat_1u",
                 "units": f"{sa['profit'] / verify.STAKE_USD:.2f}" if sa["staked"] else None,
                 "profit_usd": f"{sa['profit']:.2f}" if sa["staked"] else None,
                 "staked": f"{sa['staked']:.0f}" if sa["staked"] else None,
@@ -1502,6 +1510,7 @@ def tally() -> dict:
         )
 
     decided = wins + losses
+    any_tiered = has_tiered_stakes or any(s["stake_basis"] != "flat_1u" for s in seasons_list)
     return {
         "opened": opened,
         "sealed": sealed,
@@ -1534,9 +1543,11 @@ def tally() -> dict:
         # count above and every money figure below, as on the site.
         "withdrawn": withdrawn,
         "hit_rate": f"{wins / decided * 100:.1f}" if decided else None,
-        # Value of one unit (`1u`), in USD: $1,000 (Season I flat 1u per pick;
-        # Season II+ 1u Epic / 3.5u Legendary / 10u Mythic).
+        # Value of one unit (`1u`), in USD: $1,000 (1u Sharp / 1.5u Epic /
+        # 3.5u Legendary / 10u Mythic on Rarer Picks since 2026-12-13T00:02:07Z;
+        # earlier Season I picks flat 1u).
         "stake_usd": f"{verify.STAKE_USD:.0f}",
+        "stake_basis": "tier_units_1_1.5_3.5_10" if any_tiered else "flat_1u",
         "units": f"{profit / verify.STAKE_USD:.2f}" if staked else None,
         "profit_usd": f"{profit:.2f}" if staked else None,
         "staked": f"{staked:.0f}" if staked else None,
@@ -1591,14 +1602,24 @@ def replace_span(text: str, begin: str, end: str, body: str) -> str:
     return text[: start + len(begin)] + body + text[stop:]
 
 
+def uses_tiered_stakes(stats: dict) -> bool:
+    """Whether any valued settled pick in the record uses tiered unit stakes."""
+    if stats.get("stake_basis") not in (None, "flat_1u"):
+        return True
+    return any(
+        s.get("stake_basis") not in (None, "flat_1u") or s.get("season", 1) >= 2
+        for s in stats.get("seasons", [])
+    )
+
+
 def render_record(stats: dict) -> str:
     if stats["opened"] == 0 and stats["sealed"] == 0:
         return "\nNothing is mirrored yet. This table fills in with the first sealed pick.\n\n"
 
-    has_season_ii = any(s["season"] >= 2 for s in stats.get("seasons", []))
+    tiered = uses_tiered_stakes(stats)
     profit_label = (
         f"Profit at ${verify.STAKE_USD:,.0f} per unit, before fees"
-        if has_season_ii
+        if tiered
         else f"Profit at ${verify.STAKE_USD:,.0f} per pick, before fees"
     )
     rows = [
@@ -1654,9 +1675,11 @@ def render_record(stats: dict) -> str:
                 f"{s_hr} | {s_units} | {s_prof} | {s_roi} |"
             )
     stake_sentence = (
-        "Profit and ROI count $1,000 per unit (flat 1u in Season I 2026; 1u Epic, 3.5u Legendary, and 10u Mythic from Season II 2027) at the frozen price on each win and loss, before fees."
-        if has_season_ii
-        else "Profit and ROI count a flat $1,000 stake (1u) at the frozen price on each win and loss, before fees."
+        f"Profit and ROI count ${verify.STAKE_USD:,.0f} per unit "
+        "(1u Sharp, 1.5u Epic, 3.5u Legendary, 10u Mythic on Rarer Picks since Dec 13, 2026 UTC; "
+        "earlier Season I picks flat 1u) at the frozen price on each win and loss, before fees."
+        if tiered
+        else f"Profit and ROI count a flat ${verify.STAKE_USD:,.0f} stake (1u) at the frozen price on each win and loss, before fees."
     )
     lines += [
         "",
@@ -1676,8 +1699,8 @@ def render_record(stats: dict) -> str:
 # chart
 # --------------------------------------------------------------------------
 #
-# record.svg is the first thing README.md shows: the cumulative return of the
-# flat stake (verify.STAKE_USD) on every staked pick (verify.in_money), in the order the picks
+# record.svg is the first thing README.md shows: the cumulative return of each
+# staked pick (verify.pick_stake_usd, $1,000 per unit; verify.in_money), in the order the picks
 # were made. It is generated from ledger/ by the same regenerate pass that
 # writes index.json and the README table, so verify.yml's drift check covers
 # it too: a chart that disagrees with the ledger fails the repository the same
@@ -1722,7 +1745,7 @@ def cumulative_series(picks: list[dict]) -> list[tuple[float, Decimal, bool]]:
     x is the pick's date as an ordinal day plus the pick's share of that day,
     so a day with six picks reads as six steps across the day rather than a
     vertical spike. The money arithmetic is verify.stake_return at
-    verify.STAKE_USD, the same function the record table and the RECORD check
+    verify.pick_stake_usd ($1,000 per unit), the same function the record table and the RECORD check
     use.
     """
     decided = []
@@ -1781,8 +1804,7 @@ def render_chart(stats: dict, picks: list[dict]) -> str:
     )
     out = [head]
     points = cumulative_series(picks)
-    has_season_ii = any(s["season"] >= 2 for s in stats.get("seasons", []))
-    basis_phrase = "per unit" if has_season_ii else "per pick"
+    basis_phrase = "per unit" if uses_tiered_stakes(stats) else "per pick"
     title = f"Profit at ${verify.STAKE_USD:,.0f} {basis_phrase}, before fees"
     if not points:
         out.append(f"<title id=\"title\">{esc(title)}</title>\n")
@@ -1926,8 +1948,7 @@ def render_chart_embed(stats: dict) -> str:
     if stats["opened"] == 0:
         alt = "Cumulative return chart. No settled pick yet."
     else:
-        has_season_ii = any(s["season"] >= 2 for s in stats.get("seasons", []))
-        basis_phrase = "per unit" if has_season_ii else "per pick"
+        basis_phrase = "per unit" if uses_tiered_stakes(stats) else "per pick"
         alt = (
             f"Cumulative profit before fees at {verify.STAKE_USD:,.0f} USD {basis_phrase} through {long_date(stats['through'])}: "
             f"{Decimal(stats['profit_usd']):+,.2f} USD on {Decimal(stats['staked']):,.0f} USD staked. "

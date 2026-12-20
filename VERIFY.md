@@ -40,14 +40,16 @@ October 29, 2026 (earlier picks could publish up to 19 hours ahead), and never
 less than 30 minutes. The pick goes live on the site. The backed
 side of it -- which market, which outcome, at what price -- is public without
 an account for the designated daily free selection (`is_free_selection: true`,
-always `epic` at `1u`), behind Pro for the next four in publication
+always `sharp` at `1u`), behind Pro for the next four in publication
 order, and behind Max for the rest. Unauthorized unresolved game identity stays hidden.
 Each entry also carries its card tier (`rarity`), unit stake (`stake_units`),
 and season identity (`season`, `season_year`, `season_label`, `season_number`)
-outside `payload` so canonical proof bytes never move; in Season II (from
-January 1, 2027), `seal.yml` records `rarity`, `stake_units` (`1`, `3.5`, or
-`10`), and `season` in the pre-game commit before kickoff, and `verify.py`
-checks across git history that none of them changed at or after settlement. In the same pass the backend
+outside `payload` so canonical proof bytes never move; since live Rarer Picks
+tier staking launched (`2026-12-13T00:02:07Z`) and across Season II (from
+January 1, 2027), `seal.yml` records `rarity`, `stake_units` (`1`, `1.5`,
+`3.5`, or `10`), and `season` in the pre-game commit before kickoff, and
+`verify.py` checks across git history that none of them changed at or after
+settlement. In the same pass the backend
 computes
 
 ```
@@ -293,9 +295,12 @@ anything that would rather not walk the tree. Its `record` object carries the
 counts (`opened`, `sealed`, `pre_commitment`, `outage`, `late_unproven`, `proven`, `wins`,
 `losses`, `voids`, `decided`, `withdrawn`), `hit_rate` and `roi` as percentage strings, and
 the money
-figures: `stake_usd`, the flat stake every win and loss is counted at
-(`"1000"`); `profit_usd`, the signed P&L at that stake; and `staked`, the
-total stake. A win returns `stake_usd / backed_price` and a loss returns 0. A
+figures: `stake_usd`, the base unit size in USD (`"1000"`); `stake_basis`
+(`"flat_1u"` or `"tier_units_1_1.5_3.5_10"`); `units` and `profit_usd`, the
+signed P&L; and `staked`, the total dollar stake (`stake_usd * stake_units`
+per valued settled pick: flat `1u` before `2026-12-13T00:02:07Z`, and `1u`
+Sharp, `1.5u` Epic, `3.5u` Legendary, or `10u` Mythic since). A win returns
+`(stake_usd * stake_units) / backed_price` and a loss returns 0. A
 void, a game that ended with no winner, is neither a win nor a loss: it counts
 in `voids` and enters no money figure, as on the site since
 0xinsider/0xinsider#26178. A withdrawn pick is left out of the record
@@ -309,7 +314,7 @@ subscriber profit; fees are excluded. `profit_usd` was named `profit_per_100` un
 2026, when the stake moved from $100 to $1,000; every pick, including those published before
 that date, is recomputed at the current stake, and `stake_usd` says which one.
 `record.svg` is the chart at the top of the README, the cumulative return of
-$1,000 on every staked pick. Both are generated from `ledger/` and prove
+each staked pick at $1,000 per unit. Both are generated from `ledger/` and prove
 nothing on their own; `verify.yml` regenerates them and fails on any diff, so
 neither can drift from the data.
 
@@ -453,7 +458,7 @@ Each one still carries `payload`: the market (`condition_id`), the side
 same eight fields a sealed pick opens with. Nothing was hashed over them, so
 they prove nothing about when the pick was made. They do let you check the
 outcome against the market's own resolution on Polymarket, and they are what
-the $1,000-per-pick figures are computed from. `payload.kickoff` is `null` for
+the $1,000-per-unit figures are computed from. `payload.kickoff` is `null` for
 a pick published before kickoffs were recorded.
 
 The same marking covers a pick the backend did seal but whose game started
