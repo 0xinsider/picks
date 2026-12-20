@@ -504,16 +504,41 @@
       "season_label": "Season I",
       "season_number": 1651,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "5fc7dd606a10dce22b28733b3dace7e7528df84e68a9659586d8187ea43adc40",
+      "commitment_nonce": "13e0104b12e69b090d94db337e0ae85eb0818744cac5b8817091856579b11d97",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-19T23:00:28.256284Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2814",
       "first_observation": {
         "observed_at": "2026-12-19T23:00:47.182800Z",
         "parent_commit": "e66c79b992704f405e0f53306d7881170a697b83",
         "run": "https://github.com/0xinsider/picks/actions/runs/50551050801"
-      }
+      },
+      "kickoff": "2026-12-20T00:30:00Z",
+      "resolved_at": "2026-12-20T07:15:44.881907Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.735000",
+        "condition_id": "0x019234eda71b24718c0eab93f45fdbfae7000000000000000000000000000000",
+        "kickoff": "2026-12-20T00:30:00Z",
+        "pick_date": "2026-12-19",
+        "pick_id": "2814",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Miami (FL)",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Texas Tech vs. Miami (FL)",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2814",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-20T07:15:44.881907Z",
+          "parent_commit": "860fb52110fdb21320c7fd382ecc50ed102bd61d",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50595436402"
+        }
+      ]
     },
     {
       "pick_rank": 12,
