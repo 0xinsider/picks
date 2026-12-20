@@ -159,16 +159,41 @@
       "season_label": "Season I",
       "season_number": 1662,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "9856da9567b85e480a7e288ec0b24af6673b645040e75fdbbfbba85dbdacc985",
+      "commitment_nonce": "c9c1023a2d7f2cf742fc93bfded04b3d0128f90725624a23f4a74fe6ca35ef50",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-20T17:03:10.627958Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2825",
       "first_observation": {
         "observed_at": "2026-12-20T17:03:36.869560Z",
         "parent_commit": "01dc914da67fa99de8d7ccf1b5ec3bc6a557a9bb",
         "run": "https://github.com/0xinsider/picks/actions/runs/50654101940"
-      }
+      },
+      "kickoff": "2026-12-20T18:15:00Z",
+      "resolved_at": "2026-12-20T20:47:03.281987Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.595000",
+        "condition_id": "0x023f879738bdb7ebae2978ad1f9661f47c000300000000000000000000000200",
+        "kickoff": "2026-12-20T18:15:00Z",
+        "pick_date": "2026-12-20",
+        "pick_id": "2825",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "KVC Westerlo vs. KAA Gent",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2825",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-20T20:47:03.281987Z",
+          "parent_commit": "6ebc228a4f8db6358d7ccab574d0e4f00285d8c0",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50677915420"
+        }
+      ]
     },
     {
       "pick_rank": 7,
