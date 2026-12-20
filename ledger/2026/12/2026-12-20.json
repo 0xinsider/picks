@@ -112,16 +112,41 @@
       "season_label": "Season I",
       "season_number": 1659,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "d19cee7d7087b64c37ff0c96f88990e41310068df760f9df2e2eb75ec88b156b",
+      "commitment_nonce": "6bce726ec323e4d580c4f1e5010d9fc326fba055ac95d05df97afdf6fa6a2d7e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-20T16:48:19.665753Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2822",
       "first_observation": {
         "observed_at": "2026-12-20T16:48:37.647772Z",
         "parent_commit": "3b5150cb5cfe653a81f0bc90475d334feb4b497a",
         "run": "https://github.com/0xinsider/picks/actions/runs/50652535950"
-      }
+      },
+      "kickoff": "2026-12-20T18:00:00Z",
+      "resolved_at": "2026-12-20T21:11:35.992409Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.495000",
+        "condition_id": "0x01378c3e3f548681ad85c2e08c8eb57566000000000000000000000000000000",
+        "kickoff": "2026-12-20T18:00:00Z",
+        "pick_date": "2026-12-20",
+        "pick_id": "2822",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Packers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Dolphins vs. Packers",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2822",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-20T21:11:35.992409Z",
+          "parent_commit": "21210790cd94935417425965309b5fe0b0d98cd4",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50680516925"
+        }
+      ]
     },
     {
       "pick_rank": 4,
