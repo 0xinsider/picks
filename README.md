@@ -1,5 +1,5 @@
 <!-- CHART:BEGIN -->
-<a href="https://0xinsider.com/pick-of-the-day"><img src="record.svg" alt="Cumulative profit before fees at 1,000 USD per pick through Dec 19, 2026: +30,983.23 USD on 1,731,500 USD staked. 1643 decided picks, 906W 737L 12V, 55.1% hit rate, +1.8% ROI." width="100%"></a>
+<a href="https://0xinsider.com/pick-of-the-day"><img src="record.svg" alt="Cumulative profit before fees at 1,000 USD per unit through Dec 19, 2026: +30,983.23 USD on 1,731,500 USD staked. 1643 decided picks, 906W 737L 12V, 55.1% hit rate, +1.8% ROI." width="100%"></a>
 <!-- CHART:END -->
 
 # 0xinsider picks
@@ -53,7 +53,7 @@ Record through 2026-12-19.
 | Decided picks | 1643 |
 | Record | 906W 737L 12V |
 | Hit rate | 55.1% |
-| Profit at $1,000 per pick, before fees | +30,983.23 USD (+30.98u) on 1,731,500 staked |
+| Profit at $1,000 per unit, before fees | +30,983.23 USD (+30.98u) on 1,731,500 staked |
 | ROI before fees | +1.8% |
 | Withdrawn by the site, left out of the record | 4 |
 | Sealed, not yet settled | 1 |
@@ -71,27 +71,30 @@ Record through 2026-12-19.
 Recomputed from `ledger/` by `.github/scripts/mirror.py`, not typed in.
 A pick the site withdrew is left out of the record and the money, as on the site;
 it stays in `ledger/` and is verified like any other.
-Profit and ROI count a flat $1,000 stake (1u) at the frozen price on each win and loss, before fees.
+Profit and ROI count $1,000 per unit (1u Sharp, 1.5u Epic, 3.5u Legendary, 10u Mythic on Rarer Picks since Dec 13, 2026 UTC; earlier Season I picks flat 1u) at the frozen price on each win and loss, before fees.
 A void is left out of the money.
 These figures do not establish fills, actual wagers, or subscriber profit.
 `python3 verify.py` (or `python3 verify.py --season 1` / `--season 2`) checks the same data and public git history.
 <!-- RECORD:END -->
 
 One pick each day is free without an account (`is_free_selection: true`, always
-`epic` at `1u`). Pro opens 5 daily picks in total, including the free pick. Max
+`sharp` at `1u`). Pro opens 5 daily picks in total, including the free pick. Max
 opens every available pick, up to 25 a day. Resolved picks are public.
 
 All seasons stay in this repository (`ledger/2026/...`, `ledger/2027/...`, and
 so on) and can be verified together (`python3 verify.py`) or season by season
 (`python3 verify.py --season 1`, `python3 verify.py --season 2`). One unit (`1u`)
-is $1,000:
-- **Season I (2026, through December 31, 2026):** kept whole with its original
-  flat `1u` ($1,000) stake on every pick across every card tier, and its
-  original sealed commitment hashes.
+is $1,000, with Rarer Picks tier stakes of `1u` ($1,000) for Sharp, `1.5u`
+($1,500) for Epic, `3.5u` ($3,500) for Legendary, and `10u` ($10,000) for
+Mythic:
+- **Season I (2026, through December 31, 2026):** picks sealed before December
+  13, 2026 (`2026-12-13T00:02:07Z`) keep their original flat `1u` ($1,000)
+  stake and commitment hashes; picks sealed from `2026-12-13T00:02:07Z` onward
+  stake by the 4-tier card rarity (`1u` / `1.5u` / `3.5u` / `10u`).
 - **Season II (from January 1, 2027):** restarts its own season record at zero
-  while keeping the all-time ledger continuous here, and stakes each pick by the
-  card tier sealed before kickoff: `1u` ($1,000) for Epic, `3.5u` ($3,500) for
-  Legendary, and `10u` ($10,000) for Mythic.
+  while keeping the all-time ledger continuous here, staking every pick by the
+  4-tier card rarity sealed before kickoff (`1u` Sharp, `1.5u` Epic, `3.5u`
+  Legendary, `10u` Mythic).
 
 For every staked pick (`stake_usd = $1,000 * stake_units`), a win returns
 `stake_usd` divided by the backed price, a loss forfeits `stake_usd`, and a void

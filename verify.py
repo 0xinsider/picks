@@ -28,7 +28,7 @@ the hash can be reopened by anyone.
   3. IMMUTABLE   the payload never changed across the file's history
   4. GAPS        no sealed pick stays unopened long past its public kickoff;
                  withheld clocks are reported as pending until canonical opening
-  5. RECORD      wins, losses, hit rate and $1,000/pick P&L recomputed from raw data;
+  5. RECORD      wins, losses, hit rate and $1,000/unit P&L recomputed from raw data;
                  a pick the site withdrew is verified but left out of the record
   6. CORRECTIONS every outcome and every withdrawal this pick has held across
                  the file's history appears in its `revisions`, in the same
@@ -1022,7 +1022,7 @@ def withdrawn(pick: dict, pick_date: str | None = None) -> bool:
 
 
 def in_money(pick: dict, pick_date: str | None = None) -> bool:
-    """Whether a pick's flat stake counts in profit, staked and ROI.
+    """Whether a pick's stake counts in profit, staked and ROI.
 
     An opened win or loss, unless the site withdrew the pick (`withdrawn`). A
     void is not staked: its game had no winner, so the record counts it as no
@@ -1208,6 +1208,7 @@ def main() -> int:
     withdrawn_outcomes = {"win": 0, "loss": 0, "void": 0}
     profit = Decimal(0)
     staked = Decimal(0)
+    has_tiered_stakes = False
     season_tallies: dict[int, dict[str, object]] = {}
 
     def season_bucket(season_num: int) -> dict[str, object]:
@@ -1364,6 +1365,8 @@ def main() -> int:
             if value is not None and in_money(pick, pick_date):
                 profit += value - pick_stake
                 staked += pick_stake
+                if pick_stake != STAKE_USD or tiered_stakes_active(pick_date, pick.get("sealed_at")):
+                    has_tiered_stakes = True
                 s_bucket["profit"] = Decimal(s_bucket["profit"]) + (value - pick_stake)
                 s_bucket["staked"] = Decimal(s_bucket["staked"]) + pick_stake
 
@@ -1395,10 +1398,10 @@ def main() -> int:
     if decided:
         print(f"hit rate    {wins / decided * 100:.1f}%  over {decided} decided")
     if staked > 0:
-        has_season_ii = any(s >= 2 for s in season_tallies) or (
+        tiered = has_tiered_stakes or any(s >= 2 for s in season_tallies) or (
             target_season is not None and target_season >= 2
         )
-        label = f"${STAKE_USD:,.0f}/unit" if has_season_ii else f"${STAKE_USD:,.0f}/pick"
+        label = f"${STAKE_USD:,.0f}/unit" if tiered else f"${STAKE_USD:,.0f}/pick"
         units = profit / STAKE_USD
         print(
             f"profit at {label}: {profit:+,.2f} USD ({units:+.2f}u) on {staked:,.0f} "
