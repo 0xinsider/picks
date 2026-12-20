@@ -185,16 +185,41 @@
       "season_label": "Season I",
       "season_number": 1661,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "7aa57b3be5474781fc274e45a0282ec00845faae98504455cfb3703899d17427",
+      "commitment_nonce": "eff505ea01872d76558fcf9ecedce859ad2e46ea4f75cf21c44a8d8db80861d9",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-20T17:03:10.615302Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2824",
       "first_observation": {
         "observed_at": "2026-12-20T17:03:36.869560Z",
         "parent_commit": "01dc914da67fa99de8d7ccf1b5ec3bc6a557a9bb",
         "run": "https://github.com/0xinsider/picks/actions/runs/50654101940"
-      }
+      },
+      "kickoff": "2026-12-20T18:00:00Z",
+      "resolved_at": "2026-12-20T21:28:42.276551Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.485000",
+        "condition_id": "0x0101b76cfadeb309cb9f08c317f2290461000000000000000000000000000000",
+        "kickoff": "2026-12-20T18:00:00Z",
+        "pick_date": "2026-12-20",
+        "pick_id": "2824",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Bengals",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Bengals vs. Panthers",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2824",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-20T21:28:42.276551Z",
+          "parent_commit": "0e83839b6cb4dd4bc601b38c993b49482da941ae",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50682336755"
+        }
+      ]
     },
     {
       "pick_rank": 6,
