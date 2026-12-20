@@ -161,16 +161,41 @@
       "season_label": "Season I",
       "season_number": 1660,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "906b03bce507aafd8e641555f960d1a27d0f98783bd40a1a4ec69f251d76573b",
+      "commitment_nonce": "1954ee26192993061fd51250cfed3cb47c9b01d93c3cbd45238943f4e9da769d",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-20T16:48:19.682387Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2823",
       "first_observation": {
         "observed_at": "2026-12-20T16:48:37.647772Z",
         "parent_commit": "3b5150cb5cfe653a81f0bc90475d334feb4b497a",
         "run": "https://github.com/0xinsider/picks/actions/runs/50652535950"
-      }
+      },
+      "kickoff": "2026-12-20T18:00:00Z",
+      "resolved_at": "2026-12-20T21:43:39.889324Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x010fd922528bae5d6dbecf0e1ca313966d000000000000000000000000000000",
+        "kickoff": "2026-12-20T18:00:00Z",
+        "pick_date": "2026-12-20",
+        "pick_id": "2823",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Buccaneers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Saints vs. Buccaneers",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2823",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-20T21:43:39.889324Z",
+          "parent_commit": "f3da872c5c9d50a5aff58dee9a263ab1c002291e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50683917497"
+        }
+      ]
     },
     {
       "pick_rank": 5,
