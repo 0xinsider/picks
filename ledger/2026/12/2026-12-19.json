@@ -527,16 +527,41 @@
       "season_label": "Season I",
       "season_number": 1653,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "4e9dd90de9c1ccc80ed26526cdab6d9c6045b2b0787cc2d366d3de3cbcd7ea92",
+      "commitment_nonce": "552d1a374faeb781df327652bc0b9d64dfa2458a1c7b312e159b656350d79f3c",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-19T23:00:56.777542Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2816",
       "first_observation": {
         "observed_at": "2026-12-19T23:01:22.874282Z",
         "parent_commit": "8269607a8849221c725bd029e171250179b75d34",
         "run": "https://github.com/0xinsider/picks/actions/runs/50551108638"
-      }
+      },
+      "kickoff": "2026-12-20T00:00:00Z",
+      "resolved_at": "2026-12-20T02:53:38.634997Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x010ab765f7809fe183ddd590ba45a31f25000000000000000000000000000000",
+        "kickoff": "2026-12-20T00:00:00Z",
+        "pick_date": "2026-12-19",
+        "pick_id": "2816",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Magic vs. Hawks",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2816",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-20T02:53:38.634997Z",
+          "parent_commit": "b246652cf7e28ece480f166b9a5d263ced64b47b",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50572696861"
+        }
+      ]
     },
     {
       "pick_rank": 14,
@@ -551,16 +576,41 @@
       "season_label": "Season I",
       "season_number": 1654,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "b89c9d4300ab06cdd07fe896fe1ed5e68ad6a075cac15c71852b3d05a776482b",
+      "commitment_nonce": "b99b497807055e5c3494fa86b9b760fd0d14a3af6f627091ec943c418d8ecd6b",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-19T23:20:28.855940Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2817",
       "first_observation": {
         "observed_at": "2026-12-19T23:20:53.698017Z",
         "parent_commit": "ab025b789bce98ed46bd817536fb596b850348b9",
         "run": "https://github.com/0xinsider/picks/actions/runs/50553066012"
-      }
+      },
+      "kickoff": "2026-12-20T00:00:00Z",
+      "resolved_at": "2026-12-20T02:53:44.824164Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x0149786494d71f3a6da5bee9a62c28c3aa000000000000000000000000000000",
+        "kickoff": "2026-12-20T00:00:00Z",
+        "pick_date": "2026-12-19",
+        "pick_id": "2817",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Magic",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Magic vs. Hawks",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2817",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-20T02:53:44.824164Z",
+          "parent_commit": "b246652cf7e28ece480f166b9a5d263ced64b47b",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50572696861"
+        }
+      ]
     },
     {
       "pick_rank": 15,
