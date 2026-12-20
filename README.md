@@ -1,5 +1,5 @@
 <!-- CHART:BEGIN -->
-<a href="https://0xinsider.com/pick-of-the-day"><img src="record.svg" alt="Cumulative profit before fees at 1,000 USD per unit through Dec 19, 2026: +30,983.23 USD on 1,731,500 USD staked. 1643 decided picks, 906W 737L 12V, 55.1% hit rate, +1.8% ROI." width="100%"></a>
+<a href="https://0xinsider.com/pick-of-the-day"><img src="record.svg" alt="Cumulative profit before fees at 1,000 USD per unit through Dec 20, 2026: +31,753.14 USD on 1,732,500 USD staked. 1644 decided picks, 907W 737L 12V, 55.2% hit rate, +1.8% ROI." width="100%"></a>
 <!-- CHART:END -->
 
 # 0xinsider picks
@@ -46,27 +46,27 @@ history, and those are the ones that catch a backdated record.
 ## The record
 
 <!-- RECORD:BEGIN -->
-Record through 2026-12-19.
+Record through 2026-12-20.
 
 | | |
 | --- | --- |
-| Decided picks | 1643 |
-| Record | 906W 737L 12V |
-| Hit rate | 55.1% |
-| Profit at $1,000 per unit, before fees | +30,983.23 USD (+30.98u) on 1,731,500 staked |
+| Decided picks | 1644 |
+| Record | 907W 737L 12V |
+| Hit rate | 55.2% |
+| Profit at $1,000 per unit, before fees | +31,753.14 USD (+31.75u) on 1,732,500 staked |
 | ROI before fees | +1.8% |
 | Withdrawn by the site, left out of the record | 4 |
-| Sealed, not yet settled | 7 |
-| Git-dated before kickoff | 1253 |
+| Sealed, not yet settled | 6 |
+| Git-dated before kickoff | 1254 |
 | No pre-game proof (pre-commitment) | 250 |
 | No pre-game proof (mirror outage) | 145 |
 | No pre-game proof (late public hash) | 11 |
-| Git-dated cohort record | 659W 582L |
-| Git-dated cohort ROI before fees | -2.1% |
+| Git-dated cohort record | 660W 582L |
+| Git-dated cohort ROI before fees | -2.0% |
 
 | Season | Record | Hit rate | Units | Profit before fees | ROI |
 | --- | --- | --- | --- | --- | --- |
-| Season I (2026) | 906W 737L 12V | 55.1% | +30.98u | +30,983.23 USD | +1.8% |
+| Season I (2026) | 907W 737L 12V | 55.2% | +31.75u | +31,753.14 USD | +1.8% |
 
 Recomputed from `ledger/` by `.github/scripts/mirror.py`, not typed in.
 A pick the site withdrew is left out of the record and the money, as on the site;
