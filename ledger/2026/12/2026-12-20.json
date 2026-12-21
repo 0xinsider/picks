@@ -406,16 +406,41 @@
       "season_label": "Season I",
       "season_number": 1665,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "4da824cb5d8f688b589b53efa6d08c29d1e67df2cd32207f364c559c0250b11a",
+      "commitment_nonce": "f990955975e3082d740c50cfadafcd716374bedac44f2a6701dd8673410b8c8b",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-21T00:06:27.657096Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2828",
       "first_observation": {
         "observed_at": "2026-12-21T00:06:44.894999Z",
         "parent_commit": "8b994125397bd391325dc52a6cd7743a129ac60c",
         "run": "https://github.com/0xinsider/picks/actions/runs/50698628387"
-      }
+      },
+      "kickoff": "2026-12-21T01:20:00Z",
+      "resolved_at": "2026-12-21T04:37:51.426014Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x011e6fe917b1275748fa490beedf80d5c8000000000000000000000000000000",
+        "kickoff": "2026-12-21T01:20:00Z",
+        "pick_date": "2026-12-20",
+        "pick_id": "2828",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Vikings",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Lions vs. Vikings",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2828",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-21T04:37:51.426014Z",
+          "parent_commit": "45291cff01021187cc632afe982d6a08399e2f76",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50729439180"
+        }
+      ]
     },
     {
       "pick_rank": 10,
