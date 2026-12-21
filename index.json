@@ -2,67 +2,67 @@
   "commitment_algo": "sha256(canonical_json(payload)||nonce)",
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
-    "opened": 1670,
-    "sealed": 4,
+    "opened": 1672,
+    "sealed": 2,
     "pre_commitment": 250,
     "outage": 145,
     "late_unproven": 11,
-    "proven": 1264,
+    "proven": 1266,
     "proven_record": {
       "wins": 665,
-      "losses": 586,
-      "decided": 1251,
+      "losses": 588,
+      "decided": 1253,
       "withdrawn": 2,
-      "hit_rate": "53.2",
-      "units": "-24.16",
-      "profit_usd": "-24160.28",
-      "staked": "1277000",
-      "roi": "-1.9"
+      "hit_rate": "53.1",
+      "units": "-26.66",
+      "profit_usd": "-26660.28",
+      "staked": "1279500",
+      "roi": "-2.1"
     },
     "wins": 912,
-    "losses": 741,
+    "losses": 743,
     "voids": 13,
-    "decided": 1653,
+    "decided": 1655,
     "withdrawn": 4,
-    "hit_rate": "55.2",
+    "hit_rate": "55.1",
     "stake_usd": "1000",
     "stake_basis": "tier_units_1_1.5_3.5_10",
-    "units": "33.30",
-    "profit_usd": "33297.70",
-    "staked": "1743000",
-    "roi": "1.9",
-    "through": "2026-12-20",
+    "units": "30.80",
+    "profit_usd": "30797.70",
+    "staked": "1745500",
+    "roi": "1.8",
+    "through": "2026-12-21",
     "seasons": [
       {
         "season": 1,
         "season_year": 2026,
         "season_label": "Season I",
-        "opened": 1670,
-        "sealed": 4,
-        "proven": 1264,
+        "opened": 1672,
+        "sealed": 2,
+        "proven": 1266,
         "proven_record": {
           "wins": 665,
-          "losses": 586,
-          "decided": 1251,
+          "losses": 588,
+          "decided": 1253,
           "withdrawn": 2,
-          "hit_rate": "53.2",
-          "units": "-24.16",
-          "profit_usd": "-24160.28",
-          "staked": "1277000",
-          "roi": "-1.9"
+          "hit_rate": "53.1",
+          "units": "-26.66",
+          "profit_usd": "-26660.28",
+          "staked": "1279500",
+          "roi": "-2.1"
         },
         "wins": 912,
-        "losses": 741,
+        "losses": 743,
         "voids": 13,
-        "decided": 1653,
+        "decided": 1655,
         "withdrawn": 4,
-        "hit_rate": "55.2",
+        "hit_rate": "55.1",
         "stake_basis": "tier_units_1_1.5_3.5_10",
-        "units": "33.30",
-        "profit_usd": "33297.70",
-        "staked": "1743000",
-        "roi": "1.9",
-        "through": "2026-12-20"
+        "units": "30.80",
+        "profit_usd": "30797.70",
+        "staked": "1745500",
+        "roi": "1.8",
+        "through": "2026-12-21"
       }
     ]
   },
@@ -68595,16 +68595,41 @@
       "season_label": "Season I",
       "season_number": 1669,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "f552cf3a9e8f1da71dc6a26de430924edb26b08180a4ae452b33be612c9ba093",
+      "commitment_nonce": "4e564898e2223d552193ba0f3a5ed87987a6311015ce6ff4b4c5bc7b9974c58e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-21T19:40:11.620066Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2832",
       "first_observation": {
         "observed_at": "2026-12-21T19:40:30.498311Z",
         "parent_commit": "9d12f4b1dccea0c716a075e50ba54b83bc72e790",
         "run": "https://github.com/0xinsider/picks/actions/runs/50882916027"
-      }
+      },
+      "kickoff": "2026-12-21T20:00:00Z",
+      "resolved_at": "2026-12-21T22:19:56.598767Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.615000",
+        "condition_id": "0x0184f5da508515d92452922fe07adfd805000000000000000000000000000000",
+        "kickoff": "2026-12-21T20:00:00Z",
+        "pick_date": "2026-12-21",
+        "pick_id": "2832",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Chelsea FC vs. Aston Villa FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2832",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-21T22:19:56.598767Z",
+          "parent_commit": "51b40a1cef76261ec3993e72bf3d6bd837c85810",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50913032752"
+        }
+      ]
     },
     {
       "pick_date": "2026-12-21",
@@ -68620,16 +68645,41 @@
       "season_label": "Season I",
       "season_number": 1670,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "029d2393c94e412c65310823251381736aec9300910b0e8526d6699e10f48a04",
+      "commitment_nonce": "a1b3b9e3903e2ffedb704c43b356f21f2265ab04607b949abdb9954dd7cbc1e5",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-21T19:40:11.655533Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2833",
       "first_observation": {
         "observed_at": "2026-12-21T19:40:30.498311Z",
         "parent_commit": "9d12f4b1dccea0c716a075e50ba54b83bc72e790",
         "run": "https://github.com/0xinsider/picks/actions/runs/50882916027"
-      }
+      },
+      "kickoff": "2026-12-21T20:00:00Z",
+      "resolved_at": "2026-12-21T22:19:55.086092Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.725000",
+        "condition_id": "0x02bfd9b3ecf437bdd96a7def1cdef026e1000300000000000000000000000200",
+        "kickoff": "2026-12-21T20:00:00Z",
+        "pick_date": "2026-12-21",
+        "pick_id": "2833",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Chelsea FC vs. Aston Villa FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2833",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-21T22:19:55.086092Z",
+          "parent_commit": "51b40a1cef76261ec3993e72bf3d6bd837c85810",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50913032752"
+        }
+      ]
     }
   ]
 }
