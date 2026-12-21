@@ -14,16 +14,41 @@
       "season_label": "Season I",
       "season_number": 1627,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "8a7d966f35d92426d8572eb5abf85de07cf849b47838255dedf12d6617e25291",
+      "commitment_nonce": "008df72bc0c51159aea8bce79088f9a0028916f14d6f3744af1aa1c1d3fed048",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-18T05:45:57.272933Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2790",
       "first_observation": {
         "observed_at": "2026-12-18T05:46:11.883438Z",
         "parent_commit": "ea1c0e43662c996c02e7538260b3ad9f62124466",
         "run": "https://github.com/0xinsider/picks/actions/runs/50234715953"
-      }
+      },
+      "kickoff": "2026-12-18T06:30:00Z",
+      "resolved_at": "2026-12-21T06:31:40.839253Z",
+      "outcome": "void",
+      "payload": {
+        "backed_price": "0.475000",
+        "condition_id": "0x0182d0970f35d3d5c9f83f02319d423336000000000000000000000000000000",
+        "kickoff": "2026-12-18T06:30:00Z",
+        "pick_date": "2026-12-18",
+        "pick_id": "2790",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "New Zealand Breakers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "New Zealand Breakers vs. Tasmania JackJumpers",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2790",
+      "revisions": [
+        {
+          "outcome": "void",
+          "resolved_at": "2026-12-21T06:31:40.839253Z",
+          "parent_commit": "2e193ad0545328abaa12af60b501e0e21507cae3",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50743644683"
+        }
+      ]
     },
     {
       "pick_rank": 2,
