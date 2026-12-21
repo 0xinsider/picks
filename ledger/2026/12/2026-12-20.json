@@ -308,16 +308,41 @@
       "season_label": "Season I",
       "season_number": 1663,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "dc3d15f06f05a60cd19c198db624c953db13bc935a85335906b750c0fca79ceb",
+      "commitment_nonce": "bb19f6d0a14cd24930428d8c1c9eb45f80d08c824bc766b56c60b7015da9bfe4",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-20T20:30:09.131806Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2826",
       "first_observation": {
         "observed_at": "2026-12-20T20:30:26.341693Z",
         "parent_commit": "3db333607b8b88e697141d0cb0cb8bd360bb06bf",
         "run": "https://github.com/0xinsider/picks/actions/runs/50676144174"
-      }
+      },
+      "kickoff": "2026-12-20T22:00:00Z",
+      "resolved_at": "2026-12-21T00:57:44.050766Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.575000",
+        "condition_id": "0x01c28f8add719a4e91378ce0fff708da21000000000000000000000000000000",
+        "kickoff": "2026-12-20T22:00:00Z",
+        "pick_date": "2026-12-20",
+        "pick_id": "2826",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Dallas Stars vs. Winnipeg Jets",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2826",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-21T00:57:44.050766Z",
+          "parent_commit": "0b1443c5abdacbecc1a9052aba9f2aa842e6d477",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50704263572"
+        }
+      ]
     },
     {
       "pick_rank": 8,
