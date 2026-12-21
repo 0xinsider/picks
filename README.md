@@ -56,7 +56,7 @@ Record through 2026-12-20.
 | Profit at $1,000 per unit, before fees | +33,297.70 USD (+33.30u) on 1,743,000 staked |
 | ROI before fees | +1.9% |
 | Withdrawn by the site, left out of the record | 4 |
-| Sealed, not yet settled | 1 |
+| Sealed, not yet settled | 2 |
 | Git-dated before kickoff | 1264 |
 | No pre-game proof (pre-commitment) | 250 |
 | No pre-game proof (mirror outage) | 145 |
