@@ -455,16 +455,41 @@
       "season_label": "Season I",
       "season_number": 1666,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "ff96b5a04492a538bad657cc830d62681d8e037dfc2d37d1e548c06dc1ce0bde",
+      "commitment_nonce": "7df61e31a4215eb9fa7f4ad3378547ad2b06d49588f70796c390ef516085d6d4",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-21T01:39:15.466002Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2829",
       "first_observation": {
         "observed_at": "2026-12-21T01:39:32.248671Z",
         "parent_commit": "4583875ef97c1dac77fd8a75ed2eedc0460c1610",
         "run": "https://github.com/0xinsider/picks/actions/runs/50708892973"
-      }
+      },
+      "kickoff": "2026-12-21T03:00:00Z",
+      "resolved_at": "2026-12-21T07:22:41.440931Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.550000",
+        "condition_id": "0x011feef2e8e7c4b24bed61add2dd800521000000000000000000000000000000",
+        "kickoff": "2026-12-21T03:00:00Z",
+        "pick_date": "2026-12-20",
+        "pick_id": "2829",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "UC Irvine Anteaters vs. Hawaii Rainbow Warriors",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2829",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-21T07:22:41.440931Z",
+          "parent_commit": "7fc137a2d6867a828e7aaedabd28c5999682e437",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50750678886"
+        }
+      ]
     }
   ]
 }
