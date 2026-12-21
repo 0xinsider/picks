@@ -357,16 +357,41 @@
       "season_label": "Season I",
       "season_number": 1664,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "37a3f30b994c4779d1211751eea3e3c7216280000cb9348b0305d8abad6e8574",
+      "commitment_nonce": "348cba88c115c9f41a8fd5f1acebe86ac04294151ddcb9443e110415f630a36f",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-20T23:30:13.184925Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2827",
       "first_observation": {
         "observed_at": "2026-12-20T23:30:26.417030Z",
         "parent_commit": "b84ccdabd0e539e9e4065ec66ef0aaeb0d81da3c",
         "run": "https://github.com/0xinsider/picks/actions/runs/50694990234"
-      }
+      },
+      "kickoff": "2026-12-21T00:00:00Z",
+      "resolved_at": "2026-12-21T03:08:54.491319Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.565000",
+        "condition_id": "0x01e43000c3bb719f3f5b8c471fdffcb52e000000000000000000000000000000",
+        "kickoff": "2026-12-21T00:00:00Z",
+        "pick_date": "2026-12-20",
+        "pick_id": "2827",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Edmonton Oilers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Anaheim Ducks vs. Edmonton Oilers",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2827",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-21T03:08:54.491319Z",
+          "parent_commit": "f5a292f7a66da3f8659ffe50ab24d31cb3d08360",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50719084626"
+        }
+      ]
     },
     {
       "pick_rank": 9,
