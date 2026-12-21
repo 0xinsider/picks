@@ -38,16 +38,41 @@
       "season_label": "Season I",
       "season_number": 1668,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "24c9757d1df49a5ae2794bd47e43b4062fa4dcf82bd5e103fc04ffed1658e8e4",
+      "commitment_nonce": "c3d94c78c317c7fc520cf7c0c7ea5204c50efed8a6f45cc7217a0bf362d768c4",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-21T19:05:13.800811Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2831",
       "first_observation": {
         "observed_at": "2026-12-21T19:05:31.614407Z",
         "parent_commit": "809f827a55f7547f069b4afdff551c0d16fb9176",
         "run": "https://github.com/0xinsider/picks/actions/runs/50876377308"
-      }
+      },
+      "kickoff": "2026-12-21T20:00:00Z",
+      "resolved_at": "2026-12-21T22:22:58.745072Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x0195c4c10ff07f1a446ebe3fcb8bda6d57000000000000000000000000000000",
+        "kickoff": "2026-12-21T20:00:00Z",
+        "pick_date": "2026-12-21",
+        "pick_id": "2831",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Athletic Club vs. Real Betis Balompié - Total Corners",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2831",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-21T22:22:58.745072Z",
+          "parent_commit": "53f91c031e752360f670bce6423ab80a52061180",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50913608202"
+        }
+      ]
     },
     {
       "pick_rank": 3,
