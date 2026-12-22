@@ -14,16 +14,41 @@
       "season_label": "Season I",
       "season_number": 1674,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "25236bb324425a2d9ed3311eb218054708169860227a260dfcf27a510a967b3f",
+      "commitment_nonce": "c8cd7f2a7a57f9493d04d2313bfc74a43a34eee4c569c8bc39e4ac558c5105ac",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-22T14:29:15.475773Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2837",
       "first_observation": {
         "observed_at": "2026-12-22T14:29:32.872729Z",
         "parent_commit": "7d22acf1c591b6a1a510b4e3c5eb8fd597bd263d",
         "run": "https://github.com/0xinsider/picks/actions/runs/51082593779"
-      }
+      },
+      "kickoff": "2026-12-22T15:00:00Z",
+      "resolved_at": "2026-12-22T21:10:38.346370Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.575000",
+        "condition_id": "0x015a7abae0778e800bebe787224dae4d1d000000000000000000000000000000",
+        "kickoff": "2026-12-22T15:00:00Z",
+        "pick_date": "2026-12-22",
+        "pick_id": "2837",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "BBL Esports",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Valorant: BBL Esports vs Eternal Fire (BO5) - TESFED Turkish Cup Playoffs",
+      "category": "Esports",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2837",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-22T21:10:38.346370Z",
+          "parent_commit": "1895c0d9e1bcf5fed37849a3ceee9f19a09ee06f",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51170782958"
+        }
+      ]
     },
     {
       "pick_rank": 2,
