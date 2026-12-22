@@ -234,16 +234,41 @@
       "season_label": "Season I",
       "season_number": 1672,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "8604fddbc0c8f353ea9e7e4952da4131a2a4e0260ae4202b86702c992b3e371a",
+      "commitment_nonce": "f6ddb9d52a68026e1d9405aeefd6ef005243a0253a06000d78691058759e78e4",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-21T23:00:23.954671Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2835",
       "first_observation": {
         "observed_at": "2026-12-21T23:00:41.548339Z",
         "parent_commit": "fd85ddbce62ff451b9f06da38556fdb7e4794589",
         "run": "https://github.com/0xinsider/picks/actions/runs/50920338145"
-      }
+      },
+      "kickoff": "2026-12-22T00:00:00Z",
+      "resolved_at": "2026-12-22T02:49:00.096519Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x01073bfe8ebd488ca7433db050c5c330c4000000000000000000000000000000",
+        "kickoff": "2026-12-22T00:00:00Z",
+        "pick_date": "2026-12-21",
+        "pick_id": "2835",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Knicks",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Knicks vs. Cavaliers",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2835",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-22T02:49:00.096519Z",
+          "parent_commit": "a5aefa7b447863dfe3bf148e372d72a4a8a89c85",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50957411068"
+        }
+      ]
     },
     {
       "pick_rank": 7,
