@@ -283,16 +283,41 @@
       "season_label": "Season I",
       "season_number": 1673,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "62bdd6105a041f1dde7e033faf9bd864fae172acbd279f421cfb34b59b6f43a5",
+      "commitment_nonce": "94f58ceada0f08a0da93ed67f8d2946bebe6cb21c715559d37b6cf7fb626289a",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-21T23:20:56.630817Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2836",
       "first_observation": {
         "observed_at": "2026-12-21T23:21:14.432547Z",
         "parent_commit": "a84d9524349ab054f9a1a9fb9d630d60f56a7e18",
         "run": "https://github.com/0xinsider/picks/actions/runs/50924044681"
-      }
+      },
+      "kickoff": "2026-12-22T00:00:00Z",
+      "resolved_at": "2026-12-22T02:51:03.730330Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.805000",
+        "condition_id": "0x019a885fe5b44e090ce9fe74280795c086000000000000000000000000000000",
+        "kickoff": "2026-12-22T00:00:00Z",
+        "pick_date": "2026-12-21",
+        "pick_id": "2836",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Magic",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Kings vs. Magic",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2836",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-22T02:51:03.730330Z",
+          "parent_commit": "c97fbbdc9bc7bb50da336b35ded2fc6a3bd9cf0c",
+          "run": "https://github.com/0xinsider/picks/actions/runs/50957723747"
+        }
+      ]
     }
   ]
 }
