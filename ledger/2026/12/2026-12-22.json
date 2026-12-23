@@ -63,16 +63,41 @@
       "season_label": "Season I",
       "season_number": 1675,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "c6ce941fc152960161cfe29a08f208af347a5fc7ba1e0f888a9f1997016e9c86",
+      "commitment_nonce": "82f5bea195ee63c0d5184d06ed99819e9d1ed7167d97d1818074560c651c8733",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-22T17:00:08.394093Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2838",
       "first_observation": {
         "observed_at": "2026-12-22T17:00:42.295440Z",
         "parent_commit": "2367af1e6449c266ec4abea2cb6ac2980de7de88",
         "run": "https://github.com/0xinsider/picks/actions/runs/51116858574"
-      }
+      },
+      "kickoff": "2026-12-22T18:30:00Z",
+      "resolved_at": "2026-12-23T00:06:22.279726Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.605000",
+        "condition_id": "0x01e7b08ad519b5e5560847cb75d865b615000000000000000000000000000000",
+        "kickoff": "2026-12-22T18:30:00Z",
+        "pick_date": "2026-12-22",
+        "pick_id": "2838",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Delaware",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Delaware vs. Miami (OH)",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2838",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-23T00:06:22.279726Z",
+          "parent_commit": "6dbe6c21eb2b3e12ac6baaa99bf69c2e1d347730",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51204569077"
+        }
+      ]
     },
     {
       "pick_rank": 3,
