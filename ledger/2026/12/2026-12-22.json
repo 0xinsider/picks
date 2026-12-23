@@ -210,16 +210,41 @@
       "season_label": "Season I",
       "season_number": 1678,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "49645699331e81a59b80ec1c10caf9c412116362599f6bd6708f61a063d91a09",
+      "commitment_nonce": "85e400b86865c82aa81204eb91c2c4866ca5641f3600d8af6d0abc6387828d78",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-23T01:00:07.049743Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2841",
       "first_observation": {
         "observed_at": "2026-12-23T01:00:26.729279Z",
         "parent_commit": "10b917b330ecb6076aa095dab7bd346d10c014af",
         "run": "https://github.com/0xinsider/picks/actions/runs/51213908158"
-      }
+      },
+      "kickoff": "2026-12-23T02:30:00Z",
+      "resolved_at": "2026-12-23T06:27:36.660551Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x01d5bf898376e42184db3c6e455e70647f000000000000000000000000000000",
+        "kickoff": "2026-12-23T02:30:00Z",
+        "pick_date": "2026-12-22",
+        "pick_id": "2841",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Vegas Golden Knights",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Vegas Golden Knights vs. Anaheim Ducks",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2841",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-23T06:27:36.660551Z",
+          "parent_commit": "22063df2b104d059c76678d449609a6201d5a2d3",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51265972070"
+        }
+      ]
     },
     {
       "pick_rank": 6,
