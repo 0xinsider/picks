@@ -161,16 +161,41 @@
       "season_label": "Season I",
       "season_number": 1677,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "af2dd2a7e520c9f4aa29ff51901062991d08fed7a59bbb8165c10cc8ace774e2",
+      "commitment_nonce": "89bc37fea1251b81b8aa4ff455bc929193845f83d9e2efef9045fcb844cd91c6",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-22T22:30:10.314774Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2840",
       "first_observation": {
         "observed_at": "2026-12-22T22:30:24.560458Z",
         "parent_commit": "c62f962df72a0f6d57956f53084b2866bab41aa5",
         "run": "https://github.com/0xinsider/picks/actions/runs/51186875925"
-      }
+      },
+      "kickoff": "2026-12-23T00:00:00Z",
+      "resolved_at": "2026-12-23T04:13:39.545819Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.685000",
+        "condition_id": "0x0176890522aaea18c1db1465a0e6c47de1000000000000000000000000000000",
+        "kickoff": "2026-12-23T00:00:00Z",
+        "pick_date": "2026-12-22",
+        "pick_id": "2840",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Tampa Bay Lightning",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "St. Louis Blues vs. Tampa Bay Lightning",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2840",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-23T04:13:39.545819Z",
+          "parent_commit": "c2937cc3ff92a070c5941ed14fb5e6e377b2d99c",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51244929567"
+        }
+      ]
     },
     {
       "pick_rank": 5,
