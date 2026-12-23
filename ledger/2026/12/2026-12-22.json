@@ -112,16 +112,41 @@
       "season_label": "Season I",
       "season_number": 1676,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "e49061c79a59809388fe5e3bcff079dd132f8c9784508a690b3f5c1686b39933",
+      "commitment_nonce": "d344f97c1e3c18969ce2cb25ec2a31b4f5793d97a89725202fd79219c924e19f",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-22T21:30:18.035324Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2839",
       "first_observation": {
         "observed_at": "2026-12-22T21:30:37.516394Z",
         "parent_commit": "26cf5bcd6cdb69172afd21c453e293ae88a4c549",
         "run": "https://github.com/0xinsider/picks/actions/runs/51174861844"
-      }
+      },
+      "kickoff": "2026-12-22T23:00:00Z",
+      "resolved_at": "2026-12-23T03:10:50.436197Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x01e78c0d1158c6a5980f98068f6a222e65000000000000000000000000000000",
+        "kickoff": "2026-12-22T23:00:00Z",
+        "pick_date": "2026-12-22",
+        "pick_id": "2839",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Louisiana-Lafayette Ragin' Cajuns vs. LSU Tigers",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2839",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-23T03:10:50.436197Z",
+          "parent_commit": "592b8b6a436c146105e95c712df624bba5d01d89",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51235128549"
+        }
+      ]
     },
     {
       "pick_rank": 4,
