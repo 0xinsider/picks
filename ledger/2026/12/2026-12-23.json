@@ -63,16 +63,41 @@
       "season_label": "Season I",
       "season_number": 1681,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "db9a1b90c50432a8adeb8a45f72ded0885db0b8ef07755627fc97f7bb1098c31",
+      "commitment_nonce": "d32b0a56d980a5729758bfa970abaf67aa921ed0c00bf630710543879bffc832",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-23T23:26:32.212260Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2844",
       "first_observation": {
         "observed_at": "2026-12-23T23:27:07.508004Z",
         "parent_commit": "4086de4e32f7131ad0f22b1c0d04c3d8dfd2fe20",
         "run": "https://github.com/0xinsider/picks/actions/runs/51463356600"
-      }
+      },
+      "kickoff": "2026-12-24T00:30:00Z",
+      "resolved_at": "2026-12-24T06:14:43.282185Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.485000",
+        "condition_id": "0x018e0677063124478ef0942039e34a8870000000000000000000000000000000",
+        "kickoff": "2026-12-24T00:30:00Z",
+        "pick_date": "2026-12-23",
+        "pick_id": "2844",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Oregon State",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Stanford vs. Oregon State",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2844",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-24T06:14:43.282185Z",
+          "parent_commit": "0410665d44a90cba7998bde9cbe2957dfa1d3cf1",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51524770874"
+        }
+      ]
     },
     {
       "pick_rank": 3,
