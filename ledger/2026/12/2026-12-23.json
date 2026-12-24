@@ -233,16 +233,41 @@
       "season_label": "Season I",
       "season_number": 1686,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "14de2ee6a3f155c8366477ba49e99f7dec0a911f73c8e56f11ad9fbbe21b093a",
+      "commitment_nonce": "ac0c85512aec77e9fd09bc9dc2463ecdd5f91ff92a3744aabd2069ebb07dc376",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-23T23:45:08.817032Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2849",
       "first_observation": {
         "observed_at": "2026-12-23T23:45:26.540942Z",
         "parent_commit": "1887e1b88c93e6ec2a713c705c61765f16e5b91a",
         "run": "https://github.com/0xinsider/picks/actions/runs/51466395120"
-      }
+      },
+      "kickoff": "2026-12-24T00:30:00Z",
+      "resolved_at": "2026-12-24T03:31:20.730492Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.675000",
+        "condition_id": "0x01ab9134557e9110f19adac56e7d10238a000000000000000000000000000000",
+        "kickoff": "2026-12-24T00:30:00Z",
+        "pick_date": "2026-12-23",
+        "pick_id": "2849",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Rockets",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Rockets vs. 76ers",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2849",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-24T03:31:20.730492Z",
+          "parent_commit": "776784bbbe9961da27291e187bb3115f8332da4a",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51501101279"
+        }
+      ]
     },
     {
       "pick_rank": 8,
