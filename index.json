@@ -3,7 +3,7 @@
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
     "opened": 1695,
-    "sealed": 2,
+    "sealed": 4,
     "pre_commitment": 250,
     "outage": 145,
     "late_unproven": 11,
@@ -38,7 +38,7 @@
         "season_year": 2026,
         "season_label": "Season I",
         "opened": 1695,
-        "sealed": 2,
+        "sealed": 4,
         "proven": 1289,
         "proven_record": {
           "wins": 676,
@@ -69829,6 +69829,56 @@
         "observed_at": "2026-12-24T17:12:06.599158Z",
         "parent_commit": "ca5652b9ec7d8289e5cde8691773bdfb7dc5ab9f",
         "run": "https://github.com/0xinsider/picks/actions/runs/51631899661"
+      }
+    },
+    {
+      "pick_date": "2026-12-24",
+      "pick_rank": 3,
+      "pick_id": "2857",
+      "publication_order": 3,
+      "is_free_selection": false,
+      "rarity": "sharp",
+      "stake_units": 1.0,
+      "stake_units_display": "1u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1694,
+      "commitment_version": 2,
+      "state": "sealed",
+      "commitment_hash": "0852f82118c4cf0e79fdc8c6672cb9ea6d947c9ec9c4275d0d6cce5ed464e020",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-24T18:00:05.352452Z",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2857",
+      "first_observation": {
+        "observed_at": "2026-12-24T18:00:27.640908Z",
+        "parent_commit": "99335cfb4abcccdc11327f711c231197dbc42356",
+        "run": "https://github.com/0xinsider/picks/actions/runs/51639469644"
+      }
+    },
+    {
+      "pick_date": "2026-12-24",
+      "pick_rank": 4,
+      "pick_id": "2858",
+      "publication_order": 4,
+      "is_free_selection": true,
+      "rarity": "sharp",
+      "stake_units": 1.0,
+      "stake_units_display": "1u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1695,
+      "commitment_version": 2,
+      "state": "sealed",
+      "commitment_hash": "c5023f2e5e61eccd3ac5788b39395033fc6b6f62a7930fcd576b5a389d342992",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-24T18:00:05.371838Z",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2858",
+      "first_observation": {
+        "observed_at": "2026-12-24T18:00:27.640908Z",
+        "parent_commit": "99335cfb4abcccdc11327f711c231197dbc42356",
+        "run": "https://github.com/0xinsider/picks/actions/runs/51639469644"
       }
     }
   ]
