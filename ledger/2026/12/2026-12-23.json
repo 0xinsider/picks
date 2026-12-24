@@ -62,16 +62,41 @@
       "season_label": "Season I",
       "season_number": 1682,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "a912c6ba04084b3421da9602429c1e78ae97ebe08996eb0336a27b1830096130",
+      "commitment_nonce": "1f780442d7fc7c3830f5b468a4469824aef25d45d3a9ed9e33c672fed365172f",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-23T23:32:37.499884Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2845",
       "first_observation": {
         "observed_at": "2026-12-23T23:33:09.697144Z",
         "parent_commit": "9c578020d1b4e24b41b16c9a5fa1ff70aa324df4",
         "run": "https://github.com/0xinsider/picks/actions/runs/51464351596"
-      }
+      },
+      "kickoff": "2026-12-24T00:30:00Z",
+      "resolved_at": "2026-12-24T03:19:04.101685Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.745000",
+        "condition_id": "0x012de38b28838b84d9dcd1596b07b8d6de000000000000000000000000000000",
+        "kickoff": "2026-12-24T00:30:00Z",
+        "pick_date": "2026-12-23",
+        "pick_id": "2845",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Knicks",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Jazz vs. Knicks",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2845",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-24T03:19:04.101685Z",
+          "parent_commit": "87790df2865149b2cffb503b26fcb4723a634917",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51499260318"
+        }
+      ]
     },
     {
       "pick_rank": 4,
@@ -135,16 +160,41 @@
       "season_label": "Season I",
       "season_number": 1683,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "7f7bcd7a7902878a855c6ab15dedf01cb22c91517396ee85d16c4778e8917ce6",
+      "commitment_nonce": "3fa15cdf878882493c43f9da075a857fd83e9cf40daec72d63cec82eebbf3bdc",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-23T23:32:37.516517Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2847",
       "first_observation": {
         "observed_at": "2026-12-23T23:33:09.697144Z",
         "parent_commit": "9c578020d1b4e24b41b16c9a5fa1ff70aa324df4",
         "run": "https://github.com/0xinsider/picks/actions/runs/51464351596"
-      }
+      },
+      "kickoff": "2026-12-24T00:30:00Z",
+      "resolved_at": "2026-12-24T03:19:01.282080Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x01151085eda1a8cf91ad8459b55e69e19a000000000000000000000000000000",
+        "kickoff": "2026-12-24T00:30:00Z",
+        "pick_date": "2026-12-23",
+        "pick_id": "2847",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Knicks",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Jazz vs. Knicks",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2847",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-24T03:19:01.282080Z",
+          "parent_commit": "87790df2865149b2cffb503b26fcb4723a634917",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51499260318"
+        }
+      ]
     },
     {
       "pick_rank": 6,
