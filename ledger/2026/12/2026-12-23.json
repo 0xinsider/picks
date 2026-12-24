@@ -86,16 +86,41 @@
       "season_label": "Season I",
       "season_number": 1684,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "a19f55b5bf82676715595bfde2f957f22a58a2e15de5140b7b0f54ef17eb0aab",
+      "commitment_nonce": "3fb03c78fe1d305a4df0165b24524ff90ca4e783aed9e00ecf40f7c3dc6652f6",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-23T23:33:11.291386Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2846",
       "first_observation": {
         "observed_at": "2026-12-23T23:33:30.020692Z",
         "parent_commit": "663a6c20cd7012ee9958aa54be06aa8fea1a36c8",
         "run": "https://github.com/0xinsider/picks/actions/runs/51464446686"
-      }
+      },
+      "kickoff": "2026-12-24T00:30:00Z",
+      "resolved_at": "2026-12-24T03:17:09.416246Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.745000",
+        "condition_id": "0x01493a3e74abad7cc1ea84795a87ad40f6000000000000000000000000000000",
+        "kickoff": "2026-12-24T00:30:00Z",
+        "pick_date": "2026-12-23",
+        "pick_id": "2846",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Heat",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Bulls vs. Heat",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2846",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-24T03:17:09.416246Z",
+          "parent_commit": "85ccae52caf28c7a49cd1f48b68abd470b943f96",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51498985999"
+        }
+      ]
     },
     {
       "pick_rank": 5,
