@@ -209,16 +209,41 @@
       "season_label": "Season I",
       "season_number": 1685,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "334ba025efacaa2f92d3c80847817c2ab25721277a623a3410adcb9d11c977ee",
+      "commitment_nonce": "26b318859086dc05ec9fdadf0cc2756001d52fbaa2ca02db9cd17bc2dc2b2d0d",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-23T23:36:37.930924Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2848",
       "first_observation": {
         "observed_at": "2026-12-23T23:36:52.584518Z",
         "parent_commit": "19cc9c6138b48b6679f4acf2397804572938186b",
         "run": "https://github.com/0xinsider/picks/actions/runs/51465016167"
-      }
+      },
+      "kickoff": "2026-12-24T00:30:00Z",
+      "resolved_at": "2026-12-24T03:38:17.749446Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x0121d27499b2b1cf96d654226269abb053000000000000000000000000000000",
+        "kickoff": "2026-12-24T00:30:00Z",
+        "pick_date": "2026-12-23",
+        "pick_id": "2848",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Trail Blazers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Trail Blazers vs. Celtics",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2848",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-24T03:38:17.749446Z",
+          "parent_commit": "0f3336e1ae94934b78d3ebf96024592ae3b2f2a7",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51502116045"
+        }
+      ]
     },
     {
       "pick_rank": 7,
