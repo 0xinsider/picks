@@ -38,16 +38,41 @@
       "season_label": "Season I",
       "season_number": 1693,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "95b76a4d4c9bf0b35218963b4af7bb4db4379975bafeee785f61a05cd34ecbbe",
+      "commitment_nonce": "1cda0fbab3630b72ba4ead3dd65f59e06b3cf952d2e246f0c2fea4668c920717",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-24T17:11:50.611778Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2856",
       "first_observation": {
         "observed_at": "2026-12-24T17:12:06.599158Z",
         "parent_commit": "ca5652b9ec7d8289e5cde8691773bdfb7dc5ab9f",
         "run": "https://github.com/0xinsider/picks/actions/runs/51631899661"
-      }
+      },
+      "kickoff": "2026-12-24T18:00:00Z",
+      "resolved_at": "2026-12-24T20:35:46.346189Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.495000",
+        "condition_id": "0x0251ef456f1796a55a275341b55df47ffe000300000000000000000000000200",
+        "kickoff": "2026-12-24T18:00:00Z",
+        "pick_date": "2026-12-24",
+        "pick_id": "2856",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Ceramica Cleopatra Club vs. El Ahly SC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2856",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-24T20:35:46.346189Z",
+          "parent_commit": "41f90c59ce636597d65806fc21abc9345cd6c153",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51662703978"
+        }
+      ]
     },
     {
       "pick_rank": 3,
