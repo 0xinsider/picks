@@ -14,16 +14,41 @@
       "season_label": "Season I",
       "season_number": 1680,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "c9debe95aee16f6fa7a2789025c114f407cd7283a406ac14ab50e961112cb9e8",
+      "commitment_nonce": "105c922e04daeb69787d9d96df66979b2760cceaad7cf8c1ee9aa89d5d0571f3",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-23T21:00:04.966612Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2843",
       "first_observation": {
         "observed_at": "2026-12-23T21:00:20.959201Z",
         "parent_commit": "39778b63bfbf06532acf6c7faa0053048e7f1c7e",
         "run": "https://github.com/0xinsider/picks/actions/runs/51436889536"
-      }
+      },
+      "kickoff": "2026-12-23T22:30:00Z",
+      "resolved_at": "2026-12-24T03:38:51.000285Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x01c7c27aecf25ffa68d6e44ecacc764156000000000000000000000000000000",
+        "kickoff": "2026-12-23T22:30:00Z",
+        "pick_date": "2026-12-23",
+        "pick_id": "2843",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "UTSA vs. Air Force",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2843",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-24T03:38:51.000285Z",
+          "parent_commit": "55c1f3ebf555f040fdbc108260c55f8988b49f1d",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51502191704"
+        }
+      ]
     },
     {
       "pick_rank": 2,
