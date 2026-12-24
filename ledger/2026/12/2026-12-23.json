@@ -332,16 +332,41 @@
       "season_label": "Season I",
       "season_number": 1687,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "ecd9296c385b54137cfb3c747d7ae088adfb656a44dd7fbf1a5accf6dd1b6ed6",
+      "commitment_nonce": "7bc33dcc70c57cba27653482c74c011a494e7fb0092ddc5a42ebaa3ca271408e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-24T00:01:00.712001Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2850",
       "first_observation": {
         "observed_at": "2026-12-24T00:01:21.716122Z",
         "parent_commit": "d4df482c570b1c3a38847747ff0bc23ba37ecafe",
         "run": "https://github.com/0xinsider/picks/actions/runs/51468895784"
-      }
+      },
+      "kickoff": "2026-12-24T01:00:00Z",
+      "resolved_at": "2026-12-24T03:47:40.715124Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.565000",
+        "condition_id": "0x017239318f758ab32892bdc02c60dbf0d0000000000000000000000000000000",
+        "kickoff": "2026-12-24T01:00:00Z",
+        "pick_date": "2026-12-23",
+        "pick_id": "2850",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Thunder",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Thunder vs. Pelicans",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2850",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-24T03:47:40.715124Z",
+          "parent_commit": "4768c7989ffbde4b6c15cb4bad23f7ef7f1ac6e7",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51503462791"
+        }
+      ]
     },
     {
       "pick_rank": 9,
@@ -405,16 +430,41 @@
       "season_label": "Season I",
       "season_number": 1689,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "cd72971fdba29d259679b471c24cff6156d045be6122762990c6c8b59e263c01",
+      "commitment_nonce": "ba5b1ff38bc02be624ed2e33fcbe8444d75018a14c6f581beaf6e74132f4f3a8",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-24T00:01:00.734326Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2852",
       "first_observation": {
         "observed_at": "2026-12-24T00:01:21.716122Z",
         "parent_commit": "d4df482c570b1c3a38847747ff0bc23ba37ecafe",
         "run": "https://github.com/0xinsider/picks/actions/runs/51468895784"
-      }
+      },
+      "kickoff": "2026-12-24T01:00:00Z",
+      "resolved_at": "2026-12-24T03:47:50.363402Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.565000",
+        "condition_id": "0x01c8b72479dc590a6ad06ff7137d1340f1000000000000000000000000000000",
+        "kickoff": "2026-12-24T01:00:00Z",
+        "pick_date": "2026-12-23",
+        "pick_id": "2852",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Thunder vs. Pelicans",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2852",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-24T03:47:50.363402Z",
+          "parent_commit": "4768c7989ffbde4b6c15cb4bad23f7ef7f1ac6e7",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51503462791"
+        }
+      ]
     },
     {
       "pick_rank": 11,
