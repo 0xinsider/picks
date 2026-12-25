@@ -87,16 +87,41 @@
       "season_label": "Season I",
       "season_number": 1694,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "0852f82118c4cf0e79fdc8c6672cb9ea6d947c9ec9c4275d0d6cce5ed464e020",
+      "commitment_nonce": "65903113106b3e2bfc3ddcbd2eb6dc07af7a7355d29ec3d20850004a88ee1d8e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-24T18:00:05.352452Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2857",
       "first_observation": {
         "observed_at": "2026-12-24T18:00:27.640908Z",
         "parent_commit": "99335cfb4abcccdc11327f711c231197dbc42356",
         "run": "https://github.com/0xinsider/picks/actions/runs/51639469644"
-      }
+      },
+      "kickoff": "2026-12-24T19:30:00Z",
+      "resolved_at": "2026-12-25T01:04:47.978319Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.515000",
+        "condition_id": "0x017b85d754ed3a54bc98160910d8cfb90b000000000000000000000000000000",
+        "kickoff": "2026-12-24T19:30:00Z",
+        "pick_date": "2026-12-24",
+        "pick_id": "2857",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Wyoming",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Wyoming vs. Tulane",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2857",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-25T01:04:47.978319Z",
+          "parent_commit": "fca73db85784de830b5bd297fd5628db18df1a42",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51698805114"
+        }
+      ]
     },
     {
       "pick_rank": 4,
