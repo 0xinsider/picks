@@ -14,16 +14,41 @@
       "season_label": "Season I",
       "season_number": 1698,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "7d6ed8752fce4e27a94d4259b7705e91abda1bac5f91fd3f68e8dd9326cbc01e",
+      "commitment_nonce": "1f765ca3ae4e12b5a66c2da12990790171b1f85119310865fa73c4eac3694144",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-25T16:00:03.482228Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2861",
       "first_observation": {
         "observed_at": "2026-12-25T16:00:24.043195Z",
         "parent_commit": "09114e5fea2ca0677e12aadd237e7cfb543b8ec6",
         "run": "https://github.com/0xinsider/picks/actions/runs/51811030982"
-      }
+      },
+      "kickoff": "2026-12-25T17:00:00Z",
+      "resolved_at": "2026-12-25T20:11:02.314814Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.485000",
+        "condition_id": "0x0107487a49bd66c27d57ce1b7488837293000000000000000000000000000000",
+        "kickoff": "2026-12-25T17:00:00Z",
+        "pick_date": "2026-12-25",
+        "pick_id": "2861",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Knicks",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Spurs vs. Knicks",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2861",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-25T20:11:02.314814Z",
+          "parent_commit": "c0fd7dba2264cf7e63bd047ea29a576d1d1529f0",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51841525634"
+        }
+      ]
     },
     {
       "pick_rank": 2,
