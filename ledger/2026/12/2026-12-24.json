@@ -234,16 +234,41 @@
       "season_label": "Season I",
       "season_number": 1697,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "0117eea181ccad369ba3067811f93acc4d3c2dbe56cb8da9cfc1c4d974576b26",
+      "commitment_nonce": "e76af88ee15206c5b12c33bc9e0905ef442251282293315883b6a51a072b9812",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-25T00:20:33.945843Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2860",
       "first_observation": {
         "observed_at": "2026-12-25T00:20:49.801675Z",
         "parent_commit": "d6c46aee97394e8c0787a4863fd0cdfd36135407",
         "run": "https://github.com/0xinsider/picks/actions/runs/51693079834"
-      }
+      },
+      "kickoff": "2026-12-25T01:15:00Z",
+      "resolved_at": "2026-12-25T04:37:48.143548Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.555000",
+        "condition_id": "0x0162b9c477029bbccb929f702fa792ba36000000000000000000000000000000",
+        "kickoff": "2026-12-25T01:15:00Z",
+        "pick_date": "2026-12-24",
+        "pick_id": "2860",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Texans vs. Eagles",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2860",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-25T04:37:48.143548Z",
+          "parent_commit": "8fd69a6853aee6bcaa2b43ec0f7be69bcc5613b8",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51725764300"
+        }
+      ]
     }
   ]
 }
