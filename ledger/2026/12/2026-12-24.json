@@ -14,16 +14,41 @@
       "season_label": "Season I",
       "season_number": 1692,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "6da5439825f305103c2d5df745fde77a5f89fc54356559b1384e722d4fb97748",
+      "commitment_nonce": "6c8ff8ade0fde52fed41fb6dc3142acc277a8710c2100ae0fbc0fbe73bdfd948",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-24T17:00:24.148691Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2855",
       "first_observation": {
         "observed_at": "2026-12-24T17:00:43.361623Z",
         "parent_commit": "f045f3f6e8632591ac5f30a21c23b843ff22359c",
         "run": "https://github.com/0xinsider/picks/actions/runs/51630034983"
-      }
+      },
+      "kickoff": "2026-12-24T18:30:00Z",
+      "resolved_at": "2026-12-25T01:06:22.034858Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.735000",
+        "condition_id": "0x01b8d057f0c4441b0fe88cca6db150620a000000000000000000000000000000",
+        "kickoff": "2026-12-24T18:30:00Z",
+        "pick_date": "2026-12-24",
+        "pick_id": "2855",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Paul",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Boxing: Jake Paul vs. Cédric Doumbé",
+      "category": "Boxing",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2855",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-25T01:06:22.034858Z",
+          "parent_commit": "a5237c9f5309f6aa50e2d511eeb2069a4c693559",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51699011662"
+        }
+      ]
     },
     {
       "pick_rank": 2,
@@ -136,16 +161,41 @@
       "season_label": "Season I",
       "season_number": 1695,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "c5023f2e5e61eccd3ac5788b39395033fc6b6f62a7930fcd576b5a389d342992",
+      "commitment_nonce": "1df0550b8f297124af765ff35c135cdfa4d8475ec95921e96427890c651946f8",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-24T18:00:05.371838Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2858",
       "first_observation": {
         "observed_at": "2026-12-24T18:00:27.640908Z",
         "parent_commit": "99335cfb4abcccdc11327f711c231197dbc42356",
         "run": "https://github.com/0xinsider/picks/actions/runs/51639469644"
-      }
+      },
+      "kickoff": "2026-12-24T19:30:00Z",
+      "resolved_at": "2026-12-25T01:06:20.771769Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.555000",
+        "condition_id": "0x01d22ce1e22b716ee1b76e77a0633d403d000000000000000000000000000000",
+        "kickoff": "2026-12-24T19:30:00Z",
+        "pick_date": "2026-12-24",
+        "pick_id": "2858",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Wyoming",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Wyoming vs. Tulane",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2858",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-25T01:06:20.771769Z",
+          "parent_commit": "a5237c9f5309f6aa50e2d511eeb2069a4c693559",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51699011662"
+        }
+      ]
     },
     {
       "pick_rank": 5,
