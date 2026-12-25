@@ -210,16 +210,41 @@
       "season_label": "Season I",
       "season_number": 1696,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "462972a857821354d05b7fd21992bb85bcd7a41061c83b57fec1f643016ab3f0",
+      "commitment_nonce": "ce266439bf106d37653c6001e357190fde2be1769b324611bccda68cc23b4264",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-24T22:36:50.591411Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2859",
       "first_observation": {
         "observed_at": "2026-12-24T22:37:09.914544Z",
         "parent_commit": "083ad934eb51d55d2d452a13471288964e91ce1b",
         "run": "https://github.com/0xinsider/picks/actions/runs/51679546035"
-      }
+      },
+      "kickoff": "2026-12-25T00:00:00Z",
+      "resolved_at": "2026-12-25T05:33:48.130944Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.420000",
+        "condition_id": "0x014c145722263ee95eb55e9e2e6c72bb19000000000000000000000000000000",
+        "kickoff": "2026-12-25T00:00:00Z",
+        "pick_date": "2026-12-24",
+        "pick_id": "2859",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "San Diego State",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "San Diego State vs. UNLV",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2859",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-25T05:33:48.130944Z",
+          "parent_commit": "12ec502ca4d5244a5231b8d691427720b0e72618",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51732743888"
+        }
+      ]
     },
     {
       "pick_rank": 6,
