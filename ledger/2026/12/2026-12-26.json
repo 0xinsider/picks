@@ -161,16 +161,41 @@
       "season_label": "Season I",
       "season_number": 1705,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "82fed9280868f0750eef46619ede6c434a5435f82c0291ca9cdc5a24efe3a341",
+      "commitment_nonce": "bd84655a415c18031a9d3147f7a4080e88dc0fb6787f0dbba1535e8809a5b13d",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-26T16:40:24.074652Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2869",
       "first_observation": {
         "observed_at": "2026-12-26T16:40:47.846706Z",
         "parent_commit": "820cf4e8053ec3d443b8e900804ef524f02ea3d7",
         "run": "https://github.com/0xinsider/picks/actions/runs/51976840644"
-      }
+      },
+      "kickoff": "2026-12-26T17:00:00Z",
+      "resolved_at": "2026-12-26T22:24:48.725835Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.495000",
+        "condition_id": "0x0148cfee67222478e5c8a2615c5262ee73000000000000000000000000000000",
+        "kickoff": "2026-12-26T17:00:00Z",
+        "pick_date": "2026-12-26",
+        "pick_id": "2869",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Virginia",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Virginia vs. Northwestern",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2869",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-26T22:24:48.725835Z",
+          "parent_commit": "6c2580182a52d6dbdfbac25106b8176d388c02da",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52017780181"
+        }
+      ]
     },
     {
       "pick_rank": 6,
