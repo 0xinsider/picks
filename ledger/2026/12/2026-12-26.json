@@ -14,16 +14,41 @@
       "season_label": "Season I",
       "season_number": 1702,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "ecce2cf474f49f8b93f57a59362450d0465f208f303b0df4fd91d544d39c9c84",
+      "commitment_nonce": "a33d6b98b8e1082c99d18f16e65e65cc8e8e8e18c190fd34f5c5e371838f17cf",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-26T11:15:06.100915Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2865",
       "first_observation": {
         "observed_at": "2026-12-26T11:15:23.232107Z",
         "parent_commit": "0374ab73815fbe8be8c36920d8c1cc265f515e98",
         "run": "https://github.com/0xinsider/picks/actions/runs/51939751889"
-      }
+      },
+      "kickoff": "2026-12-26T12:30:00Z",
+      "resolved_at": "2026-12-26T14:43:39.736541Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.545000",
+        "condition_id": "0x021683ae1a79dec472e3e7fb3ceaf7c35b000300000000000000000000000000",
+        "kickoff": "2026-12-26T12:30:00Z",
+        "pick_date": "2026-12-26",
+        "pick_id": "2865",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Aston Villa FC vs. Leeds United FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2865",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-26T14:43:39.736541Z",
+          "parent_commit": "71d488fa8a7a6e8fd448e0a636c78631f87845f6",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51962985379"
+        }
+      ]
     },
     {
       "pick_rank": 3,
