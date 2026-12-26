@@ -381,16 +381,41 @@
       "season_label": "Season I",
       "season_number": 1710,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "18f0e9c24c355a00d0ccbd50ae0bcbd6df977d1d59acef36926d7277afd9468a",
+      "commitment_nonce": "ef455e2252d579687f82366e18c9a204893f4900b5e25d8b087b0a79a3d0238f",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-26T20:20:05.422701Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2874",
       "first_observation": {
         "observed_at": "2026-12-26T20:20:25.089485Z",
         "parent_commit": "4198d9763dcf4fc3f3d873568c7ed1fd473b0b9d",
         "run": "https://github.com/0xinsider/picks/actions/runs/52003251491"
-      }
+      },
+      "kickoff": "2026-12-26T20:30:00Z",
+      "resolved_at": "2026-12-26T23:16:57.396759Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.485000",
+        "condition_id": "0x01b7cb0f29628b635cb0209aa3d83fe8ed000000000000000000000000000000",
+        "kickoff": "2026-12-26T20:30:00Z",
+        "pick_date": "2026-12-26",
+        "pick_id": "2874",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Hornets",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Hornets vs. Hawks",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2874",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-26T23:16:57.396759Z",
+          "parent_commit": "3a1bccc8dc630df92c5e723e264f554bfd50fb8a",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52023667165"
+        }
+      ]
     },
     {
       "pick_rank": 11,
