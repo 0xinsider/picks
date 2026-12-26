@@ -161,16 +161,41 @@
       "season_label": "Season I",
       "season_number": 1701,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "bda449c196142c56e0ff5b86f702b49ded5f159f8e9fe8beeab2d2d397c23957",
+      "commitment_nonce": "d936dcb5a39664947be835ebd8c72ea746f119201f8fd3bb085ead4d6dbcbe68",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-26T03:00:06.350333Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2864",
       "first_observation": {
         "observed_at": "2026-12-26T03:00:26.080343Z",
         "parent_commit": "ef4db1d106f2c5467232468e83d6dd519c96d1b9",
         "run": "https://github.com/0xinsider/picks/actions/runs/51887380469"
-      }
+      },
+      "kickoff": "2026-12-26T03:30:00Z",
+      "resolved_at": "2026-12-26T06:25:12.836439Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.405000",
+        "condition_id": "0x01b44d6673e83736ba07f22fabf73fe3e1000000000000000000000000000000",
+        "kickoff": "2026-12-26T03:30:00Z",
+        "pick_date": "2026-12-25",
+        "pick_id": "2864",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Warriors",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Nuggets vs. Warriors",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2864",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-26T06:25:12.836439Z",
+          "parent_commit": "03fa5cc7f2a5f7693cab1f4c55d364d5d485fe46",
+          "run": "https://github.com/0xinsider/picks/actions/runs/51908947347"
+        }
+      ]
     }
   ]
 }
