@@ -307,16 +307,41 @@
       "season_label": "Season I",
       "season_number": 1709,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "ada040a40ecfe24faa8c653ccece8eca163bf1d497fd1a072d82330239a5ba9b",
+      "commitment_nonce": "03a207ebf135f5926b0bb5659d1c06b23a6c37db5f0571a07511dfa9ab9cb0dd",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-26T19:00:05.331123Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2873",
       "first_observation": {
         "observed_at": "2026-12-26T19:00:23.049213Z",
         "parent_commit": "7f3504a912ab35a5dafe9323b4024cc1f222ff3d",
         "run": "https://github.com/0xinsider/picks/actions/runs/51993695611"
-      }
+      },
+      "kickoff": "2026-12-26T20:00:00Z",
+      "resolved_at": "2026-12-26T22:19:55.336258Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.595000",
+        "condition_id": "0x01937f26a4253418c3f210d5e213b849ca000000000000000000000000000000",
+        "kickoff": "2026-12-26T20:00:00Z",
+        "pick_date": "2026-12-26",
+        "pick_id": "2873",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Newcastle United FC vs. Manchester City FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2873",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-26T22:19:55.336258Z",
+          "parent_commit": "55bec88e43a540e41819038cbcde547b30329fb5",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52017205692"
+        }
+      ]
     },
     {
       "pick_rank": 10,
