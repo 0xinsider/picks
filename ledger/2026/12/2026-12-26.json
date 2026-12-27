@@ -602,16 +602,41 @@
       "season_label": "Season I",
       "season_number": 1714,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "1b3d97470c4f64f39805de45680ba1d73866bddbc363e45ac66d257570157e79",
+      "commitment_nonce": "4c9ce6c07e170e0c532da22b9befb9553de2b1a2030f92bca2cc7b65c40f0769",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-26T23:10:06.174857Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2878",
       "first_observation": {
         "observed_at": "2026-12-26T23:10:20.601343Z",
         "parent_commit": "986c8917b55a8499a13451da06cf9964e020ed13",
         "run": "https://github.com/0xinsider/picks/actions/runs/52022890625"
-      }
+      },
+      "kickoff": "2026-12-27T00:00:00Z",
+      "resolved_at": "2026-12-27T03:20:55.294721Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.575000",
+        "condition_id": "0x0181c49ea3f0c6f790f3dcc14a9ac6c9dd000000000000000000000000000000",
+        "kickoff": "2026-12-27T00:00:00Z",
+        "pick_date": "2026-12-26",
+        "pick_id": "2878",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Montreal Canadiens",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Toronto Maple Leafs vs. Montreal Canadiens",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2878",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-27T03:20:55.294721Z",
+          "parent_commit": "897531e2d6c318cab8cf60b9d241f211164f3c07",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52049918882"
+        }
+      ]
     },
     {
       "pick_rank": 15,
