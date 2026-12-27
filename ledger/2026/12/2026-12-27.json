@@ -161,16 +161,41 @@
       "season_label": "Season I",
       "season_number": 1721,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "efd2a93bee74d6ae3d95644b62044e8273d95e486335f4ef2ed6843cbb3e9cf5",
+      "commitment_nonce": "7db4d16405d241e31709a5af0d736724a59224ce44ccdde2db636ea1ad11251c",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-27T16:48:30.041406Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2885",
       "first_observation": {
         "observed_at": "2026-12-27T16:48:43.196705Z",
         "parent_commit": "b28f83d7fdd1259b1553f1b45c9aa45167c374fe",
         "run": "https://github.com/0xinsider/picks/actions/runs/52140180029"
-      }
+      },
+      "kickoff": "2026-12-27T18:00:00Z",
+      "resolved_at": "2026-12-27T21:29:59.958812Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.715000",
+        "condition_id": "0x01d7a1d8e0556cb6b3a6b389791eaced94000000000000000000000000000000",
+        "kickoff": "2026-12-27T18:00:00Z",
+        "pick_date": "2026-12-27",
+        "pick_id": "2885",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Cardinals",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Cardinals vs. Saints",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2885",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-27T21:29:59.958812Z",
+          "parent_commit": "572de0dc2fea6ddc74f57a5b6ff36c6fc7abaccb",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52174334213"
+        }
+      ]
     },
     {
       "pick_rank": 5,
