@@ -455,16 +455,41 @@
       "season_label": "Season I",
       "season_number": 1711,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "1f30da82df328ba2470c31b165c43bceff77330db8b50998383eb075a1224aa5",
+      "commitment_nonce": "ba948bb3f30a01e6439454ea7bae6239e51679c36a23893eec07935045bfd9d0",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-26T21:04:03.484217Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2875",
       "first_observation": {
         "observed_at": "2026-12-26T21:04:20.426617Z",
         "parent_commit": "85d46a4f446f253e059f41c8cd15888bc29390e4",
         "run": "https://github.com/0xinsider/picks/actions/runs/52008388984"
-      }
+      },
+      "kickoff": "2026-12-26T21:30:00Z",
+      "resolved_at": "2026-12-27T00:58:44.614584Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.715000",
+        "condition_id": "0x019a05f8ffb775f480cf657f8b91d41860000000000000000000000000000000",
+        "kickoff": "2026-12-26T21:30:00Z",
+        "pick_date": "2026-12-26",
+        "pick_id": "2875",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Colts",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Bengals vs. Colts",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2875",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-27T00:58:44.614584Z",
+          "parent_commit": "e5160b48ae5d66de544aae951f9680d5fd9c1c9c",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52034895147"
+        }
+      ]
     },
     {
       "pick_rank": 12,
