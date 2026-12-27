@@ -63,16 +63,41 @@
       "season_label": "Season I",
       "season_number": 1719,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "7bb2988101786603576a1c2252051671bb250a85e925155735cb8056529f9155",
+      "commitment_nonce": "431de33c3ab2751b6ebb29a224b3e2a62e66674c23b4bf0bc12f579a60dd40da",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-27T13:22:01.506787Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2883",
       "first_observation": {
         "observed_at": "2026-12-27T13:22:21.593770Z",
         "parent_commit": "d9dc512816b004265f0448cac7340d05aca09845",
         "run": "https://github.com/0xinsider/picks/actions/runs/52114877934"
-      }
+      },
+      "kickoff": "2026-12-27T14:00:00Z",
+      "resolved_at": "2026-12-27T16:16:06.082415Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.405000",
+        "condition_id": "0x02eaa661e201325f7dd47d3314a43709ab000300000000000000000000000200",
+        "kickoff": "2026-12-27T14:00:00Z",
+        "pick_date": "2026-12-27",
+        "pick_id": "2883",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Coventry City FC vs. Chelsea FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2883",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-27T16:16:06.082415Z",
+          "parent_commit": "c04f9b21a3fa0891097722629416944899a49192",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52136177759"
+        }
+      ]
     },
     {
       "pick_rank": 3,
