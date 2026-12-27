@@ -234,16 +234,41 @@
       "season_label": "Season I",
       "season_number": 1723,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "f7777d17b4ec5edbd9b1685d32f00429eb8ed7692c33f640c18872eb5d3087a9",
+      "commitment_nonce": "1a37eb0e2809071b8cde7f0e4f6d8eafe5a2ba7255b94d29c3ced364c56c773e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-27T18:01:00.027035Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2887",
       "first_observation": {
         "observed_at": "2026-12-27T18:01:34.352385Z",
         "parent_commit": "7a2fe1ab335f5e7cd0c1f5439e4e2a545e14f028",
         "run": "https://github.com/0xinsider/picks/actions/runs/52149080454"
-      }
+      },
+      "kickoff": "2026-12-27T19:00:00Z",
+      "resolved_at": "2026-12-27T21:13:49.815291Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.675000",
+        "condition_id": "0x02eec53f2097b0c508a8634cea4f863368000300000000000000000000000200",
+        "kickoff": "2026-12-27T19:00:00Z",
+        "pick_date": "2026-12-27",
+        "pick_id": "2887",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Crystal Palace FC vs. Arsenal FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2887",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-27T21:13:49.815291Z",
+          "parent_commit": "5264f78fb0591942b2c51e71f3a381efc24717ea",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52172413813"
+        }
+      ]
     },
     {
       "pick_rank": 7,
