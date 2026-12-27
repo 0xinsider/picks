@@ -308,16 +308,41 @@
       "season_label": "Season I",
       "season_number": 1708,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "f817765d22747f7b7378c074b293cbb09482812a2246b96b3abc7aa57a4c5d4d",
+      "commitment_nonce": "b6b1e17677c3f7e530380a4c267ed8bfe1b8eb2545a875e6009496ac3c5d2517",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-26T18:03:03.930688Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2872",
       "first_observation": {
         "observed_at": "2026-12-26T18:03:22.219906Z",
         "parent_commit": "dfbd84c16489e4478aec2b6a16b75bd5b2f127f7",
         "run": "https://github.com/0xinsider/picks/actions/runs/51986798918"
-      }
+      },
+      "kickoff": "2026-12-26T19:00:00Z",
+      "resolved_at": "2026-12-27T00:54:53.809026Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.485000",
+        "condition_id": "0x01978f6b3fbe62ed325a27fcf0dcee4cdf000000000000000000000000000000",
+        "kickoff": "2026-12-26T19:00:00Z",
+        "pick_date": "2026-12-26",
+        "pick_id": "2872",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "James Madison",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "James Madison vs. Pittsburgh",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2872",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-27T00:54:53.809026Z",
+          "parent_commit": "dc28191fbf1dbdec40a052ce73e2844e48d541c3",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52034492561"
+        }
+      ]
     },
     {
       "pick_rank": 9,
