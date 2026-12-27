@@ -700,16 +700,41 @@
       "season_label": "Season I",
       "season_number": 1716,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "972d19f78a13b3c72fbdf6ef6963840ad64c15a0a4ebf096bab9f8e996a89a9e",
+      "commitment_nonce": "392e1f7472fe2040c9c0caba6c44c264188bef402ca9353e2b38195bb96e5c76",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-26T23:55:05.563996Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2880",
       "first_observation": {
         "observed_at": "2026-12-26T23:55:21.405012Z",
         "parent_commit": "d52255a645beadc8d5830cfb21309f566bb547eb",
         "run": "https://github.com/0xinsider/picks/actions/runs/52027924966"
-      }
+      },
+      "kickoff": "2026-12-27T00:30:00Z",
+      "resolved_at": "2026-12-27T05:54:46.730214Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x012414a8e1c8565c23fa0d7485586ec825000000000000000000000000000000",
+        "kickoff": "2026-12-27T00:30:00Z",
+        "pick_date": "2026-12-26",
+        "pick_id": "2880",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Minnesota",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Minnesota vs. UCF",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2880",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-27T05:54:46.730214Z",
+          "parent_commit": "1282302dd87cac751d440af5124defce6b7d7bc6",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52065492541"
+        }
+      ]
     },
     {
       "pick_rank": 17,
