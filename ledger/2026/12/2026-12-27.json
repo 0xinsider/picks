@@ -14,16 +14,41 @@
       "season_label": "Season I",
       "season_number": 1718,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "530ab81151acadf508aae85acad4073d1ee19910ae2faa5373b32bfcf9258db2",
+      "commitment_nonce": "2beadf8663d321e977cb47666bd6fd1f7bf67f29974f4cb9f639ef6524bfc5e4",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-27T11:18:21.838506Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2882",
       "first_observation": {
         "observed_at": "2026-12-27T11:18:38.917215Z",
         "parent_commit": "91f6b533f0be36d74ddecf58c6d3e885af6939c3",
         "run": "https://github.com/0xinsider/picks/actions/runs/52100541495"
-      }
+      },
+      "kickoff": "2026-12-27T12:30:00Z",
+      "resolved_at": "2026-12-27T15:00:40.285372Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.455000",
+        "condition_id": "0x02cbe565177c2988bff6a63ab9df409474000300000000000000000000000000",
+        "kickoff": "2026-12-27T12:30:00Z",
+        "pick_date": "2026-12-27",
+        "pick_id": "2882",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "RSC Anderlecht vs. St. Truidense VV",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2882",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-27T15:00:40.285372Z",
+          "parent_commit": "f7d820ebe89e417f140b72f2a3aab5d818a1f791",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52126757000"
+        }
+      ]
     },
     {
       "pick_rank": 2,
