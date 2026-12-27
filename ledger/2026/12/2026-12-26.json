@@ -504,16 +504,41 @@
       "season_label": "Season I",
       "season_number": 1712,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "2264da254a4d21850f633402ab6bd07ac1721ff02c3d9b936afdc25e6ec06a90",
+      "commitment_nonce": "5d73db745a5eea862435fd4b62db5ffc28e73377e0479d657d0bd8493157449b",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-26T22:00:08.726659Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2876",
       "first_observation": {
         "observed_at": "2026-12-26T22:00:28.961114Z",
         "parent_commit": "61a70ba12a386861b2ba92fa40118d08c6f5d45e",
         "run": "https://github.com/0xinsider/picks/actions/runs/52014878490"
-      }
+      },
+      "kickoff": "2026-12-26T23:00:00Z",
+      "resolved_at": "2026-12-27T01:57:06.217575Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.445000",
+        "condition_id": "0x01d4676b8ce3b46aab0b8d76371d98056c000000000000000000000000000000",
+        "kickoff": "2026-12-26T23:00:00Z",
+        "pick_date": "2026-12-26",
+        "pick_id": "2876",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Pelicans",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Pelicans vs. Nets",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2876",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-27T01:57:06.217575Z",
+          "parent_commit": "948cd231f364bfec07f93f0a3b7f71094b0b0169",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52041116883"
+        }
+      ]
     },
     {
       "pick_rank": 13,
