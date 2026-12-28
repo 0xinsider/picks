@@ -626,16 +626,41 @@
       "season_label": "Season I",
       "season_number": 1731,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "911c2ead5cd4760942ba29a368fe027554e7a5ebf103ef54f2d90e45f41dabb3",
+      "commitment_nonce": "da5f09aa5d1811c068f62c6fa0ff099fbaac1b72aa51a743e2d1438cb6c28215",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-28T01:04:23.772360Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2895",
       "first_observation": {
         "observed_at": "2026-12-28T01:04:41.380251Z",
         "parent_commit": "4f8bde68286c89c673f9e73f8c2cd13b7739370d",
         "run": "https://github.com/0xinsider/picks/actions/runs/52199497575"
-      }
+      },
+      "kickoff": "2026-12-28T01:30:00Z",
+      "resolved_at": "2026-12-28T04:18:54.835173Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.495000",
+        "condition_id": "0x0119c49606452ac427047ee111115f0983000000000000000000000000000000",
+        "kickoff": "2026-12-28T01:30:00Z",
+        "pick_date": "2026-12-27",
+        "pick_id": "2895",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Timberwolves vs. Warriors",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2895",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-28T04:18:54.835173Z",
+          "parent_commit": "6cfcd551862542eb7dde9e5dcc0475db89840504",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52223221064"
+        }
+      ]
     }
   ]
 }
