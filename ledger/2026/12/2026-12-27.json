@@ -553,16 +553,41 @@
       "season_label": "Season I",
       "season_number": 1729,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "d7a6583af253f31fa0bc4d737c24d9e5d7f908b7c6fe123592feecb8688b302e",
+      "commitment_nonce": "62050f42b702419b6fc6f353aef37512a9c4ae2b7034077f2a07b6c040c2ad2e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-27T23:00:05.782283Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2893",
       "first_observation": {
         "observed_at": "2026-12-27T23:00:27.375487Z",
         "parent_commit": "bf03e66543eb816a406cd7609a9a07d88aedc687",
         "run": "https://github.com/0xinsider/picks/actions/runs/52184869707"
-      }
+      },
+      "kickoff": "2026-12-28T00:00:00Z",
+      "resolved_at": "2026-12-28T02:36:01.319556Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.365000",
+        "condition_id": "0x0170166ccc640a099f43760ce0426eba34000000000000000000000000000000",
+        "kickoff": "2026-12-28T00:00:00Z",
+        "pick_date": "2026-12-27",
+        "pick_id": "2893",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Hawks",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Hawks vs. Spurs",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2893",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-28T02:36:01.319556Z",
+          "parent_commit": "20aa8e61078dad9845cc77e468681ce01f3778fe",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52210675072"
+        }
+      ]
     },
     {
       "pick_rank": 13,
