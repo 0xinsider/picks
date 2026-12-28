@@ -602,16 +602,41 @@
       "season_label": "Season I",
       "season_number": 1730,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "ecd89042ebe3ecdf7a1678bb6c7ceb67cb514765ab47308dc6c9b734cc37e5a8",
+      "commitment_nonce": "6012438032d4aaeb4d1ceac552a32bfe094c3ed0f36908da176d3ca7635b9270",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-28T00:25:03.504625Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2894",
       "first_observation": {
         "observed_at": "2026-12-28T00:25:22.768556Z",
         "parent_commit": "b5c4ea1f3ad533d87f073ee8cd8d8e56942a978f",
         "run": "https://github.com/0xinsider/picks/actions/runs/52194720697"
-      }
+      },
+      "kickoff": "2026-12-28T01:20:00Z",
+      "resolved_at": "2026-12-28T04:57:40.619419Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.615000",
+        "condition_id": "0x01a1ba3f18ae2f42ddfd3f6351edff13db000000000000000000000000000000",
+        "kickoff": "2026-12-28T01:20:00Z",
+        "pick_date": "2026-12-27",
+        "pick_id": "2894",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Jaguars",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Jaguars vs. Cowboys",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2894",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-28T04:57:40.619419Z",
+          "parent_commit": "c0f5d72d903a84af0a76289553ab3f2dd097d86c",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52227911864"
+        }
+      ]
     },
     {
       "pick_rank": 14,
