@@ -406,16 +406,41 @@
       "season_label": "Season I",
       "season_number": 1726,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "488d2e54fcce1ab3740662a0f3c590f5994f54f14e46c9190067f1f59ed331dd",
+      "commitment_nonce": "e756b8442d19853f716b2504f850f4139fc79d4036c7ea79e718824b79b3931d",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-27T20:50:48.024214Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2890",
       "first_observation": {
         "observed_at": "2026-12-27T20:51:06.600245Z",
         "parent_commit": "c72bcc625038100df909f7eb31766c2040a33437",
         "run": "https://github.com/0xinsider/picks/actions/runs/52169634957"
-      }
+      },
+      "kickoff": "2026-12-27T21:25:00Z",
+      "resolved_at": "2026-12-28T00:39:37.599525Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.545000",
+        "condition_id": "0x01e0f77a9aee7f8079bdc7cbb00a40f655000000000000000000000000000000",
+        "kickoff": "2026-12-27T21:25:00Z",
+        "pick_date": "2026-12-27",
+        "pick_id": "2890",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "49ers vs. Chiefs",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2890",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-28T00:39:37.599525Z",
+          "parent_commit": "3a04d6cce68a708514443eeaa23c20b378c66d87",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52196494743"
+        }
+      ]
     },
     {
       "pick_rank": 10,
