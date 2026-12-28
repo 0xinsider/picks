@@ -455,16 +455,41 @@
       "season_label": "Season I",
       "season_number": 1727,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "1a92b1c7af1d260ffddcf88d9a944cbd771073f9fb48138ec857ece0d3966525",
+      "commitment_nonce": "6dabcb7682d11b7e9aa02fd56f6f6871e3f0d6111f115c7b7098cce74368ad3e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-27T22:31:59.978091Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2891",
       "first_observation": {
         "observed_at": "2026-12-27T22:32:16.378441Z",
         "parent_commit": "e3bf209c7fe34b887ef0dd65bb610641c42042cd",
         "run": "https://github.com/0xinsider/picks/actions/runs/52181670100"
-      }
+      },
+      "kickoff": "2026-12-27T23:00:00Z",
+      "resolved_at": "2026-12-28T02:01:36.255999Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x01938fba5fb1122ee3eabef1ee4044bac8000000000000000000000000000000",
+        "kickoff": "2026-12-27T23:00:00Z",
+        "pick_date": "2026-12-27",
+        "pick_id": "2891",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Hornets",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Hornets vs. Heat",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2891",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-28T02:01:36.255999Z",
+          "parent_commit": "76257c0a21b476b6ffe4686287d3ad4f85e92b02",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52206388861"
+        }
+      ]
     },
     {
       "pick_rank": 11,
