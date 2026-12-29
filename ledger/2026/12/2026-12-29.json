@@ -136,16 +136,41 @@
       "season_label": "Season I",
       "season_number": 1742,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "20b5d5d4890ba76236e99524bc07fda03e4042021d56da607015d6fba752f582",
+      "commitment_nonce": "9699d3c3cfb0c8fc175e15110333fe06174687d6a9270abde941ec8a8ed29213",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-29T20:26:21.341354Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2908",
       "first_observation": {
         "observed_at": "2026-12-29T20:26:46.191059Z",
         "parent_commit": "bb4498eab2a0f10c533d00d1ccdf70587bfa1364",
         "run": "https://github.com/0xinsider/picks/actions/runs/52606855466"
-      }
+      },
+      "kickoff": "2026-12-29T20:45:00Z",
+      "resolved_at": "2026-12-29T23:21:50.121667Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.585000",
+        "condition_id": "0x024bab8bfd9eb08d956dcb1f2bdda29487000300000000000000000000000000",
+        "kickoff": "2026-12-29T20:45:00Z",
+        "pick_date": "2026-12-29",
+        "pick_id": "2908",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Sport Lisboa e Benfica vs. Sporting CP",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2908",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-29T23:21:50.121667Z",
+          "parent_commit": "f579fcf4d05c8fe1f5b04cfd023b9950434aaf10",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52635932244"
+        }
+      ]
     },
     {
       "pick_rank": 5,
