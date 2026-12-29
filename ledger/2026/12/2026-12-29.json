@@ -62,16 +62,41 @@
       "season_label": "Season I",
       "season_number": 1741,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "4aa9c8c5c6047f5cd9e3a25d04178b2f865d3273f2684b764635b62dbff1430f",
+      "commitment_nonce": "faa1069c62ca58a4c6771d8f0e7a15d39419c62e354d2729a8d37638618a2d58",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-29T18:51:50.129488Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2907",
       "first_observation": {
         "observed_at": "2026-12-29T18:52:06.509753Z",
         "parent_commit": "567e639d456894a9a630de93f4720536133d6f87",
         "run": "https://github.com/0xinsider/picks/actions/runs/52590127034"
-      }
+      },
+      "kickoff": "2026-12-29T19:30:00Z",
+      "resolved_at": "2026-12-29T21:40:54.929633Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.555000",
+        "condition_id": "0x025b3e1caebdea313970436d47647c2dc2000300000000000000000000000200",
+        "kickoff": "2026-12-29T19:30:00Z",
+        "pick_date": "2026-12-29",
+        "pick_id": "2907",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2907",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-29T21:40:54.929633Z",
+          "parent_commit": "766c221ca34b1b2c1965137ab1c7b93a6cced285",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52619739103"
+        }
+      ]
     },
     {
       "pick_rank": 4,
