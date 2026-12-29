@@ -38,16 +38,41 @@
       "season_label": "Season I",
       "season_number": 1733,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "8f7f6735bfdcac96cc9ec83e7f9b6345d2fcaaeba5897e4f4ece322f1cc0d799",
+      "commitment_nonce": "816599356bb8a39a140eed6ce525a7bbb488df2bf8f4edb8c936269515ad8d18",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-28T22:30:16.529832Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2897",
       "first_observation": {
         "observed_at": "2026-12-28T22:30:39.288290Z",
         "parent_commit": "a0fb64ca235e477d4a4b7ebd5537c84ed37ef912",
         "run": "https://github.com/0xinsider/picks/actions/runs/52399508527"
-      }
+      },
+      "kickoff": "2026-12-29T00:00:00Z",
+      "resolved_at": "2026-12-29T03:05:41.021966Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.465000",
+        "condition_id": "0x012fe6e1014065370fe60df07408c93dbb000000000000000000000000000000",
+        "kickoff": "2026-12-29T00:00:00Z",
+        "pick_date": "2026-12-28",
+        "pick_id": "2897",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Detroit Red Wings",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Detroit Red Wings vs. Buffalo Sabres",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2897",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-29T03:05:41.021966Z",
+          "parent_commit": "3611e32cf56c0725628b1e3d5335dee3b1ace15f",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52438224309"
+        }
+      ]
     },
     {
       "pick_rank": 3,
