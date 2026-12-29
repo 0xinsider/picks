@@ -185,16 +185,41 @@
       "season_label": "Season I",
       "season_number": 1736,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "0e332872683f5793d8b7fdbe65cdb39c1e6bd0ea7148be35d42117007e5c7a22",
+      "commitment_nonce": "9da119e83032a2a8a1bc675b7f74bd432a7fe9e743443bbbfc6090081de961bd",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-29T00:43:01.047418Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2901",
       "first_observation": {
         "observed_at": "2026-12-29T00:43:21.477683Z",
         "parent_commit": "b34b3f7b9a8785d1fd7d8cfd446b84a0843d9e8e",
         "run": "https://github.com/0xinsider/picks/actions/runs/52419149887"
-      }
+      },
+      "kickoff": "2026-12-29T01:00:00Z",
+      "resolved_at": "2026-12-29T04:00:45.284807Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x01ed6866db53f35b29aefb41ab1c1ee553000000000000000000000000000000",
+        "kickoff": "2026-12-29T01:00:00Z",
+        "pick_date": "2026-12-28",
+        "pick_id": "2901",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Celtics",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Cavaliers vs. Celtics",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2901",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-29T04:00:45.284807Z",
+          "parent_commit": "ee961a9a7b211a51bfa1a40ea0422de38d7d87cb",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52445379225"
+        }
+      ]
     },
     {
       "pick_rank": 7,
