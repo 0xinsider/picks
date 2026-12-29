@@ -38,16 +38,41 @@
       "season_label": "Season I",
       "season_number": 1740,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "7e47a3b3f325dbeefcc50021c6d032dd458b1e32d70a36e341de9cee8855a153",
+      "commitment_nonce": "ee1c6eda49011ece256d7431784b3c23d95c2561572f0795833543fe6bdd711a",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-29T18:15:15.387599Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2906",
       "first_observation": {
         "observed_at": "2026-12-29T18:15:38.206902Z",
         "parent_commit": "5d30c625360d924adc1f1aad85ada8d745d17933",
         "run": "https://github.com/0xinsider/picks/actions/runs/52583515685"
-      }
+      },
+      "kickoff": "2026-12-29T19:30:00Z",
+      "resolved_at": "2026-12-29T21:44:49.359181Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x02348f9f1f93401d65fc8e52a710b58799000300000000000000000000000200",
+        "kickoff": "2026-12-29T19:30:00Z",
+        "pick_date": "2026-12-29",
+        "pick_id": "2906",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Hull City AFC vs. Leeds United FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2906",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-29T21:44:49.359181Z",
+          "parent_commit": "ee959db6b3652b4c62a21b94af6ddd54f51de5f3",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52620386321"
+        }
+      ]
     },
     {
       "pick_rank": 3,
