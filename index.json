@@ -3,7 +3,7 @@
   "verify": "https://github.com/0xinsider/picks/blob/main/VERIFY.md",
   "record": {
     "opened": 1742,
-    "sealed": 1,
+    "sealed": 2,
     "pre_commitment": 250,
     "outage": 145,
     "late_unproven": 11,
@@ -38,7 +38,7 @@
         "season_year": 2026,
         "season_label": "Season I",
         "opened": 1742,
-        "sealed": 1,
+        "sealed": 2,
         "proven": 1336,
         "proven_record": {
           "wins": 700,
@@ -72154,6 +72154,31 @@
         "observed_at": "2026-12-29T17:30:33.276680Z",
         "parent_commit": "64f8b404ba598ec4571816dfea6cf4cabe30ca6b",
         "run": "https://github.com/0xinsider/picks/actions/runs/52575330556"
+      }
+    },
+    {
+      "pick_date": "2026-12-29",
+      "pick_rank": 2,
+      "pick_id": "2906",
+      "publication_order": 2,
+      "is_free_selection": true,
+      "rarity": "sharp",
+      "stake_units": 1.0,
+      "stake_units_display": "1u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1740,
+      "commitment_version": 2,
+      "state": "sealed",
+      "commitment_hash": "7e47a3b3f325dbeefcc50021c6d032dd458b1e32d70a36e341de9cee8855a153",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-29T18:15:15.387599Z",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2906",
+      "first_observation": {
+        "observed_at": "2026-12-29T18:15:38.206902Z",
+        "parent_commit": "5d30c625360d924adc1f1aad85ada8d745d17933",
+        "run": "https://github.com/0xinsider/picks/actions/runs/52583515685"
       }
     }
   ]
