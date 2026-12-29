@@ -234,16 +234,41 @@
       "season_label": "Season I",
       "season_number": 1737,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "07dfbd12c2b4450922cf4a5d2af8e20e237578c5f846bbcf02387c76bf0de7ca",
+      "commitment_nonce": "e346d98e6436bb52fa12159cf6db00916d2c160149aad7200e486cc0ec027c99",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-29T01:47:06.722164Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2902",
       "first_observation": {
         "observed_at": "2026-12-29T01:47:36.930739Z",
         "parent_commit": "79bb17adec8ce64e64f09015f0df19bb131e2e04",
         "run": "https://github.com/0xinsider/picks/actions/runs/52427854046"
-      }
+      },
+      "kickoff": "2026-12-29T02:00:00Z",
+      "resolved_at": "2026-12-29T04:52:52.501729Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.515000",
+        "condition_id": "0x01e155d8e7c44a70e64f9f7be666b8c708000000000000000000000000000000",
+        "kickoff": "2026-12-29T02:00:00Z",
+        "pick_date": "2026-12-28",
+        "pick_id": "2902",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Warriors vs. Suns",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2902",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-29T04:52:52.501729Z",
+          "parent_commit": "6e45e23b46c8e9094cc39abf6e75e9eced372b8e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52452063012"
+        }
+      ]
     },
     {
       "pick_rank": 8,
