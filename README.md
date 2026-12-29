@@ -1,5 +1,5 @@
 <!-- CHART:BEGIN -->
-<a href="https://0xinsider.com/pick-of-the-day"><img src="record.svg" alt="Cumulative profit before fees at 1,000 USD per unit through Dec 27, 2026: +23,491.35 USD on 1,832,500 USD staked. 1718 decided picks, 941W 777L 13V, 54.8% hit rate, +1.3% ROI." width="100%"></a>
+<a href="https://0xinsider.com/pick-of-the-day"><img src="record.svg" alt="Cumulative profit before fees at 1,000 USD per unit through Dec 28, 2026: +24,144.24 USD on 1,833,500 USD staked. 1719 decided picks, 942W 777L 13V, 54.8% hit rate, +1.3% ROI." width="100%"></a>
 <!-- CHART:END -->
 
 # 0xinsider picks
@@ -46,27 +46,27 @@ history, and those are the ones that catch a backdated record.
 ## The record
 
 <!-- RECORD:BEGIN -->
-Record through 2026-12-27.
+Record through 2026-12-28.
 
 | | |
 | --- | --- |
-| Decided picks | 1718 |
-| Record | 941W 777L 13V |
+| Decided picks | 1719 |
+| Record | 942W 777L 13V |
 | Hit rate | 54.8% |
-| Profit at $1,000 per unit, before fees | +23,491.35 USD (+23.49u) on 1,832,500 staked |
+| Profit at $1,000 per unit, before fees | +24,144.24 USD (+24.14u) on 1,833,500 staked |
 | ROI before fees | +1.3% |
 | Withdrawn by the site, left out of the record | 4 |
-| Sealed, not yet settled | 7 |
-| Git-dated before kickoff | 1329 |
+| Sealed, not yet settled | 6 |
+| Git-dated before kickoff | 1330 |
 | No pre-game proof (pre-commitment) | 250 |
 | No pre-game proof (mirror outage) | 145 |
 | No pre-game proof (late public hash) | 11 |
-| Git-dated cohort record | 694W 622L |
-| Git-dated cohort ROI before fees | -2.5% |
+| Git-dated cohort record | 695W 622L |
+| Git-dated cohort ROI before fees | -2.4% |
 
 | Season | Record | Hit rate | Units | Profit before fees | ROI |
 | --- | --- | --- | --- | --- | --- |
-| Season I (2026) | 941W 777L 13V | 54.8% | +23.49u | +23,491.35 USD | +1.3% |
+| Season I (2026) | 942W 777L 13V | 54.8% | +24.14u | +24,144.24 USD | +1.3% |
 
 Recomputed from `ledger/` by `.github/scripts/mirror.py`, not typed in.
 A pick the site withdrew is left out of the record and the money, as on the site;
