@@ -136,16 +136,41 @@
       "season_label": "Season I",
       "season_number": 1735,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "0d4cb21a8c5f331baee8bedefcf82b5ff6ad0d8e6f141ee19708dec83cb37b27",
+      "commitment_nonce": "c6c7b8c91af1538739151a056d97a6a31381a31da67374d561a41172390b539e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-28T23:49:38.455311Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2899",
       "first_observation": {
         "observed_at": "2026-12-28T23:49:57.405681Z",
         "parent_commit": "a65503f5e4f2778bd965052902a36dc1f676742f",
         "run": "https://github.com/0xinsider/picks/actions/runs/52411592934"
-      }
+      },
+      "kickoff": "2026-12-29T00:30:00Z",
+      "resolved_at": "2026-12-29T03:33:29.873875Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.495000",
+        "condition_id": "0x019079803c7b54107b5f5584365319199d000000000000000000000000000000",
+        "kickoff": "2026-12-29T00:30:00Z",
+        "pick_date": "2026-12-28",
+        "pick_id": "2899",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Pelicans",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Pelicans vs. Raptors",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2899",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-29T03:33:29.873875Z",
+          "parent_commit": "524888c6b98b91d2557001f49971845ad9468819",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52441884415"
+        }
+      ]
     },
     {
       "pick_rank": 6,
