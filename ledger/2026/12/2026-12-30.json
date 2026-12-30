@@ -63,16 +63,41 @@
       "season_label": "Season I",
       "season_number": 1756,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "48fb3f5772ac0f565d10c0c42106e4e301781d2250aece59e9ed3a46590688e1",
+      "commitment_nonce": "2cf021bee1f4176ae9fd8f236b2bcb9c66e11d707765c9f39d03cafca88afe5d",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-30T15:12:03.909550Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2923",
       "first_observation": {
         "observed_at": "2026-12-30T15:12:20.939295Z",
         "parent_commit": "17e51c4df6d7ba59a1d4a4961d0a6f0687305a6a",
         "run": "https://github.com/0xinsider/picks/actions/runs/52777915943"
-      }
+      },
+      "kickoff": "2026-12-30T16:30:00Z",
+      "resolved_at": "2026-12-30T22:11:48.179902Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.535000",
+        "condition_id": "0x011a57c704083a76440870f4d68b313689000000000000000000000000000000",
+        "kickoff": "2026-12-30T16:30:00Z",
+        "pick_date": "2026-12-30",
+        "pick_id": "2923",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Basket Zielona Gora",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Gornik Walbrzych vs. Basket Zielona Gora",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2923",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-30T22:11:48.179902Z",
+          "parent_commit": "a38d5e5600149802104bee681b3c67f2a2d9a329",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52850496121"
+        }
+      ]
     },
     {
       "pick_rank": 3,
