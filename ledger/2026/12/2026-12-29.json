@@ -258,16 +258,41 @@
       "season_label": "Season I",
       "season_number": 1745,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "465d6977d57391e2a7e5503a6ac62efc9e179caf7604b4938caaf5393877399a",
+      "commitment_nonce": "dc93dedd1ca6bc5206db34132b1fdcb7041aa3e1fe6491f4f2df7279b20e8adc",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-29T21:33:43.187740Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2911",
       "first_observation": {
         "observed_at": "2026-12-29T21:34:08.334931Z",
         "parent_commit": "b1258d44643dc62a67f2ed77980832d274356bba",
         "run": "https://github.com/0xinsider/picks/actions/runs/52618530470"
-      }
+      },
+      "kickoff": "2026-12-29T23:00:00Z",
+      "resolved_at": "2026-12-30T03:15:44.462372Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.570000",
+        "condition_id": "0x01f275a83d189244464b14260116b7f4fb000000000000000000000000000000",
+        "kickoff": "2026-12-29T23:00:00Z",
+        "pick_date": "2026-12-29",
+        "pick_id": "2911",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Syracuse Orange vs. Florida State Seminoles",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2911",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-30T03:15:44.462372Z",
+          "parent_commit": "6b143ee13c4aa8eed4af70e3e68c27f83c48e388",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52669479645"
+        }
+      ]
     },
     {
       "pick_rank": 8,

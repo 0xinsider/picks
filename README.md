@@ -1,5 +1,5 @@
 <!-- CHART:BEGIN -->
-<a href="https://0xinsider.com/pick-of-the-day"><img src="record.svg" alt="Cumulative profit before fees at 1,000 USD per unit through Dec 29, 2026: +34,277.71 USD on 1,850,000 USD staked. 1732 decided picks, 953W 779L 13V, 55.0% hit rate, +1.9% ROI." width="100%"></a>
+<a href="https://0xinsider.com/pick-of-the-day"><img src="record.svg" alt="Cumulative profit before fees at 1,000 USD per unit through Dec 29, 2026: +35,032.10 USD on 1,851,000 USD staked. 1733 decided picks, 954W 779L 13V, 55.0% hit rate, +1.9% ROI." width="100%"></a>
 <!-- CHART:END -->
 
 # 0xinsider picks
@@ -50,23 +50,23 @@ Record through 2026-12-29.
 
 | | |
 | --- | --- |
-| Decided picks | 1732 |
-| Record | 953W 779L 13V |
+| Decided picks | 1733 |
+| Record | 954W 779L 13V |
 | Hit rate | 55.0% |
-| Profit at $1,000 per unit, before fees | +34,277.71 USD (+34.28u) on 1,850,000 staked |
+| Profit at $1,000 per unit, before fees | +35,032.10 USD (+35.03u) on 1,851,000 staked |
 | ROI before fees | +1.9% |
 | Withdrawn by the site, left out of the record | 4 |
-| Sealed, not yet settled | 9 |
-| Git-dated before kickoff | 1343 |
+| Sealed, not yet settled | 8 |
+| Git-dated before kickoff | 1344 |
 | No pre-game proof (pre-commitment) | 250 |
 | No pre-game proof (mirror outage) | 145 |
 | No pre-game proof (late public hash) | 11 |
-| Git-dated cohort record | 706W 624L |
-| Git-dated cohort ROI before fees | -1.7% |
+| Git-dated cohort record | 707W 624L |
+| Git-dated cohort ROI before fees | -1.6% |
 
 | Season | Record | Hit rate | Units | Profit before fees | ROI |
 | --- | --- | --- | --- | --- | --- |
-| Season I (2026) | 953W 779L 13V | 55.0% | +34.28u | +34,277.71 USD | +1.9% |
+| Season I (2026) | 954W 779L 13V | 55.0% | +35.03u | +35,032.10 USD | +1.9% |
 
 Recomputed from `ledger/` by `.github/scripts/mirror.py`, not typed in.
 A pick the site withdrew is left out of the record and the money, as on the site;
