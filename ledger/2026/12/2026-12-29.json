@@ -478,16 +478,41 @@
       "season_label": "Season I",
       "season_number": 1750,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "657393fc1a3c5b852ac13bb1bf9ef5d14c49f19affd95131db4fa95071c0f6f8",
+      "commitment_nonce": "46ca359151666023b60c4b9464aee3f8cebaaeb0d8257553d3c4efa3dd81db38",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-30T00:02:21.298328Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2916",
       "first_observation": {
         "observed_at": "2026-12-30T00:02:47.481399Z",
         "parent_commit": "bfa9bee74d174595ad8529d176e4aa5741e52438",
         "run": "https://github.com/0xinsider/picks/actions/runs/52642040891"
-      }
+      },
+      "kickoff": "2026-12-30T01:00:00Z",
+      "resolved_at": "2026-12-30T03:47:33.689015Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x01ff8d7a42c4d93eb3d5140b88be24b0d0000000000000000000000000000000",
+        "kickoff": "2026-12-30T01:00:00Z",
+        "pick_date": "2026-12-29",
+        "pick_id": "2916",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Grizzlies",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Spurs vs. Grizzlies",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2916",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-30T03:47:33.689015Z",
+          "parent_commit": "87161555631088f69e67d5f1f8f1a07a601e3440",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52673793569"
+        }
+      ]
     },
     {
       "pick_rank": 13,
