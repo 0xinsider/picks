@@ -209,16 +209,41 @@
       "season_label": "Season I",
       "season_number": 1760,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "41fdcd6ee821094a6ad15fb40db04e025db4c60e3fa7a9c80bcce4b02c623096",
+      "commitment_nonce": "19a91bbfb46bdc2d3c17691d691dabedf1e0213b94c1f342b25b32fe30ce4363",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-30T18:18:06.918508Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2927",
       "first_observation": {
         "observed_at": "2026-12-30T18:18:26.954533Z",
         "parent_commit": "2e2dcca7dbc60a90aa0db308643543fc6099a3ea",
         "run": "https://github.com/0xinsider/picks/actions/runs/52811385937"
-      }
+      },
+      "kickoff": "2026-12-30T19:30:00Z",
+      "resolved_at": "2026-12-30T21:46:59.140415Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x02f5e02cd0d04594c4f0ba6209d4db54e2000300000000000000000000000000",
+        "kickoff": "2026-12-30T19:30:00Z",
+        "pick_date": "2026-12-30",
+        "pick_id": "2927",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Newcastle United FC vs. Nottingham Forest FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2927",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-30T21:46:59.140415Z",
+          "parent_commit": "1b350292db1979c8bdeab41517bb880871feee7e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52846595439"
+        }
+      ]
     },
     {
       "pick_rank": 7,
