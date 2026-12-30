@@ -136,16 +136,41 @@
       "season_label": "Season I",
       "season_number": 1758,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "6d4fd7e66c02248c53b19ca27b076b54dbe71ecacd2fe136e7b207afff16b0e3",
+      "commitment_nonce": "fbfe2b4501074996c4a8f90568d0867675eb56f232205212653fe7bb9fc2a351",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-30T16:42:12.621636Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2925",
       "first_observation": {
         "observed_at": "2026-12-30T16:42:28.421530Z",
         "parent_commit": "438da22156d00eda51f6059ad083c82076545ca9",
         "run": "https://github.com/0xinsider/picks/actions/runs/52794291820"
-      }
+      },
+      "kickoff": "2026-12-30T17:00:00Z",
+      "resolved_at": "2026-12-30T21:55:44.934710Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.435000",
+        "condition_id": "0x01d2d07c4eee9556881e1d40295553643d000000000000000000000000000000",
+        "kickoff": "2026-12-30T17:00:00Z",
+        "pick_date": "2026-12-30",
+        "pick_id": "2925",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Rigas Zelli",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Rigas Zelli vs. CB San Pablo Burgos",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2925",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-30T21:55:44.934710Z",
+          "parent_commit": "40018d50351e565d3b927432dc8256eb3d434805",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52847949199"
+        }
+      ]
     },
     {
       "pick_rank": 5,
