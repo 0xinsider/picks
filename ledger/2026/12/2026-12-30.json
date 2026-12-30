@@ -308,16 +308,41 @@
       "season_label": "Season I",
       "season_number": 1761,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "ea08c94c5356238e7ecd88b0b8f054bef349c74fe9695e67e0a65a4f6d1202fa",
+      "commitment_nonce": "838ef93efc501ce97b139e836da0ddfd80d9e73048d899d8a3718b5065518273",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-30T19:16:56.115098Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2928",
       "first_observation": {
         "observed_at": "2026-12-30T19:17:10.926928Z",
         "parent_commit": "9afa772bd0a3f73efe6f4b548eb7b57bb6654d21",
         "run": "https://github.com/0xinsider/picks/actions/runs/52821614260"
-      }
+      },
+      "kickoff": "2026-12-30T20:15:00Z",
+      "resolved_at": "2026-12-30T22:38:50.150052Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.635000",
+        "condition_id": "0x02c5216626c53573787deb3eea9aefd307000300000000000000000000000000",
+        "kickoff": "2026-12-30T20:15:00Z",
+        "pick_date": "2026-12-30",
+        "pick_id": "2928",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Aston Villa FC vs. Liverpool FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2928",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-30T22:38:50.150052Z",
+          "parent_commit": "48a15dc3467700be8e2150e114afb907ddd4147f",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52854736741"
+        }
+      ]
     }
   ]
 }
