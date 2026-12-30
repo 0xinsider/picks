@@ -160,16 +160,41 @@
       "season_label": "Season I",
       "season_number": 1759,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "e97cf221b5be388c768c08fe4db4e7aa382352d9cb1eb4a802792b8929990b9e",
+      "commitment_nonce": "f88362abe47aa14c494679ded782878aebb8cf7db82a3c9fe13f7d92070b59f8",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-30T18:15:09.042956Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2926",
       "first_observation": {
         "observed_at": "2026-12-30T18:15:30.725338Z",
         "parent_commit": "fbac44cf23e8956b70d575ae8e0188b28a0442b7",
         "run": "https://github.com/0xinsider/picks/actions/runs/52810855822"
-      }
+      },
+      "kickoff": "2026-12-30T19:30:00Z",
+      "resolved_at": "2026-12-30T21:43:59.810560Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.635000",
+        "condition_id": "0x026fb7ea998a34a45515bcf98b22ce5669000300000000000000000000000000",
+        "kickoff": "2026-12-30T19:30:00Z",
+        "pick_date": "2026-12-30",
+        "pick_id": "2926",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Yes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Manchester United FC vs. Sunderland AFC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2926",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-30T21:43:59.810560Z",
+          "parent_commit": "132033f206cacdac9748849912bc86d265bc9f70",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52846119573"
+        }
+      ]
     },
     {
       "pick_rank": 6,
