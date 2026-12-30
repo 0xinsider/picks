@@ -210,16 +210,41 @@
       "season_label": "Season I",
       "season_number": 1743,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "e362cff809c295f575ec88818d7687cc5b6de44cac9e01a3ef15a0f582229f87",
+      "commitment_nonce": "97e9136c23a04d18ec5744bbcfaac29d307283acece4ebbb00a4a82fc2683cb0",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-29T21:00:07.973037Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2909",
       "first_observation": {
         "observed_at": "2026-12-29T21:00:26.339891Z",
         "parent_commit": "0a1bbde14cb0e93881d35ced9e03c1baf86f4bee",
         "run": "https://github.com/0xinsider/picks/actions/runs/52612693793"
-      }
+      },
+      "kickoff": "2026-12-29T22:30:00Z",
+      "resolved_at": "2026-12-30T04:13:54.553975Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.555000",
+        "condition_id": "0x017fcbbe6f09f652c3846e98c6c1fcaefa000000000000000000000000000000",
+        "kickoff": "2026-12-29T22:30:00Z",
+        "pick_date": "2026-12-29",
+        "pick_id": "2909",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Clemson",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Oklahoma State vs. Clemson",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2909",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-30T04:13:54.553975Z",
+          "parent_commit": "fb377a077c10b975ce9913cd6a0a03e6e1f77d99",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52677234968"
+        }
+      ]
     },
     {
       "pick_rank": 6,
