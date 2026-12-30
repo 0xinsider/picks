@@ -87,16 +87,41 @@
       "season_label": "Season I",
       "season_number": 1757,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "4dc53ea634d94ddfb4d06f131c73ddecdd91e2a855e3f0bec274af3292ce7876",
+      "commitment_nonce": "6536085cea34d43100f0a95c1e70da0e892fb5a72195759dbabfab0fce300c5b",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-30T16:00:14.010348Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2924",
       "first_observation": {
         "observed_at": "2026-12-30T16:00:36.155348Z",
         "parent_commit": "501621f3444b0ec82de7262929468177fbe2aee6",
         "run": "https://github.com/0xinsider/picks/actions/runs/52786624158"
-      }
+      },
+      "kickoff": "2026-12-30T17:30:00Z",
+      "resolved_at": "2026-12-30T21:41:42.375808Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.595000",
+        "condition_id": "0x011b11bf8e626b3c4325448ce6d655df16000000000000000000000000000000",
+        "kickoff": "2026-12-30T17:30:00Z",
+        "pick_date": "2026-12-30",
+        "pick_id": "2924",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Anadolu Efes",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Anadolu Efes vs. Barcelona",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2924",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-30T21:41:42.375808Z",
+          "parent_commit": "2ff5a32519a69d4b65dc77aebb01d2a0847e640d",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52845758777"
+        }
+      ]
     },
     {
       "pick_rank": 4,
