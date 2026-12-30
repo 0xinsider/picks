@@ -282,16 +282,41 @@
       "season_label": "Season I",
       "season_number": 1746,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "7adbbcd4089169368dcc17a743a1d136dd693edb2f9279f8b0bc58b5c4abf809",
+      "commitment_nonce": "cd5bcf64dc8502603faa0f41ce7db5fe80c5f99da8bb2d01f09cdceea553224e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-29T22:30:31.986551Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2912",
       "first_observation": {
         "observed_at": "2026-12-29T22:30:48.118111Z",
         "parent_commit": "e4147e785f58e9f01ab37c692a41abd446f839cf",
         "run": "https://github.com/0xinsider/picks/actions/runs/52627899504"
-      }
+      },
+      "kickoff": "2026-12-30T00:00:00Z",
+      "resolved_at": "2026-12-30T03:02:39.110890Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.545000",
+        "condition_id": "0x01f687b4d3726a1ec8e4d099a6b96ea9cc000000000000000000000000000000",
+        "kickoff": "2026-12-30T00:00:00Z",
+        "pick_date": "2026-12-29",
+        "pick_id": "2912",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Montreal Canadiens",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Columbus Blue Jackets vs. Montreal Canadiens",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2912",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-30T03:02:39.110890Z",
+          "parent_commit": "0d2c399b1db282043cf8762281db4d5a4c587a15",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52667679138"
+        }
+      ]
     },
     {
       "pick_rank": 9,
