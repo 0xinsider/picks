@@ -14,16 +14,41 @@
       "season_label": "Season I",
       "season_number": 1739,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "7822694467cce6fc1722fa9020522ec640f1a5cad9decf83e33951674beeec9d",
+      "commitment_nonce": "4d71541d6c4985f2140cf68e1e5e2b259238755a47653ed3ed67b4157a5106a5",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-29T17:30:11.168972Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2905",
       "first_observation": {
         "observed_at": "2026-12-29T17:30:33.276680Z",
         "parent_commit": "64f8b404ba598ec4571816dfea6cf4cabe30ca6b",
         "run": "https://github.com/0xinsider/picks/actions/runs/52575330556"
-      }
+      },
+      "kickoff": "2026-12-29T19:00:00Z",
+      "resolved_at": "2026-12-30T00:42:30.962682Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.485000",
+        "condition_id": "0x0140e965b9e30aca329169bece33a5960e000000000000000000000000000000",
+        "kickoff": "2026-12-29T19:00:00Z",
+        "pick_date": "2026-12-29",
+        "pick_id": "2905",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "East Carolina vs. South Carolina",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2905",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-30T00:42:30.962682Z",
+          "parent_commit": "f137deb8ad6fbb0ccba9bafbdd51b849bd9775cb",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52648113301"
+        }
+      ]
     },
     {
       "pick_rank": 2,
