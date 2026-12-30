@@ -73,6 +73,30 @@
         "parent_commit": "17e51c4df6d7ba59a1d4a4961d0a6f0687305a6a",
         "run": "https://github.com/0xinsider/picks/actions/runs/52777915943"
       }
+    },
+    {
+      "pick_rank": 3,
+      "pick_id": "2924",
+      "publication_order": 3,
+      "is_free_selection": false,
+      "rarity": "sharp",
+      "stake_units": 1.0,
+      "stake_units_display": "1u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1757,
+      "commitment_version": 2,
+      "state": "sealed",
+      "commitment_hash": "4dc53ea634d94ddfb4d06f131c73ddecdd91e2a855e3f0bec274af3292ce7876",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-30T16:00:14.010348Z",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2924",
+      "first_observation": {
+        "observed_at": "2026-12-30T16:00:36.155348Z",
+        "parent_commit": "501621f3444b0ec82de7262929468177fbe2aee6",
+        "run": "https://github.com/0xinsider/picks/actions/runs/52786624158"
+      }
     }
   ]
 }
