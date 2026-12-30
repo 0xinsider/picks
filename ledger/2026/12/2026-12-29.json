@@ -479,16 +479,41 @@
       "season_label": "Season I",
       "season_number": 1749,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "5a9bed55f6959b335f7166927a7a24677a461f7cfe3d3f7234559f9872c5ac0c",
+      "commitment_nonce": "640f588215d7799b7bc2be63a7ba05d715954bab0b1e9e2c7603a501c4cbcc3e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-30T00:02:21.281359Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2915",
       "first_observation": {
         "observed_at": "2026-12-30T00:02:47.481399Z",
         "parent_commit": "bfa9bee74d174595ad8529d176e4aa5741e52438",
         "run": "https://github.com/0xinsider/picks/actions/runs/52642040891"
-      }
+      },
+      "kickoff": "2026-12-30T01:00:00Z",
+      "resolved_at": "2026-12-30T04:07:16.410942Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.495000",
+        "condition_id": "0x019601ecf7cb1f6940da4f283c05542347000000000000000000000000000000",
+        "kickoff": "2026-12-30T01:00:00Z",
+        "pick_date": "2026-12-29",
+        "pick_id": "2915",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Heat vs. Mavericks",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2915",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-30T04:07:16.410942Z",
+          "parent_commit": "432359421ea270bc90d267745db6082190c36b9e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52676363562"
+        }
+      ]
     },
     {
       "pick_rank": 12,
