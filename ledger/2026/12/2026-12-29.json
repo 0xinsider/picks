@@ -502,16 +502,41 @@
       "season_label": "Season I",
       "season_number": 1751,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "23e2c61cbf430a8a5b7e971c672da432084f0ecaf2e3d331b339024d7a8ac315",
+      "commitment_nonce": "9b2febefa5429b9bf83c1dbb684021d366eff36d3c8281ef748f0218bb8c9629",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-30T00:18:41.846783Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2917",
       "first_observation": {
         "observed_at": "2026-12-30T00:18:58.323145Z",
         "parent_commit": "ec9ddb2c74a119c5e9d2cdc13eca69c7f6756e9f",
         "run": "https://github.com/0xinsider/picks/actions/runs/52644566017"
-      }
+      },
+      "kickoff": "2026-12-30T01:00:00Z",
+      "resolved_at": "2026-12-30T03:44:54.275333Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x013041953f7442b94642b377efd738fc22000000000000000000000000000000",
+        "kickoff": "2026-12-30T01:00:00Z",
+        "pick_date": "2026-12-29",
+        "pick_id": "2917",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Thunder",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Bucks vs. Thunder",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2917",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-30T03:44:54.275333Z",
+          "parent_commit": "78a4ef70a9d1ab9c7c6907d96668e5eb0bc139bc",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52673435944"
+        }
+      ]
     },
     {
       "pick_rank": 14,
