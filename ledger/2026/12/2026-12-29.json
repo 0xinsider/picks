@@ -306,16 +306,41 @@
       "season_label": "Season I",
       "season_number": 1747,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "795600f6fc16649b85bc4cc4b3ab1b4319f19169c0b89826a7127bb5fee35a3a",
+      "commitment_nonce": "a4ba7ce64df38df200ed40dc3b4b4940b40a94a55e45c9ce5d3d6d69d7628884",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-29T23:52:25.624492Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2913",
       "first_observation": {
         "observed_at": "2026-12-29T23:53:02.486881Z",
         "parent_commit": "52ecdc5a4bccc13832efb1cb2e9d3bda46635bef",
         "run": "https://github.com/0xinsider/picks/actions/runs/52640565977"
-      }
+      },
+      "kickoff": "2026-12-30T00:00:00Z",
+      "resolved_at": "2026-12-30T02:50:06.859996Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x0124f4d8f32b450049e51dbfe27b529449000000000000000000000000000000",
+        "kickoff": "2026-12-30T00:00:00Z",
+        "pick_date": "2026-12-29",
+        "pick_id": "2913",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Magic vs. Hornets",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2913",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-30T02:50:06.859996Z",
+          "parent_commit": "ad08597bca0be8fd5deee82c1371ff36168db079",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52666010075"
+        }
+      ]
     },
     {
       "pick_rank": 10,
