@@ -315,6 +315,54 @@
         "parent_commit": "52ecdc5a4bccc13832efb1cb2e9d3bda46635bef",
         "run": "https://github.com/0xinsider/picks/actions/runs/52640565977"
       }
+    },
+    {
+      "pick_rank": 11,
+      "pick_id": "2915",
+      "publication_order": 11,
+      "is_free_selection": false,
+      "rarity": "epic",
+      "stake_units": 1.5,
+      "stake_units_display": "1.5u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1749,
+      "commitment_version": 2,
+      "state": "sealed",
+      "commitment_hash": "5a9bed55f6959b335f7166927a7a24677a461f7cfe3d3f7234559f9872c5ac0c",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-30T00:02:21.281359Z",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2915",
+      "first_observation": {
+        "observed_at": "2026-12-30T00:02:47.481399Z",
+        "parent_commit": "bfa9bee74d174595ad8529d176e4aa5741e52438",
+        "run": "https://github.com/0xinsider/picks/actions/runs/52642040891"
+      }
+    },
+    {
+      "pick_rank": 12,
+      "pick_id": "2916",
+      "publication_order": 12,
+      "is_free_selection": false,
+      "rarity": "sharp",
+      "stake_units": 1.0,
+      "stake_units_display": "1u",
+      "season": 1,
+      "season_year": 2026,
+      "season_label": "Season I",
+      "season_number": 1750,
+      "commitment_version": 2,
+      "state": "sealed",
+      "commitment_hash": "657393fc1a3c5b852ac13bb1bf9ef5d14c49f19affd95131db4fa95071c0f6f8",
+      "commitment_algo": "sha256(canonical_json(payload)||nonce)",
+      "sealed_at": "2026-12-30T00:02:21.298328Z",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2916",
+      "first_observation": {
+        "observed_at": "2026-12-30T00:02:47.481399Z",
+        "parent_commit": "bfa9bee74d174595ad8529d176e4aa5741e52438",
+        "run": "https://github.com/0xinsider/picks/actions/runs/52642040891"
+      }
     }
   ]
 }
