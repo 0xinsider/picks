@@ -14,16 +14,41 @@
       "season_label": "Season I",
       "season_number": 1755,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "530616de7c0f18f40be3daeea4916e73b2ff32213b44e3dfe609f22f72636128",
+      "commitment_nonce": "0e1ac7537c8e4c726d9845135ab82edc0659eb668f757689a4310113bfd72b86",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-30T07:55:40.677279Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2922",
       "first_observation": {
         "observed_at": "2026-12-30T07:55:56.382389Z",
         "parent_commit": "3cf6ccab4fbb36fbf730eafab9f5f9472834fae9",
         "run": "https://github.com/0xinsider/picks/actions/runs/52707086983"
-      }
+      },
+      "kickoff": "2026-12-30T08:40:00Z",
+      "resolved_at": "2026-12-30T11:16:57.845997Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.515000",
+        "condition_id": "0x020a5eda9968fcfe07763a3bfc1b020a9a000300000000000000000000000000",
+        "kickoff": "2026-12-30T08:40:00Z",
+        "pick_date": "2026-12-30",
+        "pick_id": "2922",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "No",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Brisbane Roar FC vs. Perth Glory FC",
+      "category": "Soccer",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2922",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-30T11:16:57.845997Z",
+          "parent_commit": "092bc401855c0c1e3477421f53efc64ff316b7b7",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52738719583"
+        }
+      ]
     }
   ]
 }
