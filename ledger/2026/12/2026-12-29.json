@@ -330,16 +330,41 @@
       "season_label": "Season I",
       "season_number": 1748,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "2497b817fafd4c0b468214b6be6a609934d34c839148fea08698e3db527cc636",
+      "commitment_nonce": "1394c864b6101f2730904b31693229180faecd8ccbd27eb931dee2ca8076c3a3",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-29T23:52:25.638576Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2914",
       "first_observation": {
         "observed_at": "2026-12-29T23:53:02.486881Z",
         "parent_commit": "52ecdc5a4bccc13832efb1cb2e9d3bda46635bef",
         "run": "https://github.com/0xinsider/picks/actions/runs/52640565977"
-      }
+      },
+      "kickoff": "2026-12-30T00:00:00Z",
+      "resolved_at": "2026-12-30T02:44:34.767031Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.585000",
+        "condition_id": "0x018a0241e935207573d6fb1b6e19cde258000000000000000000000000000000",
+        "kickoff": "2026-12-30T00:00:00Z",
+        "pick_date": "2026-12-29",
+        "pick_id": "2914",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Clippers vs. Pacers",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2914",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-30T02:44:34.767031Z",
+          "parent_commit": "08c0f37b30e46b44d86324570a8282d4be6759f3",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52665276142"
+        }
+      ]
     },
     {
       "pick_rank": 11,
