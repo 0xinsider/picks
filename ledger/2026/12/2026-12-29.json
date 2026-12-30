@@ -724,16 +724,41 @@
       "season_label": "Season I",
       "season_number": 1754,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "df43756129908dfd5a4f54fa502e451f5ce927b33116d0134d34763028908a02",
+      "commitment_nonce": "dd7ce6c6b2acaf736caeb8304fb9bbbef6ad52df8e278921c1dfe168f36eba51",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-30T00:32:23.369474Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2920",
       "first_observation": {
         "observed_at": "2026-12-30T00:32:38.514865Z",
         "parent_commit": "e6579fe2da24ee04d791bf6818f9f57911aedeb7",
         "run": "https://github.com/0xinsider/picks/actions/runs/52646626669"
-      }
+      },
+      "kickoff": "2026-12-30T02:00:00Z",
+      "resolved_at": "2026-12-30T05:04:34.549618Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.665000",
+        "condition_id": "0x01269a3b19ca0be4bb86e7979fbee6c866000000000000000000000000000000",
+        "kickoff": "2026-12-30T02:00:00Z",
+        "pick_date": "2026-12-29",
+        "pick_id": "2920",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Colorado Avalanche",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "St. Louis Blues vs. Colorado Avalanche",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2920",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-30T05:04:34.549618Z",
+          "parent_commit": "885bd7e83d0ad37068b7be4c144e1d7b36ce75d2",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52683808438"
+        }
+      ]
     }
   ]
 }
