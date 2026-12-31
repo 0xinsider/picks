@@ -185,16 +185,41 @@
       "season_label": "Season I",
       "season_number": 1773,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "0ec1fe46e33f35d940fef721b80cfc7120c67b44857e604c739c2f6b10590d0d",
+      "commitment_nonce": "9d50b804cebba8ff0edc74093cafed50a6b9fa1c4f9b720540934df48db43e5a",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-31T17:00:30.487036Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2942",
       "first_observation": {
         "observed_at": "2026-12-31T17:00:44.718140Z",
         "parent_commit": "7bb0a4925416b00c226987cb78c30a27763aa40e",
         "run": "https://github.com/0xinsider/picks/actions/runs/53004361488"
-      }
+      },
+      "kickoff": "2026-12-31T18:00:00Z",
+      "resolved_at": "2026-12-31T20:49:46.123552Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.565000",
+        "condition_id": "0x01b94f70343cc4583399b9fce73e02c794000000000000000000000000000000",
+        "kickoff": "2026-12-31T18:00:00Z",
+        "pick_date": "2026-12-31",
+        "pick_id": "2942",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Spurs vs. Hornets",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2942",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-31T20:49:46.123552Z",
+          "parent_commit": "b6a726da3e99603071c31eeffb698ca77f18a0bf",
+          "run": "https://github.com/0xinsider/picks/actions/runs/53036183107"
+        }
+      ]
     },
     {
       "pick_rank": 6,
