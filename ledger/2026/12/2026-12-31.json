@@ -307,16 +307,41 @@
       "season_label": "Season I",
       "season_number": 1776,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "3b2029f1fd81fa206f221771862a2036124ce1095cf6027c31a326f0a822bfee",
+      "commitment_nonce": "b6936bde3c2c58d240a66953c5dd0f35b8043636f89de7ddbdc90b3a85ac08b9",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-31T19:09:40.408969Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2945",
       "first_observation": {
         "observed_at": "2026-12-31T19:09:57.317964Z",
         "parent_commit": "eee52b49e3b1b04001d8c3536d9c2d704dc7690d",
         "run": "https://github.com/0xinsider/picks/actions/runs/53022854376"
-      }
+      },
+      "kickoff": "2026-12-31T20:00:00Z",
+      "resolved_at": "2026-12-31T22:33:46.283083Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.535000",
+        "condition_id": "0x01ea2478c5474d19bb39a572673691f965000000000000000000000000000000",
+        "kickoff": "2026-12-31T20:00:00Z",
+        "pick_date": "2026-12-31",
+        "pick_id": "2945",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Bucks vs. Hawks",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2945",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-31T22:33:46.283083Z",
+          "parent_commit": "3354af2b2e1434eb24fc5384aa8bdd3915e3e9c8",
+          "run": "https://github.com/0xinsider/picks/actions/runs/53049178004"
+        }
+      ]
     },
     {
       "pick_rank": 9,
