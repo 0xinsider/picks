@@ -63,16 +63,41 @@
       "season_label": "Season I",
       "season_number": 1770,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "691d28646405a6187f8d400fdccc1bd2ba2cc4ca7aae494bcc45f401372e9be9",
+      "commitment_nonce": "5eaef37b136046a0a1c98d5ab7af8b3b6cd013cab09c4d7d29c1e2034b828603",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-31T07:46:06.237500Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2939",
       "first_observation": {
         "observed_at": "2026-12-31T07:46:25.685829Z",
         "parent_commit": "6efb8bc9a04fcfca40d0405ed0da49b275c66ed2",
         "run": "https://github.com/0xinsider/picks/actions/runs/52925911418"
-      }
+      },
+      "kickoff": "2026-12-31T08:15:00Z",
+      "resolved_at": "2026-12-31T13:26:31.291588Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.405000",
+        "condition_id": "0x01616b26f544ca038118091293ebb4c377000000000000000000000000000000",
+        "kickoff": "2026-12-31T08:15:00Z",
+        "pick_date": "2026-12-31",
+        "pick_id": "2939",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Adelaide Strikers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Big Bash League: Adelaide Strikers vs Melbourne Stars",
+      "category": "Cricket",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2939",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-31T13:26:31.291588Z",
+          "parent_commit": "9624bb9cd75ce0f219522ee35880ceb50ac0b330",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52972885710"
+        }
+      ]
     },
     {
       "pick_rank": 3,
