@@ -626,16 +626,41 @@
       "season_label": "Season I",
       "season_number": 1768,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "8b9e92b571b4f22615ca6a346decc604d5b8321823155367e7d79bab4db32b11",
+      "commitment_nonce": "2f745df629d8b5603ba73477f579b439c019e4a37901bf9f51a72b15c3195e05",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-31T02:25:37.184319Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2937",
       "first_observation": {
         "observed_at": "2026-12-31T02:25:57.076686Z",
         "parent_commit": "97c974c22fa32bce41db6c9ec24d6dd29a249d83",
         "run": "https://github.com/0xinsider/picks/actions/runs/52886169604"
-      }
+      },
+      "kickoff": "2026-12-31T03:00:00Z",
+      "resolved_at": "2026-12-31T05:50:54.401342Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x010e359019fc11819ad1f36c64249e0dbb000000000000000000000000000000",
+        "kickoff": "2026-12-31T03:00:00Z",
+        "pick_date": "2026-12-30",
+        "pick_id": "2937",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Rockets vs. Warriors",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2937",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-31T05:50:54.401342Z",
+          "parent_commit": "1bb4d1acc1af09db0978b0cfe535d932e2c94b20",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52911419486"
+        }
+      ]
     }
   ]
 }
