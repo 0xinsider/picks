@@ -161,16 +161,41 @@
       "season_label": "Season I",
       "season_number": 1772,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "176da11646d4b7007647156a431f1756e5d97f0f60ce055da36ba1fd05b6426c",
+      "commitment_nonce": "6aaa647b5c062e854c564b45afd2808f2cb6948169e5e3f11368f52e5b56ccab",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-31T16:51:32.748395Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2941",
       "first_observation": {
         "observed_at": "2026-12-31T16:51:45.409390Z",
         "parent_commit": "87d35d23bf7fa60463c5212fc433e4d1d9b15e18",
         "run": "https://github.com/0xinsider/picks/actions/runs/53003084355"
-      }
+      },
+      "kickoff": "2026-12-31T17:00:00Z",
+      "resolved_at": "2026-12-31T22:45:51.813042Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.515000",
+        "condition_id": "0x019a6ff0505c085f9a50767622ebd19785000000000000000000000000000000",
+        "kickoff": "2026-12-31T17:00:00Z",
+        "pick_date": "2026-12-31",
+        "pick_id": "2941",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Florida",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Florida vs. Nebraska",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2941",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-31T22:45:51.813042Z",
+          "parent_commit": "bbdd92083519b4b981a2133bd79ecb4dda01f293",
+          "run": "https://github.com/0xinsider/picks/actions/runs/53050606277"
+        }
+      ]
     },
     {
       "pick_rank": 5,
@@ -429,16 +454,41 @@
       "season_label": "Season I",
       "season_number": 1779,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "c4107d7820e36b0079d7efbf21a2912810c2d04b20732dbce4a94b60c40f16d3",
+      "commitment_nonce": "80f8d8960bfb21caeedac7646e3c65f1212c75421cf179be65cadf75df78f4b4",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-31T19:52:55.778331Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2948",
       "first_observation": {
         "observed_at": "2026-12-31T19:53:13.901299Z",
         "parent_commit": "046a37ee9e9b8948fae8d106aff9f61a7568624e",
         "run": "https://github.com/0xinsider/picks/actions/runs/53028698296"
-      }
+      },
+      "kickoff": "2026-12-31T20:00:00Z",
+      "resolved_at": "2026-12-31T22:45:53.278653Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.515000",
+        "condition_id": "0x01b4e7ff154e60c1bd5d78b7364b16acc1000000000000000000000000000000",
+        "kickoff": "2026-12-31T20:00:00Z",
+        "pick_date": "2026-12-31",
+        "pick_id": "2948",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Pacers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Magic vs. Pacers",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2948",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-31T22:45:53.278653Z",
+          "parent_commit": "bbdd92083519b4b981a2133bd79ecb4dda01f293",
+          "run": "https://github.com/0xinsider/picks/actions/runs/53050606277"
+        }
+      ]
     },
     {
       "pick_rank": 12,
