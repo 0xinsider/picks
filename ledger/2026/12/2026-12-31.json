@@ -14,16 +14,41 @@
       "season_label": "Season I",
       "season_number": 1769,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "396079bdfc077b54dc7f653c860d3cc297f49a3216664b6701e5bf3f8bceb364",
+      "commitment_nonce": "8b82045e67b4d0365a80cec48d1205c89dc307d2295d56ea29b46f94a5defeba",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-31T06:17:35.768239Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2938",
       "first_observation": {
         "observed_at": "2026-12-31T06:17:52.074497Z",
         "parent_commit": "2f28ac94771590606da60c034c5b1a8be43ff5fb",
         "run": "https://github.com/0xinsider/picks/actions/runs/52914675143"
-      }
+      },
+      "kickoff": "2026-12-31T06:30:00Z",
+      "resolved_at": "2026-12-31T11:14:30.500921Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.565000",
+        "condition_id": "0x01b62dc9b96b7ec27fd92819d91357586d000000000000000000000000000000",
+        "kickoff": "2026-12-31T06:30:00Z",
+        "pick_date": "2026-12-31",
+        "pick_id": "2938",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Illawarra Hawks",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Illawarra Hawks vs. South East Melbourne Phoenix",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2938",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-31T11:14:30.500921Z",
+          "parent_commit": "e8ed4d0db2d09073b3e0876d2b77cb3dffea0d3e",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52954514918"
+        }
+      ]
     },
     {
       "pick_rank": 2,
