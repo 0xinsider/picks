@@ -577,16 +577,41 @@
       "season_label": "Season I",
       "season_number": 1767,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "4a5c3fb595d468b6bce16c52616cad4891d3ad1e20959918eec313df9ef2c75c",
+      "commitment_nonce": "ea766dc9f46ebca7d23199505d0c2e20f2a60861bcd05c54a960ca5e6c893cd5",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-31T01:53:43.534599Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2935",
       "first_observation": {
         "observed_at": "2026-12-31T01:54:04.630099Z",
         "parent_commit": "5f7a0827898e16081eb25996d6b7e3067147d04b",
         "run": "https://github.com/0xinsider/picks/actions/runs/52882091875"
-      }
+      },
+      "kickoff": "2026-12-31T02:30:00Z",
+      "resolved_at": "2026-12-31T05:24:38.669189Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x01ced0e79074e06b6f788654e56b9c4ac1000000000000000000000000000000",
+        "kickoff": "2026-12-31T02:30:00Z",
+        "pick_date": "2026-12-30",
+        "pick_id": "2935",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Seattle Kraken vs. Vancouver Canucks",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2935",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-31T05:24:38.669189Z",
+          "parent_commit": "63f0fa92152707aa3553b18b7f1a6ef8e43de967",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52908295708"
+        }
+      ]
     },
     {
       "pick_rank": 16,
