@@ -357,16 +357,41 @@
       "season_label": "Season I",
       "season_number": 1762,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "b43f839d735c37fa619932ebed7f07e7df2f50212a858664348993b062ff1ec7",
+      "commitment_nonce": "7152349454c605c7e91067af715933f5f527663cea0aac51955740a4cc662dc6",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-30T23:17:35.488179Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2930",
       "first_observation": {
         "observed_at": "2026-12-30T23:17:56.195252Z",
         "parent_commit": "d33267d46cd79773a01c19958cdc5aab164d1b52",
         "run": "https://github.com/0xinsider/picks/actions/runs/52860541985"
-      }
+      },
+      "kickoff": "2026-12-31T00:00:00Z",
+      "resolved_at": "2026-12-31T02:56:55.157841Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.505000",
+        "condition_id": "0x01c5a94b03177bea9aa1ce20076ab8bca5000000000000000000000000000000",
+        "kickoff": "2026-12-31T00:00:00Z",
+        "pick_date": "2026-12-30",
+        "pick_id": "2930",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Pelicans",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Pelicans vs. Pistons",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2930",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2026-12-31T02:56:55.157841Z",
+          "parent_commit": "3fe0a15fa34b3f6148809026c2ba4422c4492cf2",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52890087199"
+        }
+      ]
     },
     {
       "pick_rank": 10,
