@@ -504,16 +504,41 @@
       "season_label": "Season I",
       "season_number": 1765,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "3939c8e64f4caabf3e9d059ed00803263ed222c4536a2281a2a2f1b4723aed07",
+      "commitment_nonce": "24343790cd4e05c355038c5d973d585c93cc036ea2adf1fbddb749c7b7164756",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-31T00:11:43.901623Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2933",
       "first_observation": {
         "observed_at": "2026-12-31T00:12:01.923448Z",
         "parent_commit": "0b38814a712362cc6f6396fb0d85b95faca353a0",
         "run": "https://github.com/0xinsider/picks/actions/runs/52868297423"
-      }
+      },
+      "kickoff": "2026-12-31T00:30:00Z",
+      "resolved_at": "2026-12-31T06:21:41.009465Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x01df7b04ab093e5f3a0ece6acbf7cb7740000000000000000000000000000000",
+        "kickoff": "2026-12-31T00:30:00Z",
+        "pick_date": "2026-12-30",
+        "pick_id": "2933",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Miami (FL) vs. Utah",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2933",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-31T06:21:41.009465Z",
+          "parent_commit": "76221266a70a7c2c87a352e5695e1b91bd616712",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52915185570"
+        }
+      ]
     },
     {
       "pick_rank": 13,
