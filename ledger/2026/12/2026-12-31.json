@@ -112,16 +112,41 @@
       "season_label": "Season I",
       "season_number": 1771,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "1163697383f97ca0aac886a3f43d9aaa518e56d2774c0e64d0094166ce533bf4",
+      "commitment_nonce": "94866fd4b0c655847cfc7a927f9f42522b7ae104c7edee13bb288d1bffe321e3",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-31T10:30:07.209444Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2940",
       "first_observation": {
         "observed_at": "2026-12-31T10:30:20.642903Z",
         "parent_commit": "3a4be58a590f7847bc484696fcb6d23e2dff4aa8",
         "run": "https://github.com/0xinsider/picks/actions/runs/52948351769"
-      }
+      },
+      "kickoff": "2026-12-31T12:00:00Z",
+      "resolved_at": "2026-12-31T15:54:36.657568Z",
+      "outcome": "win",
+      "payload": {
+        "backed_price": "0.615000",
+        "condition_id": "0x0144acbc298bb5bb9fee0358f6c1c8f76e000000000000000000000000000000",
+        "kickoff": "2026-12-31T12:00:00Z",
+        "pick_date": "2026-12-31",
+        "pick_id": "2940",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Guangdong Southern Tigers",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Guangdong Southern Tigers vs. Liaoning Flying Leopards",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2940",
+      "revisions": [
+        {
+          "outcome": "win",
+          "resolved_at": "2026-12-31T15:54:36.657568Z",
+          "parent_commit": "59fd97044ff13f5d0f36b9811731f4ae85ccfa63",
+          "run": "https://github.com/0xinsider/picks/actions/runs/52994593856"
+        }
+      ]
     }
   ]
 }
