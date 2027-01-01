@@ -406,16 +406,41 @@
       "season_label": "Season I",
       "season_number": 1777,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "b264448ec0060a662f71c685ccdebde09e51df730b072f59018277188e494355",
+      "commitment_nonce": "50ab51309d6a4dd512830313bb5a928abe06c625e4869d03af8bf9be8090e803",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-31T19:15:10.145799Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2946",
       "first_observation": {
         "observed_at": "2026-12-31T19:15:33.681394Z",
         "parent_commit": "84aafc0c611844607c454c1842f41253cfa246d1",
         "run": "https://github.com/0xinsider/picks/actions/runs/53023619391"
-      }
+      },
+      "kickoff": "2026-12-31T20:45:00Z",
+      "resolved_at": "2027-01-01T02:45:49.149144Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.525000",
+        "condition_id": "0x01102495f19fd5b9dd8b67ecbb3da303c2000000000000000000000000000000",
+        "kickoff": "2026-12-31T20:45:00Z",
+        "pick_date": "2026-12-31",
+        "pick_id": "2946",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Over",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "USC vs. Ole Miss",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2946",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2027-01-01T02:45:49.149144Z",
+          "parent_commit": "151c2847c65de25f52bd4df8c955a0ca9887ebac",
+          "run": "https://github.com/0xinsider/picks/actions/runs/53077828166"
+        }
+      ]
     },
     {
       "pick_rank": 10,
