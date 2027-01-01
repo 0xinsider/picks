@@ -259,16 +259,41 @@
       "season_label": "Season I",
       "season_number": 1774,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "c9a9d8e6ce18f8cbb47a8fa9e7db74a3a9b9238f4424e7c68762482d63a96de7",
+      "commitment_nonce": "5db6899fb092f676a800a06d946ebfc44e1797505a2930a038ee5e8067799bc5",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-31T17:30:32.011126Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2943",
       "first_observation": {
         "observed_at": "2026-12-31T17:30:50.088686Z",
         "parent_commit": "368203e0bf226d347d2f63c538d9ffbf1de46cb1",
         "run": "https://github.com/0xinsider/picks/actions/runs/53008797821"
-      }
+      },
+      "kickoff": "2026-12-31T19:00:00Z",
+      "resolved_at": "2027-01-01T00:46:46.849263Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.460000",
+        "condition_id": "0x01a8a65a6c5d867aacdb3b6ce48320d331000000000000000000000000000000",
+        "kickoff": "2026-12-31T19:00:00Z",
+        "pick_date": "2026-12-31",
+        "pick_id": "2943",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "SMU",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "SMU vs. UCLA",
+      "category": "Football",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2943",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2027-01-01T00:46:46.849263Z",
+          "parent_commit": "cca5077fe266b6fbd8dbc93d664fe72d95468e8d",
+          "run": "https://github.com/0xinsider/picks/actions/runs/53064457731"
+        }
+      ]
     },
     {
       "pick_rank": 7,
