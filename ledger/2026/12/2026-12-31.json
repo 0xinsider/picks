@@ -724,16 +724,41 @@
       "season_label": "Season I",
       "season_number": 1784,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "90afa38349f372f99244806ea35375be646c491ddc44325eb3e9d157eb6e8609",
+      "commitment_nonce": "0b65e958250547e881b0017f2545f9f1a7937e241602536a7845524e5d960f15",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2027-01-01T01:38:00.361882Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2953",
       "first_observation": {
         "observed_at": "2027-01-01T01:38:11.768590Z",
         "parent_commit": "4bf04711d420c2b17e63c7522761e68725dc69ce",
         "run": "https://github.com/0xinsider/picks/actions/runs/53070351606"
-      }
+      },
+      "kickoff": "2027-01-01T02:00:00Z",
+      "resolved_at": "2027-01-01T04:54:47.005416Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.495000",
+        "condition_id": "0x01003eda583bb83de8848efc1ab0f851b2000000000000000000000000000000",
+        "kickoff": "2027-01-01T02:00:00Z",
+        "pick_date": "2026-12-31",
+        "pick_id": "2953",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Under",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Knicks vs. Suns",
+      "category": "Basketball",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2953",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2027-01-01T04:54:47.005416Z",
+          "parent_commit": "c7a13513c73a3608dbaee6fc7876f3f289dbefc9",
+          "run": "https://github.com/0xinsider/picks/actions/runs/53091142400"
+        }
+      ]
     }
   ]
 }
