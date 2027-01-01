@@ -651,16 +651,41 @@
       "season_label": "Season I",
       "season_number": 1782,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "436f83cf9d2f386cbbdbfefabb96d7f633b1d2304cf3bcdbfce54fdaa5be2be9",
+      "commitment_nonce": "a7b3cf63e7f0d6d1056f2b6bb2c689c981a923102c17a03566baa83e723cc346",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2027-01-01T00:30:13.973829Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2951",
       "first_observation": {
         "observed_at": "2027-01-01T00:30:41.089032Z",
         "parent_commit": "4070147d090844f10a831a760441dc17d15b29f6",
         "run": "https://github.com/0xinsider/picks/actions/runs/53062494479"
-      }
+      },
+      "kickoff": "2027-01-01T02:00:00Z",
+      "resolved_at": "2027-01-01T05:06:13.029183Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.555000",
+        "condition_id": "0x0134635dad2fefa0ee46a5ce8fe6d8b263000000000000000000000000000000",
+        "kickoff": "2027-01-01T02:00:00Z",
+        "pick_date": "2026-12-31",
+        "pick_id": "2951",
+        "pick_outcome_index": 1,
+        "pick_outcome_label": "Dallas Stars",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "New York Rangers vs. Dallas Stars",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2951",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2027-01-01T05:06:13.029183Z",
+          "parent_commit": "5a4c8903a8fbe545bce1d23efd84d91767d2ab31",
+          "run": "https://github.com/0xinsider/picks/actions/runs/53092291735"
+        }
+      ]
     },
     {
       "pick_rank": 15,
