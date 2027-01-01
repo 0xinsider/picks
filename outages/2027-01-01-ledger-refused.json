@@ -1,0 +1,10 @@
+{
+  "id": "2027-01-01-ledger-refused",
+  "start": "2027-01-01T10:24:53Z",
+  "end": null,
+  "cause": "2027-01-01 rank 1: season 1 disagrees with 2 for 2027-01-01",
+  "reference": "https://github.com/0xinsider/picks/blob/main/VERIFY.md#picks-whose-game-started-while-the-mirror-was-down",
+  "first_failure": "https://github.com/0xinsider/picks/actions/runs/53125290882",
+  "first_recovery": null,
+  "notes": "Opened by the mirror itself, in the run that first refused an entry the ledger served, and committed before that run exited. end is null until a run reads and accepts the ledger again and closes this window, which it does before it appends any hash. A pick whose kickoff falls inside this window and whose hash therefore reached this repository late is recorded with an outage marker naming this id, and stays unproven: the window explains the gap, it does not close it."
+}
