@@ -577,16 +577,41 @@
       "season_label": "Season I",
       "season_number": 1781,
       "commitment_version": 2,
-      "state": "sealed",
+      "state": "opened",
       "commitment_hash": "6c84f5dd9314ac914177b2c02c49721930b117439907e33e9170f719abedc60e",
+      "commitment_nonce": "d9d229b13004946bc2fed1c7d84c5639c68b7541606b6cfc2bff000148aecc1e",
       "commitment_algo": "sha256(canonical_json(payload)||nonce)",
       "sealed_at": "2026-12-31T21:30:46.975039Z",
-      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2950",
       "first_observation": {
         "observed_at": "2026-12-31T21:31:18.089055Z",
         "parent_commit": "6e978d9f1ebfe8c3b7ed0114aa450536981a734e",
         "run": "https://github.com/0xinsider/picks/actions/runs/53041475032"
-      }
+      },
+      "kickoff": "2026-12-31T23:00:00Z",
+      "resolved_at": "2027-01-01T02:26:55.300188Z",
+      "outcome": "loss",
+      "payload": {
+        "backed_price": "0.545000",
+        "condition_id": "0x01d688de7123266e5f47259b15960b092a000000000000000000000000000000",
+        "kickoff": "2026-12-31T23:00:00Z",
+        "pick_date": "2026-12-31",
+        "pick_id": "2950",
+        "pick_outcome_index": 0,
+        "pick_outcome_label": "Colorado Avalanche",
+        "platform": "polymarket",
+        "version": 2
+      },
+      "matchup": "Colorado Avalanche vs. Utah",
+      "category": "Hockey",
+      "permalink": "https://0xinsider.com/pick-of-the-day/picks/2950",
+      "revisions": [
+        {
+          "outcome": "loss",
+          "resolved_at": "2027-01-01T02:26:55.300188Z",
+          "parent_commit": "ad1587471522d510e43236a2b119fdf9886669e9",
+          "run": "https://github.com/0xinsider/picks/actions/runs/53075782619"
+        }
+      ]
     },
     {
       "pick_rank": 14,
